@@ -1,0 +1,79 @@
+# The one place each number is defined. Power BI, Excel and the AI analyst all use these.
+metrics:
+  - name: total_spend
+    label: Total spend
+    description: Dollars the shop received, after store and coupon discounts.
+    type: simple
+    type_params: {measure: line_spend}
+
+  - name: baskets
+    label: Baskets
+    description: Number of shopping trips.
+    type: simple
+    type_params: {measure: basket_count}
+
+  - name: basket_spend_total
+    label: Total spend (basket level)
+    description: Same total as total_spend, held per basket. Used to work out spend per basket.
+    type: simple
+    type_params: {measure: basket_spend}
+
+  - name: active_households
+    label: Active households
+    description: Households with at least one basket in the period.
+    type: simple
+    type_params: {measure: shopping_households}
+
+  - name: spend_per_basket
+    label: Spend per basket
+    description: Total spend divided by baskets.
+    type: ratio
+    type_params: {numerator: basket_spend_total, denominator: baskets}
+
+  - name: spend_per_active_household
+    label: Spend per active household
+    description: Total spend divided by households that shopped in the period.
+    type: ratio
+    type_params: {numerator: basket_spend_total, denominator: active_households}
+
+  - name: coupon_discount
+    label: Coupon discount
+    description: Dollars taken off by manufacturer coupons.
+    type: simple
+    type_params: {measure: line_coupon_discount}
+
+  - name: comparable_households
+    label: Comparable households
+    description: Households that spent anything in January to March, so a change can be measured.
+    type: simple
+    type_params: {measure: comparable_household_count}
+
+  - name: slipping_households
+    label: Slipping households
+    description: Comparable households whose October to December spend was under half of their January to March spend. Includes households that stopped.
+    type: simple
+    type_params: {measure: slipping_household_count}
+
+  - name: slipping_share
+    label: Slipping share
+    description: Slipping households divided by comparable households.
+    type: ratio
+    type_params: {numerator: slipping_households, denominator: comparable_households}
+
+  - name: campaign_mailings
+    label: Campaign mailings
+    description: Number of times a campaign was sent to a household.
+    type: simple
+    type_params: {measure: mailing_count}
+
+  - name: mailings_with_coupon_used
+    label: Mailings with a coupon used
+    description: Campaign mailings where the household used at least one of that campaign's coupons.
+    type: simple
+    type_params: {measure: mailings_with_coupon_used}
+
+  - name: coupon_use_rate
+    label: Coupon use rate
+    description: Share of campaign mailings where the household used at least one coupon. It does not show that the campaign raised spending.
+    type: ratio
+    type_params: {numerator: mailings_with_coupon_used, denominator: campaign_mailings}

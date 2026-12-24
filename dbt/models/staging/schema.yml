@@ -1,0 +1,45 @@
+version: 2
+models:
+  - name: stg_purchases
+    description: Purchase lines with plain column names. Times are the shops' local time.
+    columns:
+      - name: household_id
+        data_tests: [not_null]
+      - name: basket_id
+        data_tests: [not_null]
+      - name: product_id
+        data_tests: [not_null]
+      - name: spend
+        description: What the shop received for the line, in dollars, after store and coupon discounts.
+        data_tests: [not_null]
+      - name: purchase_date
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('dim_date'), field: date_day}
+  - name: stg_products
+    columns:
+      - name: product_id
+        data_tests: [not_null, unique]
+  - name: stg_demographics
+    columns:
+      - name: household_id
+        data_tests: [not_null, unique]
+  - name: stg_campaigns
+    columns:
+      - name: campaign_id
+        data_tests: [not_null, unique]
+      - name: campaign_type
+        data_tests:
+          - accepted_values:
+              arguments: {values: [Type A, Type B, Type C]}
+  - name: stg_campaign_mailings
+    columns:
+      - name: campaign_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('stg_campaigns'), field: campaign_id}
+  - name: stg_coupon_products
+    description: Which products each coupon covers, with 4,872 exact repeats removed.
+  - name: stg_coupon_redemptions
+    description: Coupons used, by household, campaign and date.
