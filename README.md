@@ -44,6 +44,8 @@ In the first run the AI left out filters, so a question about produce got the to
 every field. Two answers are still wrong: it wouldn't say whether the 2017 dates are real, and it named "Not known" as the
 age band that spent the most. Every answer is in [reports](reports).
 
+## The finished tables
+
 | Table | One row per |
 | --- | --- |
 | `fct_purchase_lines` | product in a basket |
