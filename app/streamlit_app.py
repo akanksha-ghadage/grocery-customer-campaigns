@@ -251,6 +251,9 @@ def ask():
         question = st.text_input("Your question", max_chars=300, disabled=not open_for_questions,
                                  placeholder="Which age group is slipping the most?")
         sent = st.form_submit_button("Ask", type="primary", disabled=not open_for_questions)
+    if bot.client is not None:
+        st.caption("Your question goes to Google Gemini, and Google may use it to train its models. Please don't type "
+                   "personal details.")
     if bot.client is None:
         st.info("The AI isn't switched on here yet. The ready-made questions below work without it.")
     elif not open_for_questions:
