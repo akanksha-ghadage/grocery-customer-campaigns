@@ -34,6 +34,9 @@ project's own notes, and the AI must cite the passage it used. Without a valid c
 The [40 test questions](ai/questions.json) and their answers were written before the AI. The number answers come from separate
 SQL on the raw tables. `python -m ai.evaluate` scores the AI and saves every answer, right or wrong.
 
+The first run scored 24 of 40, because the AI left out filters such as a department. The form now requires every field, and
+14 fresh questions written before that fix check that it works more widely. All results are in [reports](reports).
+
 | Table | One row per |
 | --- | --- |
 | `fct_purchase_lines` | product in a basket |
