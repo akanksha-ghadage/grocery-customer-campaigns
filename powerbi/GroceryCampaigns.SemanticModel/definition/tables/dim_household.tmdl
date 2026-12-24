@@ -1,0 +1,92 @@
+table dim_household
+	lineageTag: e294447f-0778-5efd-a7c9-dd319564f020
+
+	column household_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 09c99cc3-43e5-55b9-b938-9a1439f62755
+		summarizeBy: none
+		sourceColumn: household_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column status
+		dataType: string
+		lineageTag: bc0039eb-59aa-5846-89db-c82a0480a628
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	column segment
+		dataType: string
+		lineageTag: 7027cec6-2801-5762-b1cb-1f68725460d8
+		summarizeBy: none
+		sourceColumn: segment
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_comparable
+		dataType: int64
+		formatString: 0
+		lineageTag: f4005429-9b76-5882-970f-02d7168ddd33
+		summarizeBy: none
+		sourceColumn: is_comparable
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_slipping
+		dataType: int64
+		formatString: 0
+		lineageTag: 5c4c162a-8db4-5e92-a35f-b3385fa94610
+		summarizeBy: none
+		sourceColumn: is_slipping
+
+		annotation SummarizationSetBy = Automatic
+
+	column spend_jan_mar
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a5a59d09-ea54-5228-bd2f-8be2ca3a8423
+		summarizeBy: none
+		sourceColumn: spend_jan_mar
+
+		annotation SummarizationSetBy = Automatic
+
+	column spend_oct_dec
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a9da669f-8017-5028-b94c-861160aa9629
+		summarizeBy: none
+		sourceColumn: spend_oct_dec
+
+		annotation SummarizationSetBy = Automatic
+
+	column age_band
+		dataType: string
+		lineageTag: c42132b0-ab73-58a7-bd62-c795c0ee6e00
+		summarizeBy: none
+		sourceColumn: age_band
+
+		annotation SummarizationSetBy = Automatic
+
+	column income_band
+		dataType: string
+		lineageTag: 5b7f89c7-7cc7-5240-91cf-8fe634485ab2
+		summarizeBy: none
+		sourceColumn: income_band
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_household = m
+		mode: import
+		source =
+				let
+				    File = if Text.StartsWith(Source, "http") then Web.Contents(Source & "dim_household.csv") else File.Contents(Source & "dim_household.csv"),
+				    Rows = Csv.Document(File, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Rows, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"household_id", Int64.Type}, {"status", type text}, {"segment", type text}, {"is_comparable", Int64.Type}, {"is_slipping", Int64.Type}, {"spend_jan_mar", type number}, {"spend_oct_dec", type number}, {"age_band", type text}, {"income_band", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

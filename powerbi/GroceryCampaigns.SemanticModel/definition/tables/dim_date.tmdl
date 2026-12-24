@@ -1,0 +1,25 @@
+table dim_date
+	lineageTag: 73b3375c-c64e-528e-8706-b9c189a6fe96
+
+	column month_start
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: fde4ef78-78e0-5d7b-9bb7-7b96840faafb
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Months = List.Transform({1..12}, each #date(2017, _, 1)),
+				    AsTable = Table.FromList(Months, Splitter.SplitByNothing(), {"month_start"}),
+				    Typed = Table.TransformColumnTypes(AsTable, {{"month_start", type date}})
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

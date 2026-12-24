@@ -1,0 +1,165 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.5.0/schema.json",
+  "name": "s_list",
+  "position": {
+    "x": 340,
+    "y": 80,
+    "z": 2000,
+    "height": 616,
+    "width": 916,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "contact_list"
+                    }
+                  },
+                  "Property": "contact_rank"
+                }
+              },
+              "queryRef": "contact_list.contact_rank",
+              "nativeQueryRef": "Rank",
+              "displayName": "Rank"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_household"
+                    }
+                  },
+                  "Property": "household_id"
+                }
+              },
+              "queryRef": "dim_household.household_id",
+              "nativeQueryRef": "Household",
+              "displayName": "Household"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_household"
+                    }
+                  },
+                  "Property": "status"
+                }
+              },
+              "queryRef": "dim_household.status",
+              "nativeQueryRef": "Status",
+              "displayName": "Status"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_household"
+                    }
+                  },
+                  "Property": "segment"
+                }
+              },
+              "queryRef": "dim_household.segment",
+              "nativeQueryRef": "Group",
+              "displayName": "Group"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_household"
+                    }
+                  },
+                  "Property": "spend_jan_mar"
+                }
+              },
+              "queryRef": "dim_household.spend_jan_mar",
+              "nativeQueryRef": "Jan-Mar",
+              "displayName": "Jan-Mar"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_household"
+                    }
+                  },
+                  "Property": "spend_oct_dec"
+                }
+              },
+              "queryRef": "dim_household.spend_oct_dec",
+              "nativeQueryRef": "Oct-Dec",
+              "displayName": "Oct-Dec"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Spend Lost"
+                }
+              },
+              "queryRef": "_Measures.Spend Lost",
+              "nativeQueryRef": "Spend Lost"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "contact_list"
+                    }
+                  },
+                  "Property": "days_since_last_trip"
+                }
+              },
+              "queryRef": "contact_list.days_since_last_trip",
+              "nativeQueryRef": "Days since last trip",
+              "displayName": "Days since last trip"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Contact list, most spend lost first'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

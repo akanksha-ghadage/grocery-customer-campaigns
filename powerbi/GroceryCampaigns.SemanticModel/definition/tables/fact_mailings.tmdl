@@ -1,0 +1,42 @@
+table fact_mailings
+	lineageTag: f6eb5dc8-36ad-5bd9-9112-86584bde1f8f
+
+	column campaign_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 5706ff12-7f81-5e72-874f-5bcbb715cfe9
+		summarizeBy: none
+		sourceColumn: campaign_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column household_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 6a3bc0fb-f100-5034-aee5-ef004eefd29a
+		summarizeBy: none
+		sourceColumn: household_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column used_a_coupon
+		dataType: int64
+		formatString: 0
+		lineageTag: 558294f4-3312-5a18-a72f-c892991edb0c
+		summarizeBy: none
+		sourceColumn: used_a_coupon
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_mailings = m
+		mode: import
+		source =
+				let
+				    File = if Text.StartsWith(Source, "http") then Web.Contents(Source & "fact_mailings.csv") else File.Contents(Source & "fact_mailings.csv"),
+				    Rows = Csv.Document(File, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Rows, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"campaign_id", Int64.Type}, {"household_id", Int64.Type}, {"used_a_coupon", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

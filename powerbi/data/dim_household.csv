@@ -1,0 +1,2470 @@
+household_id,status,segment,is_comparable,is_slipping,spend_jan_mar,spend_oct_dec,age_band,income_band
+1,Steady or growing,Good customers,1,0,557.52,618.89,65+,35-49K
+2,Steady or growing,Small and quiet,1,0,190.86,330.69,Not known,Not known
+3,Slipping,Small and quiet,1,1,503.33,75.50,Not known,Not known
+4,Down a little,Small and quiet,1,0,222.24,141.93,Not known,Not known
+5,Steady or growing,Small and quiet,1,0,56.17,62.98,Not known,Not known
+6,Down a little,Best customers,1,0,946.99,710.13,Not known,Not known
+7,Steady or growing,Good customers,1,0,312.02,445.67,45-54,50-74K
+8,Down a little,Best customers,1,0,884.97,795.40,25-34,25-34K
+9,Steady or growing,Small but active,1,0,178.43,202.22,Not known,Not known
+10,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+11,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+12,Stopped,Small and quiet,1,1,32.18,0.00,Not known,Not known
+13,Steady or growing,Best customers,1,0,1396.10,2339.31,25-34,75-99K
+14,Slipping,Good customers,1,1,461.43,199.96,Not known,Not known
+15,Steady or growing,Small but active,1,0,119.56,219.49,Not known,Not known
+16,Slipping,Small but active,1,1,311.76,50.75,45-54,50-74K
+17,Down a little,"High value, gone quiet",1,0,687.88,562.13,65+,Under 15K
+18,Steady or growing,Best customers,1,0,696.22,1206.51,45-54,100-124K
+19,Steady or growing,Best customers,1,0,914.38,2129.91,35-44,15-24K
+20,Down a little,Best customers,1,0,1370.43,1172.62,25-34,75-99K
+21,Steady or growing,Small and quiet,1,0,67.18,192.07,Not known,Not known
+22,Steady or growing,Best customers,1,0,598.81,1204.89,45-54,75-99K
+23,Down a little,Good customers,1,0,627.03,340.35,Not known,Not known
+24,Steady or growing,Small but active,1,0,57.15,287.32,Not known,Not known
+25,Steady or growing,Good customers,1,0,293.26,501.37,35-44,50-74K
+26,Down a little,Small and quiet,1,0,251.83,149.39,Not known,Not known
+27,Down a little,Best customers,1,0,1385.02,911.28,45-54,25-34K
+28,Steady or growing,"High value, gone quiet",1,0,163.18,333.11,Not known,Not known
+29,Slipping,Small but active,1,1,371.91,76.07,Not known,Not known
+30,Steady or growing,Small and quiet,1,0,28.00,104.00,Not known,Not known
+31,Steady or growing,Best customers,1,0,35.00,1328.27,35-44,35-49K
+32,Steady or growing,Good customers,1,0,202.00,514.80,Not known,Not known
+33,Slipping,Small but active,1,1,283.86,88.41,Not known,Not known
+34,Steady or growing,Small and quiet,1,0,36.77,67.91,Not known,Not known
+35,Steady or growing,Small and quiet,1,0,79.70,84.99,Not known,Not known
+36,Steady or growing,Best customers,1,0,147.32,987.01,Not known,Not known
+37,Steady or growing,Good customers,1,0,466.87,499.28,Not known,Not known
+38,Stopped,Small and quiet,1,1,85.46,0.00,Not known,Not known
+39,Steady or growing,Good customers,1,0,328.90,717.23,35-44,125-149K
+40,Steady or growing,Best customers,1,0,1983.71,2314.42,45-54,Under 15K
+41,Steady or growing,Good customers,1,0,301.14,576.44,Not known,Not known
+42,Down a little,Small but active,1,0,290.65,242.14,65+,50-74K
+43,Slipping,Small and quiet,1,1,452.50,13.59,35-44,15-24K
+44,Slipping,Small and quiet,1,1,272.57,58.18,Not known,Not known
+45,Slipping,Small and quiet,1,1,235.56,6.50,Not known,Not known
+46,Steady or growing,Best customers,1,0,1113.19,1937.69,45-54,150-174K
+47,Down a little,Good customers,1,0,248.69,212.13,Not known,Not known
+48,Steady or growing,Small and quiet,1,0,13.12,119.33,19-24,35-49K
+49,Down a little,Best customers,1,0,1478.97,983.74,35-44,35-49K
+50,Steady or growing,Small and quiet,1,0,19.57,61.84,Not known,Not known
+51,Down a little,"High value, gone quiet",1,0,626.24,377.47,Not known,Not known
+52,Down a little,Best customers,1,0,719.76,602.09,45-54,50-74K
+53,Steady or growing,Small and quiet,1,0,146.68,237.29,Not known,Not known
+54,Stopped,Small and quiet,1,1,8.34,0.00,Not known,Not known
+55,Steady or growing,Small but active,1,0,96.99,151.30,65+,35-49K
+56,Steady or growing,Best customers,1,0,1011.31,1054.52,55-64,100-124K
+57,Down a little,Good customers,1,0,743.98,534.46,45-54,35-49K
+58,Steady or growing,Best customers,1,0,980.47,1267.78,25-34,150-174K
+59,Slipping,Small but active,1,1,234.20,82.98,Not known,Not known
+60,No Jan-Mar spend,Small but active,0,0,0.00,99.98,Not known,Not known
+61,Stopped,Small and quiet,1,1,20.92,0.00,Not known,Not known
+62,Down a little,Small and quiet,1,0,69.28,58.01,Not known,Not known
+63,Down a little,Small and quiet,1,0,60.07,48.28,Not known,Not known
+64,Steady or growing,Good customers,1,0,420.58,1020.20,Not known,Not known
+65,Steady or growing,Good customers,1,0,264.00,472.54,Not known,Not known
+66,Slipping,Small and quiet,1,1,72.76,27.56,Not known,Not known
+67,Steady or growing,Best customers,1,0,645.67,2076.80,45-54,Under 15K
+68,Down a little,Best customers,1,0,869.06,511.84,Not known,Not known
+69,Down a little,Best customers,1,0,1333.04,861.51,Not known,Not known
+70,Slipping,Small but active,1,1,34.05,7.00,Not known,Not known
+71,Down a little,Good customers,1,0,327.37,165.73,35-44,25-34K
+72,Steady or growing,"High value, gone quiet",1,0,1055.85,1060.09,Not known,Not known
+73,Slipping,Good customers,1,1,843.79,15.03,Not known,Not known
+74,Down a little,Small but active,1,0,285.02,176.25,65+,15-24K
+75,Down a little,Small and quiet,1,0,186.95,175.28,Not known,Not known
+76,Steady or growing,Small but active,1,0,11.04,31.08,Not known,Not known
+77,Steady or growing,"High value, gone quiet",1,0,353.04,845.33,35-44,100-124K
+78,Steady or growing,Good customers,1,0,371.07,602.85,55-64,25-34K
+79,Down a little,"High value, gone quiet",1,0,713.31,369.65,Not known,Not known
+80,Steady or growing,Good customers,1,0,287.38,700.05,45-54,50-74K
+81,Slipping,"High value, gone quiet",1,1,574.40,246.76,Not known,Not known
+82,Slipping,Small but active,1,1,96.39,37.78,Not known,Not known
+83,Steady or growing,Small but active,1,0,149.34,174.19,Not known,Not known
+84,Steady or growing,Small and quiet,1,0,198.78,390.02,Not known,Not known
+85,Slipping,Good customers,1,1,666.13,183.76,25-34,35-49K
+86,Down a little,"High value, gone quiet",1,0,656.51,591.59,65+,35-49K
+87,Steady or growing,Small and quiet,1,0,172.02,255.27,Not known,Not known
+88,Down a little,Best customers,1,0,1666.38,1327.28,Not known,Not known
+89,Slipping,Small and quiet,1,1,28.53,14.20,Not known,Not known
+90,No Jan-Mar spend,Small and quiet,0,0,0.00,63.88,Not known,Not known
+91,Steady or growing,Good customers,1,0,82.79,718.55,Not known,Not known
+92,Steady or growing,Small and quiet,1,0,146.47,436.24,Not known,Not known
+93,Stopped,"High value, gone quiet",1,1,551.84,0.00,Not known,Not known
+94,Steady or growing,Small and quiet,1,0,33.80,149.34,Not known,Not known
+95,Steady or growing,Best customers,1,0,1054.76,1057.72,Not known,Not known
+96,Stopped,Small and quiet,1,1,264.66,0.00,Not known,Not known
+97,Steady or growing,Best customers,1,0,692.32,724.53,45-54,75-99K
+98,Steady or growing,Good customers,1,0,249.11,1165.13,35-44,35-49K
+99,Steady or growing,Best customers,1,0,794.14,917.74,Not known,Not known
+100,Down a little,"High value, gone quiet",1,0,415.66,283.11,Not known,Not known
+101,Steady or growing,Best customers,1,0,980.57,1569.03,45-54,Under 15K
+103,Down a little,Small and quiet,1,0,49.09,47.24,Not known,Not known
+104,Steady or growing,Best customers,1,0,1347.74,1887.66,35-44,35-49K
+105,Slipping,Good customers,1,1,957.11,366.71,25-34,Under 15K
+106,No Jan-Mar spend,Small but active,0,0,0.00,539.11,Not known,Not known
+107,Steady or growing,Small and quiet,1,0,29.25,161.52,Not known,Not known
+108,Slipping,Good customers,1,1,910.07,406.76,Not known,Not known
+109,Down a little,"High value, gone quiet",1,0,444.90,420.63,25-34,15-24K
+110,Steady or growing,"High value, gone quiet",1,0,449.14,602.48,25-34,35-49K
+111,Slipping,Small but active,1,1,226.97,113.12,Not known,Not known
+112,Steady or growing,Small and quiet,1,0,155.90,225.94,Not known,Not known
+113,Steady or growing,Best customers,1,0,1985.99,2311.56,35-44,125-149K
+114,Steady or growing,"High value, gone quiet",1,0,177.38,258.42,25-34,35-49K
+115,Steady or growing,Best customers,1,0,1444.26,2529.29,Not known,Not known
+116,Down a little,Small but active,1,0,110.82,78.70,Not known,Not known
+117,Down a little,Good customers,1,0,345.05,335.80,65+,35-49K
+118,Steady or growing,Best customers,1,0,620.56,702.45,45-54,35-49K
+119,Steady or growing,Good customers,1,0,405.20,714.19,45-54,125-149K
+120,Stopped,Small and quiet,1,1,52.28,0.00,Not known,Not known
+121,Slipping,"High value, gone quiet",1,1,551.25,180.84,45-54,25-34K
+122,Steady or growing,Small and quiet,1,0,71.70,130.94,Not known,Not known
+123,Down a little,Good customers,1,0,512.69,344.36,45-54,35-49K
+124,Slipping,Small but active,1,1,86.68,11.80,Not known,Not known
+125,Steady or growing,Best customers,1,0,1242.93,1378.47,Not known,Not known
+126,Steady or growing,Small and quiet,1,0,6.50,38.03,Not known,Not known
+127,Steady or growing,Best customers,1,0,794.99,1119.74,45-54,25-34K
+128,Steady or growing,Small but active,1,0,8.48,530.71,Not known,Not known
+129,Steady or growing,Small and quiet,1,0,72.00,88.13,Not known,Not known
+130,Stopped,Small and quiet,1,1,48.07,0.00,Not known,Not known
+131,Steady or growing,Best customers,1,0,729.43,762.05,45-54,50-74K
+132,Slipping,"High value, gone quiet",1,1,683.05,161.98,Not known,Not known
+133,Steady or growing,"High value, gone quiet",1,0,304.89,550.73,45-54,Under 15K
+134,Steady or growing,"High value, gone quiet",1,0,380.37,596.83,55-64,25-34K
+135,Steady or growing,Small but active,1,0,56.28,113.46,Not known,Not known
+136,Slipping,"High value, gone quiet",1,1,382.91,111.10,45-54,50-74K
+137,Slipping,Small and quiet,1,1,139.45,43.73,Not known,Not known
+138,Steady or growing,"High value, gone quiet",1,0,473.90,860.68,Not known,Not known
+139,Steady or growing,"High value, gone quiet",1,0,448.11,525.33,35-44,75-99K
+140,Slipping,Small and quiet,1,1,443.51,55.77,Not known,Not known
+141,Slipping,Small and quiet,1,1,43.35,10.68,Not known,Not known
+142,Down a little,Small but active,1,0,301.58,205.20,Not known,Not known
+143,Slipping,"High value, gone quiet",1,1,1637.25,57.18,Not known,Not known
+144,Slipping,Small but active,1,1,620.59,106.78,Not known,Not known
+145,Steady or growing,Small and quiet,1,0,149.33,180.84,Not known,Not known
+146,Slipping,Small and quiet,1,1,182.57,65.49,Not known,Not known
+147,Down a little,Small and quiet,1,0,124.64,107.58,Not known,Not known
+148,Steady or growing,Small and quiet,1,0,111.18,459.35,Not known,Not known
+149,Steady or growing,Best customers,1,0,47.34,2391.84,45-54,35-49K
+150,Down a little,Small and quiet,1,0,4.63,4.59,Not known,Not known
+151,Down a little,Small and quiet,1,0,205.82,155.61,Not known,Not known
+152,Steady or growing,Small and quiet,1,0,18.77,350.19,Not known,Not known
+153,Down a little,Small and quiet,1,0,209.10,176.18,Not known,Not known
+154,Steady or growing,Small and quiet,1,0,21.46,107.01,Not known,Not known
+155,Slipping,Good customers,1,1,408.39,146.42,35-44,50-74K
+156,Down a little,Good customers,1,0,672.70,340.33,Not known,Not known
+157,Slipping,"High value, gone quiet",1,1,661.01,260.12,19-24,15-24K
+158,Down a little,Small but active,1,0,167.23,160.64,45-54,50-74K
+159,Steady or growing,"High value, gone quiet",1,0,160.41,349.93,45-54,Under 15K
+160,Steady or growing,Small but active,1,0,84.11,272.09,Not known,Not known
+161,Steady or growing,Best customers,1,0,46.53,1743.87,19-24,75-99K
+162,Steady or growing,Good customers,1,0,289.09,551.29,Not known,Not known
+163,No Jan-Mar spend,Small and quiet,0,0,0.00,0.59,Not known,Not known
+164,Steady or growing,Best customers,1,0,306.16,873.58,45-54,35-49K
+165,Steady or growing,Good customers,1,0,230.13,430.98,55-64,35-49K
+166,Steady or growing,Good customers,1,0,319.88,620.09,25-34,50-74K
+167,Steady or growing,Small and quiet,1,0,60.18,356.42,Not known,Not known
+168,Slipping,Small and quiet,1,1,119.71,15.87,Not known,Not known
+169,No Jan-Mar spend,Small and quiet,0,0,0.00,30.19,Not known,Not known
+170,Steady or growing,"High value, gone quiet",1,0,12.23,421.42,25-34,100-124K
+171,Steady or growing,Small and quiet,1,0,101.90,269.27,Not known,Not known
+172,Steady or growing,Small but active,1,0,234.19,359.53,Not known,Not known
+173,Stopped,Small and quiet,1,1,80.83,0.00,Not known,Not known
+174,Stopped,Small and quiet,1,1,67.59,0.00,Not known,Not known
+175,Down a little,Small and quiet,1,0,194.14,192.68,Not known,Not known
+176,Slipping,Small and quiet,1,1,221.14,31.29,Not known,Not known
+177,Down a little,Small and quiet,1,0,117.70,68.59,Not known,Not known
+178,Steady or growing,Good customers,1,0,7.99,997.44,25-34,25-34K
+179,Stopped,Small and quiet,1,1,163.82,0.00,Not known,Not known
+180,Down a little,Small but active,1,0,240.20,174.09,Not known,Not known
+181,No Jan-Mar spend,Small and quiet,0,0,0.00,173.48,Not known,Not known
+182,Down a little,Small and quiet,1,0,154.98,151.54,Not known,Not known
+183,Slipping,Small but active,1,1,206.60,49.94,Not known,Not known
+184,Steady or growing,Best customers,1,0,1011.49,1400.91,45-54,25-34K
+185,Down a little,Small but active,1,0,263.49,200.08,Not known,Not known
+186,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+187,Slipping,Small and quiet,1,1,68.37,33.48,Not known,Not known
+188,Slipping,Small and quiet,1,1,788.96,7.18,Not known,Not known
+189,Down a little,Small and quiet,1,0,102.87,82.37,Not known,Not known
+190,Slipping,Small and quiet,1,1,188.89,70.46,Not known,Not known
+191,No Jan-Mar spend,Small and quiet,0,0,0.00,183.61,Not known,Not known
+192,Steady or growing,"High value, gone quiet",1,0,443.44,503.55,45-54,35-49K
+193,Down a little,Best customers,1,0,681.06,494.45,45-54,75-99K
+194,Steady or growing,Small but active,1,0,120.36,184.16,Not known,Not known
+195,Slipping,"High value, gone quiet",1,1,674.11,247.77,Not known,Not known
+196,Steady or growing,Best customers,1,0,707.60,914.61,Not known,Not known
+197,Steady or growing,"High value, gone quiet",1,0,173.71,680.27,Not known,Not known
+198,Slipping,Best customers,1,1,1670.44,817.18,35-44,Under 15K
+199,Steady or growing,Small and quiet,1,0,26.34,167.50,Not known,Not known
+200,No Jan-Mar spend,Small and quiet,0,0,0.00,555.01,Not known,Not known
+201,Steady or growing,Small but active,1,0,9.40,570.66,45-54,15-24K
+202,Steady or growing,Small and quiet,1,0,79.50,97.00,Not known,Not known
+203,Down a little,Small and quiet,1,0,36.13,33.48,Not known,Not known
+204,Steady or growing,Small and quiet,1,0,16.28,53.47,Not known,Not known
+205,Steady or growing,Best customers,1,0,396.01,848.38,Not known,Not known
+207,Steady or growing,Small and quiet,1,0,150.33,322.64,Not known,Not known
+208,Steady or growing,Good customers,1,0,387.79,583.25,45-54,50-74K
+209,Steady or growing,Best customers,1,0,1037.63,1080.66,45-54,25-34K
+210,Down a little,Good customers,1,0,758.97,603.45,Not known,Not known
+211,Steady or growing,Small but active,1,0,99.26,168.39,65+,35-49K
+212,Steady or growing,Good customers,1,0,375.57,430.01,35-44,Under 15K
+213,Stopped,Small and quiet,1,1,293.44,0.00,Not known,Not known
+214,Steady or growing,Good customers,1,0,370.54,482.41,55-64,Under 15K
+215,Steady or growing,Small but active,1,0,279.47,335.50,Not known,Not known
+216,Steady or growing,Good customers,1,0,136.55,610.44,35-44,50-74K
+217,Steady or growing,Good customers,1,0,257.86,291.07,Not known,Not known
+218,Down a little,Best customers,1,0,1783.13,1243.30,45-54,15-24K
+219,Steady or growing,Best customers,1,0,1547.10,1661.66,55-64,150-174K
+220,Down a little,"High value, gone quiet",1,0,372.64,289.40,45-54,35-49K
+221,Steady or growing,Good customers,1,0,364.02,540.89,65+,15-24K
+222,Down a little,Good customers,1,0,682.25,458.23,35-44,35-49K
+223,Slipping,Small but active,1,1,419.81,166.11,Not known,Not known
+224,Down a little,Good customers,1,0,625.44,407.50,Not known,Not known
+225,Slipping,Small and quiet,1,1,101.95,49.28,Not known,Not known
+226,Slipping,Small and quiet,1,1,215.28,10.45,Not known,Not known
+227,Steady or growing,Small but active,1,0,134.29,283.19,Not known,Not known
+228,Slipping,"High value, gone quiet",1,1,671.54,181.36,Not known,Not known
+229,Slipping,Small and quiet,1,1,118.95,26.89,Not known,Not known
+230,Down a little,Best customers,1,0,810.85,690.20,25-34,25-34K
+231,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+232,Down a little,Best customers,1,0,2187.09,1115.53,35-44,35-49K
+233,Steady or growing,Small but active,1,0,29.70,231.95,Not known,Not known
+234,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+235,Steady or growing,Best customers,1,0,1309.51,1765.21,35-44,250K+
+236,Steady or growing,Small but active,1,0,76.15,138.38,Not known,Not known
+237,Stopped,Small and quiet,1,1,4.72,0.00,Not known,Not known
+238,Steady or growing,Small and quiet,1,0,39.07,217.15,Not known,Not known
+239,Steady or growing,Good customers,1,0,507.19,619.45,45-54,50-74K
+240,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+241,Down a little,Small and quiet,1,0,29.81,20.76,Not known,Not known
+242,Down a little,Good customers,1,0,543.54,543.47,45-54,75-99K
+243,Steady or growing,Best customers,1,0,988.26,1215.30,65+,50-74K
+244,Steady or growing,Small and quiet,1,0,74.86,287.70,Not known,Not known
+245,Steady or growing,Small but active,1,0,79.50,533.74,Not known,Not known
+246,Slipping,Small but active,1,1,138.63,29.73,Not known,Not known
+247,Steady or growing,Small and quiet,1,0,83.94,432.18,Not known,Not known
+248,Steady or growing,Good customers,1,0,435.38,1391.08,35-44,125-149K
+249,Steady or growing,"High value, gone quiet",1,0,180.86,968.84,35-44,Under 15K
+250,Steady or growing,Best customers,1,0,478.88,1570.22,45-54,75-99K
+251,Steady or growing,Small but active,1,0,176.52,239.49,Not known,Not known
+252,Stopped,Small and quiet,1,1,11.45,0.00,Not known,Not known
+253,Steady or growing,"High value, gone quiet",1,0,1238.50,1620.37,45-54,Under 15K
+254,Steady or growing,Small but active,1,0,75.38,105.81,Not known,Not known
+255,Down a little,Small and quiet,1,0,93.70,84.58,Not known,Not known
+256,Steady or growing,"High value, gone quiet",1,0,1342.70,1398.21,25-34,50-74K
+257,Steady or growing,Good customers,1,0,304.67,510.40,25-34,25-34K
+258,Slipping,Small but active,1,1,344.11,149.06,Not known,Not known
+259,Steady or growing,Small and quiet,1,0,65.07,141.72,Not known,Not known
+260,Steady or growing,Small and quiet,1,0,35.58,51.32,Not known,Not known
+261,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+262,Slipping,Good customers,1,1,1038.58,353.05,Not known,Not known
+263,Down a little,Best customers,1,0,1093.86,816.36,45-54,35-49K
+264,Down a little,Small and quiet,1,0,215.58,172.60,45-54,75-99K
+265,Slipping,"High value, gone quiet",1,1,1013.38,75.94,Not known,Not known
+266,Down a little,"High value, gone quiet",1,0,527.54,392.40,Not known,Not known
+267,No Jan-Mar spend,Small but active,0,0,0.00,23.84,Not known,Not known
+268,Down a little,Small and quiet,1,0,70.61,68.52,Not known,Not known
+269,Steady or growing,Small and quiet,1,0,116.24,377.68,Not known,Not known
+270,Down a little,Small and quiet,1,0,201.69,116.11,Not known,Not known
+271,Slipping,Small and quiet,1,1,123.05,59.59,Not known,Not known
+272,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+273,Steady or growing,Good customers,1,0,392.55,740.45,Not known,Not known
+274,No Jan-Mar spend,Small and quiet,0,0,0.00,57.90,Not known,Not known
+275,Steady or growing,Best customers,1,0,755.82,1232.13,Not known,Not known
+276,Down a little,Best customers,1,0,1406.26,887.25,35-44,35-49K
+277,Steady or growing,Small and quiet,1,0,113.91,233.89,Not known,Not known
+278,Slipping,Small and quiet,1,1,250.63,67.34,Not known,Not known
+279,Steady or growing,Good customers,1,0,290.44,378.15,Not known,Not known
+280,Down a little,"High value, gone quiet",1,0,468.54,395.33,Not known,Not known
+281,Down a little,Small and quiet,1,0,190.84,136.14,35-44,50-74K
+282,Steady or growing,Good customers,1,0,508.78,584.78,45-54,35-49K
+283,Steady or growing,Best customers,1,0,238.29,1785.75,25-34,50-74K
+284,Stopped,Small and quiet,1,1,39.88,0.00,Not known,Not known
+285,Steady or growing,Good customers,1,0,421.63,792.36,Not known,Not known
+286,Steady or growing,Small and quiet,1,0,150.98,302.55,Not known,Not known
+287,Down a little,Good customers,1,0,825.29,521.74,Not known,Not known
+288,Down a little,"High value, gone quiet",1,0,404.63,210.99,Not known,Not known
+289,Steady or growing,Best customers,1,0,927.46,1162.28,45-54,100-124K
+290,Down a little,Best customers,1,0,1096.48,959.17,25-34,35-49K
+291,Down a little,"High value, gone quiet",1,0,585.92,494.07,Not known,Not known
+292,Down a little,Small and quiet,1,0,138.92,110.33,Not known,Not known
+293,Steady or growing,"High value, gone quiet",1,0,403.93,527.27,Not known,Not known
+294,Down a little,Best customers,1,0,707.78,638.79,25-34,50-74K
+295,Stopped,Small and quiet,1,1,43.22,0.00,Not known,Not known
+296,Steady or growing,Small and quiet,1,0,10.00,44.21,Not known,Not known
+297,Steady or growing,Good customers,1,0,253.73,1297.83,Not known,Not known
+298,Stopped,Small and quiet,1,1,16.32,0.00,Not known,Not known
+299,Stopped,Small and quiet,1,1,32.26,0.00,Not known,Not known
+300,Down a little,Good customers,1,0,654.97,489.55,55-64,Under 15K
+301,Steady or growing,Best customers,1,0,762.91,1095.31,35-44,35-49K
+302,Down a little,Small but active,1,0,385.42,207.14,45-54,35-49K
+303,Steady or growing,Best customers,1,0,657.34,681.21,Not known,Not known
+304,Steady or growing,Best customers,1,0,805.30,1411.26,25-34,50-74K
+305,Steady or growing,Good customers,1,0,358.10,555.37,Not known,Not known
+306,Steady or growing,Best customers,1,0,790.27,1627.33,19-24,35-49K
+307,Steady or growing,Good customers,1,0,437.81,467.76,Not known,Not known
+308,Steady or growing,Good customers,1,0,162.08,817.49,Not known,Not known
+309,Slipping,"High value, gone quiet",1,1,419.31,205.75,25-34,75-99K
+310,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+311,Slipping,Small and quiet,1,1,287.92,79.94,Not known,Not known
+312,Down a little,"High value, gone quiet",1,0,340.64,223.83,Not known,Not known
+314,Steady or growing,Good customers,1,0,182.65,552.77,45-54,75-99K
+315,No Jan-Mar spend,Small and quiet,0,0,0.00,16.96,Not known,Not known
+316,Steady or growing,Small but active,1,0,47.98,297.51,Not known,Not known
+317,Down a little,"High value, gone quiet",1,0,1051.59,598.88,45-54,75-99K
+318,Down a little,Small and quiet,1,0,100.73,55.43,Not known,Not known
+319,Down a little,"High value, gone quiet",1,0,664.84,538.48,45-54,35-49K
+320,No Jan-Mar spend,Small but active,0,0,0.00,89.49,Not known,Not known
+321,Steady or growing,"High value, gone quiet",1,0,815.93,823.44,45-54,100-124K
+322,Slipping,Small and quiet,1,1,417.53,143.70,Not known,Not known
+323,Stopped,Small and quiet,1,1,8.75,0.00,Not known,Not known
+324,Down a little,Best customers,1,0,1268.67,874.33,45-54,50-74K
+325,Steady or growing,Good customers,1,0,221.93,441.98,35-44,75-99K
+326,Steady or growing,Small but active,1,0,82.41,149.08,Not known,Not known
+327,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+328,Down a little,Best customers,1,0,2347.05,1806.92,Not known,Not known
+329,Steady or growing,Good customers,1,0,422.91,659.83,25-34,75-99K
+330,Down a little,"High value, gone quiet",1,0,183.77,99.97,Not known,Not known
+331,Steady or growing,Small and quiet,1,0,198.17,200.62,Not known,Not known
+332,Steady or growing,Best customers,1,0,577.81,898.01,35-44,125-149K
+333,Slipping,Small and quiet,1,1,313.72,80.96,Not known,Not known
+334,Slipping,Best customers,1,1,967.39,225.50,45-54,Under 15K
+335,Down a little,Good customers,1,0,494.88,321.22,Not known,Not known
+336,Steady or growing,"High value, gone quiet",1,0,244.71,691.33,Not known,Not known
+337,Slipping,Small and quiet,1,1,210.80,105.36,Not known,Not known
+338,Steady or growing,Good customers,1,0,321.65,451.50,Not known,Not known
+339,Down a little,Small but active,1,0,223.58,149.92,Not known,Not known
+340,Slipping,Small and quiet,1,1,346.84,37.99,Not known,Not known
+341,No Jan-Mar spend,Small and quiet,0,0,0.00,9.18,Not known,Not known
+342,Down a little,Small and quiet,1,0,456.08,297.71,Not known,Not known
+343,Down a little,Small but active,1,0,264.27,179.71,Not known,Not known
+344,Steady or growing,Small and quiet,1,0,22.91,134.51,Not known,Not known
+345,Steady or growing,Best customers,1,0,738.23,1496.32,Not known,Not known
+346,Steady or growing,Best customers,1,0,811.11,1443.55,65+,50-74K
+347,Slipping,Small but active,1,1,99.84,22.25,Not known,Not known
+348,Steady or growing,Good customers,1,0,311.86,1104.77,Not known,Not known
+349,Steady or growing,Small and quiet,1,0,34.10,242.12,Not known,Not known
+350,Steady or growing,"High value, gone quiet",1,0,301.45,618.07,45-54,50-74K
+351,Down a little,Best customers,1,0,1588.51,1085.60,45-54,50-74K
+352,No Jan-Mar spend,Small and quiet,0,0,0.00,38.45,Not known,Not known
+353,Steady or growing,Best customers,1,0,452.43,986.28,45-54,150-174K
+354,Steady or growing,Best customers,1,0,846.61,1192.23,25-34,35-49K
+355,Stopped,Small and quiet,1,1,144.06,0.00,Not known,Not known
+356,Steady or growing,Good customers,1,0,258.90,392.97,Not known,Not known
+357,Steady or growing,Small but active,1,0,360.71,582.63,Not known,Not known
+358,Down a little,Best customers,1,0,2161.80,1666.39,35-44,50-74K
+360,Steady or growing,Small and quiet,1,0,17.55,51.38,Not known,Not known
+361,Steady or growing,Best customers,1,0,891.38,1313.41,45-54,50-74K
+362,Down a little,Good customers,1,0,470.65,360.01,65+,50-74K
+363,No Jan-Mar spend,Small and quiet,0,0,0.00,6.99,Not known,Not known
+364,Slipping,Small and quiet,1,1,517.30,75.06,Not known,Not known
+365,Down a little,"High value, gone quiet",1,0,959.02,826.09,Not known,Not known
+366,Slipping,Small and quiet,1,1,65.50,18.05,Not known,Not known
+367,Steady or growing,Best customers,1,0,958.74,1173.24,55-64,50-74K
+368,Steady or growing,Small but active,1,0,45.95,214.36,Not known,Not known
+369,Slipping,Small and quiet,1,1,139.68,22.80,Not known,Not known
+370,No Jan-Mar spend,"High value, gone quiet",0,0,0.00,0.00,65+,50-74K
+371,Steady or growing,Best customers,1,0,2026.24,3049.40,35-44,75-99K
+372,Stopped,Small and quiet,1,1,55.37,0.00,Not known,Not known
+373,No Jan-Mar spend,Small and quiet,0,0,0.00,9.92,Not known,Not known
+374,Slipping,Best customers,1,1,1662.86,756.95,Not known,Not known
+375,Steady or growing,Small but active,1,0,7.00,86.28,Not known,Not known
+376,Down a little,Good customers,1,0,804.73,430.22,Not known,Not known
+377,Steady or growing,Good customers,1,0,252.49,559.43,45-54,50-74K
+378,Down a little,Good customers,1,0,737.10,492.64,55-64,50-74K
+380,Steady or growing,Best customers,1,0,1052.80,1139.92,Not known,Not known
+381,Steady or growing,Good customers,1,0,265.38,553.50,25-34,35-49K
+382,Down a little,Small and quiet,1,0,42.65,27.30,Not known,Not known
+383,Down a little,"High value, gone quiet",1,0,901.30,837.47,45-54,50-74K
+384,Steady or growing,Good customers,1,0,206.43,993.75,Not known,Not known
+385,Steady or growing,"High value, gone quiet",1,0,287.41,853.56,25-34,50-74K
+386,Steady or growing,Best customers,1,0,211.37,513.09,35-44,25-34K
+387,Down a little,"High value, gone quiet",1,0,1205.82,802.68,25-34,50-74K
+388,Down a little,Small but active,1,0,178.51,156.78,Not known,Not known
+389,Down a little,Best customers,1,0,2640.65,2073.67,35-44,150-174K
+390,Steady or growing,Small but active,1,0,196.12,254.14,45-54,25-34K
+391,No Jan-Mar spend,"High value, gone quiet",0,0,0.00,338.69,65+,25-34K
+392,Steady or growing,Best customers,1,0,1494.39,2190.32,35-44,250K+
+393,Steady or growing,Best customers,1,0,607.83,830.18,Not known,Not known
+394,Slipping,Good customers,1,1,504.17,247.97,Not known,Not known
+395,Down a little,Small but active,1,0,130.39,97.67,35-44,25-34K
+396,Steady or growing,Good customers,1,0,338.78,401.01,Not known,Not known
+397,Steady or growing,Best customers,1,0,772.77,835.78,Not known,Not known
+398,Down a little,Small and quiet,1,0,387.71,202.14,Not known,Not known
+399,Stopped,Small and quiet,1,1,7.99,0.00,Not known,Not known
+400,Steady or growing,Best customers,1,0,2447.86,3124.36,35-44,150-174K
+401,Steady or growing,"High value, gone quiet",1,0,53.77,839.61,Not known,Not known
+402,Slipping,Good customers,1,1,598.56,220.04,Not known,Not known
+403,No Jan-Mar spend,Small and quiet,0,0,0.00,144.48,Not known,Not known
+404,Down a little,Best customers,1,0,696.78,480.67,25-34,25-34K
+405,Steady or growing,"High value, gone quiet",1,0,263.54,397.63,Not known,Not known
+406,No Jan-Mar spend,Small but active,0,0,0.00,576.47,Not known,Not known
+407,No Jan-Mar spend,Small and quiet,0,0,0.00,51.21,Not known,Not known
+408,Down a little,"High value, gone quiet",1,0,645.69,559.42,Not known,Not known
+409,Steady or growing,"High value, gone quiet",1,0,571.85,583.12,19-24,25-34K
+410,Steady or growing,Small and quiet,1,0,152.46,223.66,55-64,35-49K
+411,Steady or growing,Best customers,1,0,1076.23,1643.37,35-44,Under 15K
+412,Down a little,Good customers,1,0,333.48,320.55,65+,15-24K
+413,Slipping,Best customers,1,1,1439.63,586.57,45-54,100-124K
+414,Slipping,Good customers,1,1,638.38,300.78,Not known,Not known
+415,Steady or growing,Small and quiet,1,0,41.13,67.73,Not known,Not known
+416,Slipping,Small and quiet,1,1,365.88,37.37,Not known,Not known
+417,Steady or growing,Good customers,1,0,204.38,480.67,45-54,35-49K
+418,Steady or growing,Best customers,1,0,689.54,1389.93,35-44,35-49K
+419,Slipping,Small and quiet,1,1,467.75,35.45,Not known,Not known
+420,Slipping,Small but active,1,1,301.86,8.58,Not known,Not known
+421,Down a little,Best customers,1,0,942.17,628.83,Not known,Not known
+422,Steady or growing,Small and quiet,1,0,63.50,148.37,Not known,Not known
+423,No Jan-Mar spend,Small and quiet,0,0,0.00,67.75,Not known,Not known
+424,Steady or growing,Good customers,1,0,105.63,1319.18,Not known,Not known
+425,Down a little,"High value, gone quiet",1,0,865.83,521.19,Not known,Not known
+426,Down a little,Best customers,1,0,1338.76,1112.46,45-54,50-74K
+427,Steady or growing,Small and quiet,1,0,131.08,230.41,Not known,Not known
+428,Slipping,"High value, gone quiet",1,1,684.20,316.04,19-24,50-74K
+429,Down a little,Small and quiet,1,0,88.69,75.45,Not known,Not known
+430,Steady or growing,Good customers,1,0,38.48,1132.90,Not known,Not known
+431,Steady or growing,Small and quiet,1,0,111.68,127.67,Not known,Not known
+432,Down a little,Good customers,1,0,523.71,446.26,19-24,25-34K
+433,Steady or growing,Small but active,1,0,83.30,116.58,Not known,Not known
+434,Down a little,Good customers,1,0,712.16,465.25,35-44,15-24K
+435,Steady or growing,Small but active,1,0,65.78,183.19,Not known,Not known
+436,Steady or growing,Small and quiet,1,0,199.30,361.95,Not known,Not known
+437,Steady or growing,"High value, gone quiet",1,0,630.14,636.16,25-34,50-74K
+438,Steady or growing,Best customers,1,0,165.43,1033.43,35-44,50-74K
+439,Steady or growing,Small and quiet,1,0,47.01,62.85,Not known,Not known
+440,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+441,Down a little,Good customers,1,0,378.12,308.34,45-54,50-74K
+442,Steady or growing,Good customers,1,0,170.30,617.03,25-34,15-24K
+443,Down a little,Good customers,1,0,582.23,516.16,45-54,25-34K
+444,Slipping,Small and quiet,1,1,286.71,115.27,Not known,Not known
+445,Slipping,"High value, gone quiet",1,1,417.41,55.48,Not known,Not known
+446,Steady or growing,Small but active,1,0,6.97,33.94,Not known,Not known
+447,Slipping,Small but active,1,1,295.09,116.26,Not known,Not known
+448,Steady or growing,Small but active,1,0,47.12,198.69,Not known,Not known
+449,Steady or growing,Small and quiet,1,0,22.21,106.46,Not known,Not known
+450,Steady or growing,Small but active,1,0,172.23,209.02,Not known,Not known
+451,Steady or growing,"High value, gone quiet",1,0,241.99,469.46,25-34,Under 15K
+452,Stopped,Small and quiet,1,1,178.95,0.00,Not known,Not known
+453,Down a little,Small and quiet,1,0,81.24,51.67,Not known,Not known
+454,Down a little,Best customers,1,0,1017.96,1010.89,55-64,35-49K
+455,Steady or growing,Small and quiet,1,0,39.75,42.19,Not known,Not known
+456,Down a little,Best customers,1,0,1006.08,726.20,19-24,50-74K
+457,Down a little,Small but active,1,0,165.44,160.97,Not known,Not known
+458,Slipping,Small and quiet,1,1,308.93,122.45,55-64,35-49K
+459,Down a little,Small and quiet,1,0,263.05,186.94,Not known,Not known
+460,Steady or growing,Small but active,1,0,94.59,155.28,65+,25-34K
+461,Steady or growing,Small and quiet,1,0,28.17,104.94,Not known,Not known
+462,Steady or growing,Small and quiet,1,0,109.51,228.41,65+,100-124K
+463,Steady or growing,Best customers,1,0,692.17,910.38,Not known,Not known
+464,Steady or growing,Good customers,1,0,260.90,536.83,65+,50-74K
+465,Down a little,Small and quiet,1,0,13.97,13.28,Not known,Not known
+466,Steady or growing,Small but active,1,0,20.50,209.38,Not known,Not known
+467,Steady or growing,Good customers,1,0,448.72,719.31,Not known,Not known
+468,Steady or growing,Best customers,1,0,965.50,1165.00,Not known,Not known
+469,Steady or growing,Best customers,1,0,699.61,1083.83,45-54,75-99K
+470,Down a little,"High value, gone quiet",1,0,271.04,227.28,Not known,Not known
+471,Steady or growing,Small and quiet,1,0,133.93,174.66,Not known,Not known
+472,Slipping,"High value, gone quiet",1,1,1224.82,200.46,Not known,Not known
+473,Steady or growing,Good customers,1,0,335.53,477.10,45-54,50-74K
+474,Steady or growing,Small but active,1,0,94.22,912.70,Not known,Not known
+475,Down a little,Small and quiet,1,0,299.80,184.82,Not known,Not known
+476,No Jan-Mar spend,Small but active,0,0,0.00,55.71,Not known,Not known
+477,Steady or growing,Small but active,1,0,30.22,153.67,Not known,Not known
+478,Down a little,Small and quiet,1,0,27.48,17.51,Not known,Not known
+479,Slipping,Small but active,1,1,109.72,54.00,Not known,Not known
+480,Steady or growing,"High value, gone quiet",1,0,44.93,626.23,Not known,Not known
+481,Down a little,Small but active,1,0,217.13,160.85,Not known,Not known
+482,Slipping,Small and quiet,1,1,256.45,37.82,Not known,Not known
+483,Steady or growing,"High value, gone quiet",1,0,184.09,366.61,45-54,35-49K
+484,Steady or growing,"High value, gone quiet",1,0,365.99,669.40,25-34,15-24K
+485,Steady or growing,Best customers,1,0,827.36,831.48,35-44,25-34K
+486,Down a little,Small and quiet,1,0,319.86,281.61,Not known,Not known
+487,No Jan-Mar spend,Small and quiet,0,0,0.00,43.90,Not known,Not known
+488,Steady or growing,Small but active,1,0,52.24,56.87,Not known,Not known
+489,Steady or growing,Best customers,1,0,827.26,1080.67,55-64,150-174K
+490,Steady or growing,Good customers,1,0,608.16,631.25,35-44,75-99K
+491,Steady or growing,Good customers,1,0,437.86,825.05,45-54,75-99K
+492,Steady or growing,"High value, gone quiet",1,0,1103.59,1123.76,45-54,50-74K
+493,Steady or growing,Best customers,1,0,609.49,821.58,55-64,50-74K
+495,Down a little,"High value, gone quiet",1,0,661.60,468.53,Not known,Not known
+496,No Jan-Mar spend,Small and quiet,0,0,0.00,131.92,Not known,Not known
+497,Down a little,Small and quiet,1,0,82.49,78.11,Not known,Not known
+498,Down a little,Small and quiet,1,0,112.47,106.63,Not known,Not known
+499,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+500,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+501,Steady or growing,Small and quiet,1,0,115.70,219.75,Not known,Not known
+502,Slipping,Small and quiet,1,1,192.47,24.30,Not known,Not known
+503,Steady or growing,Best customers,1,0,513.10,858.94,Not known,Not known
+504,Steady or growing,Small and quiet,1,0,32.72,158.78,Not known,Not known
+505,No Jan-Mar spend,Small but active,0,0,0.00,76.57,Not known,Not known
+506,Down a little,Small and quiet,1,0,207.45,198.26,Not known,Not known
+507,Slipping,Small and quiet,1,1,289.12,53.83,Not known,Not known
+508,Down a little,Small and quiet,1,0,253.07,170.65,Not known,Not known
+509,Down a little,Small and quiet,1,0,52.58,28.79,Not known,Not known
+510,Steady or growing,Best customers,1,0,1064.44,1073.88,35-44,250K+
+511,Down a little,Best customers,1,0,837.34,755.44,Not known,Not known
+513,Down a little,Best customers,1,0,1595.84,1575.95,45-54,75-99K
+514,Down a little,Good customers,1,0,419.88,381.68,Not known,Not known
+515,Slipping,Good customers,1,1,664.05,232.13,Not known,Not known
+516,Slipping,Small and quiet,1,1,30.14,13.42,Not known,Not known
+517,Down a little,Good customers,1,0,717.84,562.52,Not known,Not known
+518,Steady or growing,Best customers,1,0,440.15,1130.81,45-54,75-99K
+519,Slipping,Small and quiet,1,1,112.53,30.48,Not known,Not known
+520,Steady or growing,Small but active,1,0,223.35,258.23,Not known,Not known
+521,Steady or growing,Small but active,1,0,165.07,203.71,Not known,Not known
+522,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+523,Steady or growing,Best customers,1,0,134.34,2218.77,65+,35-49K
+524,Slipping,Small and quiet,1,1,106.92,29.08,Not known,Not known
+525,Steady or growing,Small but active,1,0,138.99,184.08,Not known,Not known
+526,Steady or growing,Good customers,1,0,363.26,913.47,45-54,50-74K
+527,Steady or growing,Good customers,1,0,554.87,562.14,45-54,50-74K
+528,Steady or growing,Small but active,1,0,54.98,167.80,Not known,Not known
+529,Stopped,Small and quiet,1,1,161.93,0.00,Not known,Not known
+530,Steady or growing,Small and quiet,1,0,129.11,192.24,Not known,Not known
+531,Steady or growing,Small and quiet,1,0,90.86,160.41,Not known,Not known
+532,No Jan-Mar spend,Small but active,0,0,0.00,22.97,Not known,Not known
+533,Down a little,"High value, gone quiet",1,0,525.02,364.73,Not known,Not known
+534,Steady or growing,Small but active,1,0,218.54,225.83,45-54,35-49K
+535,Down a little,Small and quiet,1,0,161.89,120.13,Not known,Not known
+536,Slipping,Small but active,1,1,380.55,81.26,Not known,Not known
+537,Slipping,Small but active,1,1,414.85,136.74,Not known,Not known
+538,Steady or growing,"High value, gone quiet",1,0,418.45,941.09,Not known,Not known
+539,Steady or growing,Small but active,1,0,5.00,646.36,Not known,Not known
+540,Steady or growing,Good customers,1,0,274.58,1057.82,25-34,50-74K
+541,Steady or growing,Small and quiet,1,0,181.25,287.89,Not known,Not known
+542,Steady or growing,Small but active,1,0,299.04,391.13,25-34,35-49K
+543,Steady or growing,Good customers,1,0,439.94,715.15,35-44,35-49K
+544,Slipping,Small and quiet,1,1,430.30,14.98,Not known,Not known
+545,Steady or growing,Good customers,1,0,337.96,400.32,Not known,Not known
+546,Down a little,"High value, gone quiet",1,0,458.74,294.87,45-54,50-74K
+547,Slipping,Small and quiet,1,1,238.34,36.05,Not known,Not known
+548,Down a little,Good customers,1,0,917.60,496.41,35-44,75-99K
+549,Slipping,Small and quiet,1,1,149.30,59.19,Not known,Not known
+550,Steady or growing,Small and quiet,1,0,32.73,49.99,Not known,Not known
+551,Steady or growing,Small and quiet,1,0,86.14,218.58,Not known,Not known
+552,Steady or growing,"High value, gone quiet",1,0,259.68,511.04,Not known,Not known
+553,Steady or growing,Best customers,1,0,959.22,1036.37,45-54,75-99K
+554,Steady or growing,Small and quiet,1,0,22.03,534.73,Not known,Not known
+555,Slipping,Small and quiet,1,1,101.69,13.34,Not known,Not known
+556,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+557,Down a little,Small and quiet,1,0,127.58,109.44,Not known,Not known
+558,Down a little,"High value, gone quiet",1,0,518.20,347.15,Not known,Not known
+559,Stopped,Small and quiet,1,1,30.05,0.00,Not known,Not known
+560,Steady or growing,Best customers,1,0,733.35,1333.95,19-24,35-49K
+561,Steady or growing,Small but active,1,0,47.06,475.06,Not known,Not known
+562,Steady or growing,Good customers,1,0,437.89,622.99,Not known,Not known
+563,Down a little,"High value, gone quiet",1,0,553.06,284.82,Not known,Not known
+564,Steady or growing,Small but active,1,0,91.42,223.67,Not known,Not known
+565,Down a little,Small and quiet,1,0,34.34,18.65,Not known,Not known
+566,Stopped,Small and quiet,1,1,129.09,0.00,Not known,Not known
+567,Steady or growing,Good customers,1,0,298.16,724.64,19-24,25-34K
+568,Steady or growing,Best customers,1,0,399.27,1925.73,Not known,Not known
+569,Slipping,"High value, gone quiet",1,1,1154.07,535.74,35-44,250K+
+570,Steady or growing,Small and quiet,1,0,116.83,263.92,Not known,Not known
+571,Down a little,Small and quiet,1,0,252.28,154.44,Not known,Not known
+572,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+573,Slipping,"High value, gone quiet",1,1,439.39,182.98,Not known,Not known
+574,Steady or growing,Best customers,1,0,861.86,1348.27,35-44,75-99K
+575,Down a little,Best customers,1,0,1675.43,1564.79,35-44,50-74K
+576,Slipping,"High value, gone quiet",1,1,835.29,274.30,55-64,35-49K
+577,Steady or growing,Good customers,1,0,395.11,940.39,Not known,Not known
+578,Steady or growing,Good customers,1,0,380.04,393.00,25-34,50-74K
+579,Slipping,Small and quiet,1,1,43.88,11.19,Not known,Not known
+580,Steady or growing,Small but active,1,0,178.67,191.51,Not known,Not known
+581,Down a little,Best customers,1,0,642.58,588.47,Not known,Not known
+582,Steady or growing,Good customers,1,0,447.48,744.01,45-54,125-149K
+583,Steady or growing,"High value, gone quiet",1,0,439.28,681.22,35-44,15-24K
+584,Stopped,Small and quiet,1,1,135.74,0.00,Not known,Not known
+585,Down a little,Small and quiet,1,0,81.04,79.78,Not known,Not known
+586,Steady or growing,Best customers,1,0,981.46,1017.02,19-24,35-49K
+587,Steady or growing,Small and quiet,1,0,26.54,41.68,Not known,Not known
+588,Down a little,Best customers,1,0,1607.75,1348.48,35-44,50-74K
+589,Slipping,Small and quiet,1,1,73.64,4.19,Not known,Not known
+590,No Jan-Mar spend,Small and quiet,0,0,0.00,288.27,Not known,Not known
+591,Slipping,Best customers,1,1,2111.20,893.32,Not known,Not known
+592,Steady or growing,Small but active,1,0,95.58,125.97,Not known,Not known
+593,Steady or growing,Small but active,1,0,64.20,141.18,35-44,35-49K
+594,Slipping,Good customers,1,1,469.10,218.44,Not known,Not known
+595,Down a little,Good customers,1,0,380.50,346.42,25-34,35-49K
+596,Steady or growing,Good customers,1,0,505.04,624.95,45-54,15-24K
+597,Steady or growing,"High value, gone quiet",1,0,667.54,898.47,19-24,Under 15K
+598,Steady or growing,Good customers,1,0,512.99,654.52,35-44,25-34K
+599,No Jan-Mar spend,Small but active,0,0,0.00,29.43,Not known,Not known
+600,Down a little,Best customers,1,0,1115.81,973.88,Not known,Not known
+601,Slipping,"High value, gone quiet",1,1,923.05,283.27,35-44,100-124K
+602,No Jan-Mar spend,Good customers,0,0,0.00,713.97,Not known,Not known
+603,Slipping,Small but active,1,1,207.71,13.15,Not known,Not known
+604,Steady or growing,Small but active,1,0,152.84,274.30,Not known,Not known
+605,Steady or growing,Best customers,1,0,927.02,1314.01,25-34,75-99K
+606,Down a little,Good customers,1,0,449.86,381.92,45-54,35-49K
+607,Slipping,Small and quiet,1,1,714.07,21.44,45-54,125-149K
+608,Down a little,Best customers,1,0,803.70,776.26,25-34,25-34K
+609,Steady or growing,"High value, gone quiet",1,0,129.05,227.37,45-54,50-74K
+610,Down a little,Small and quiet,1,0,77.71,57.82,Not known,Not known
+611,Steady or growing,"High value, gone quiet",1,0,131.00,679.85,Not known,Not known
+612,Steady or growing,Good customers,1,0,643.57,896.70,Not known,Not known
+613,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+614,Steady or growing,Good customers,1,0,458.18,475.89,35-44,15-24K
+615,Steady or growing,Small and quiet,1,0,56.54,107.45,Not known,Not known
+616,No Jan-Mar spend,Small and quiet,0,0,0.00,31.43,Not known,Not known
+617,Steady or growing,Small and quiet,1,0,15.63,110.02,Not known,Not known
+618,Down a little,Best customers,1,0,1629.23,1271.08,Not known,Not known
+619,No Jan-Mar spend,Small and quiet,0,0,0.00,75.45,Not known,Not known
+620,No Jan-Mar spend,Small and quiet,0,0,0.00,6.20,Not known,Not known
+621,Steady or growing,Good customers,1,0,296.67,625.37,45-54,35-49K
+622,Down a little,Good customers,1,0,544.46,357.63,35-44,15-24K
+623,Slipping,"High value, gone quiet",1,1,1125.13,165.85,45-54,35-49K
+624,Steady or growing,Best customers,1,0,685.21,1360.71,45-54,50-74K
+625,Steady or growing,Small and quiet,1,0,56.80,102.74,Not known,Not known
+626,Slipping,Small and quiet,1,1,191.05,24.71,Not known,Not known
+627,Steady or growing,Small and quiet,1,0,74.22,213.19,Not known,Not known
+628,Down a little,Small and quiet,1,0,244.36,212.62,Not known,Not known
+629,Slipping,Small and quiet,1,1,88.18,4.99,Not known,Not known
+630,Steady or growing,Best customers,1,0,677.59,1164.61,35-44,35-49K
+631,Steady or growing,Best customers,1,0,897.92,1513.98,65+,100-124K
+632,Steady or growing,"High value, gone quiet",1,0,315.37,328.64,Not known,Not known
+633,Steady or growing,Best customers,1,0,815.22,985.08,Not known,Not known
+634,Stopped,Small and quiet,1,1,683.64,0.00,Not known,Not known
+635,Slipping,Small and quiet,1,1,21.63,8.97,Not known,Not known
+636,Down a little,Best customers,1,0,1418.69,1234.38,Not known,Not known
+637,Down a little,Good customers,1,0,519.01,483.64,Not known,Not known
+638,Down a little,Best customers,1,0,1367.10,1258.38,Not known,Not known
+639,Steady or growing,Small and quiet,1,0,57.64,157.09,Not known,Not known
+640,Stopped,Small and quiet,1,1,391.34,0.00,Not known,Not known
+641,Steady or growing,Best customers,1,0,1561.97,2017.07,Not known,Not known
+642,Slipping,"High value, gone quiet",1,1,641.52,93.29,Not known,Not known
+643,Steady or growing,Small and quiet,1,0,68.68,240.04,Not known,Not known
+644,Down a little,Good customers,1,0,417.57,390.71,65+,75-99K
+645,Stopped,Small and quiet,1,1,49.78,0.00,Not known,Not known
+646,Down a little,Small and quiet,1,0,112.19,68.73,Not known,Not known
+647,Down a little,Best customers,1,0,822.62,811.57,35-44,50-74K
+648,Steady or growing,Good customers,1,0,326.83,361.26,Not known,Not known
+649,Stopped,Small and quiet,1,1,110.68,0.00,Not known,Not known
+650,Slipping,Small and quiet,1,1,190.05,10.45,Not known,Not known
+651,Stopped,Small and quiet,1,1,67.43,0.00,Not known,Not known
+652,Down a little,Small and quiet,1,0,194.65,185.49,Not known,Not known
+653,Down a little,"High value, gone quiet",1,0,1835.62,1625.72,Not known,Not known
+654,Steady or growing,Small but active,1,0,247.37,445.63,Not known,Not known
+655,Steady or growing,Small but active,1,0,167.26,535.41,Not known,Not known
+656,Steady or growing,"High value, gone quiet",1,0,741.92,1093.56,Not known,Not known
+657,Slipping,Small and quiet,1,1,15.67,4.99,Not known,Not known
+658,Down a little,Small but active,1,0,339.47,173.49,Not known,Not known
+659,Steady or growing,Small and quiet,1,0,127.33,144.41,Not known,Not known
+660,Down a little,Best customers,1,0,1144.71,672.08,55-64,50-74K
+661,Steady or growing,Best customers,1,0,1166.32,1225.37,45-54,50-74K
+662,Slipping,Small and quiet,1,1,103.45,50.78,Not known,Not known
+663,Steady or growing,Good customers,1,0,443.03,490.91,Not known,Not known
+664,Steady or growing,Small but active,1,0,128.35,248.47,Not known,Not known
+665,Down a little,Small and quiet,1,0,53.74,39.66,Not known,Not known
+666,Steady or growing,Small and quiet,1,0,211.63,264.04,Not known,Not known
+667,Steady or growing,Small and quiet,1,0,126.25,369.87,Not known,Not known
+668,Down a little,Small and quiet,1,0,209.05,153.05,Not known,Not known
+669,Down a little,"High value, gone quiet",1,0,1255.32,837.76,Not known,Not known
+670,Steady or growing,Best customers,1,0,615.88,793.52,55-64,35-49K
+671,Steady or growing,Good customers,1,0,481.64,635.41,35-44,35-49K
+672,Steady or growing,Small but active,1,0,197.13,389.26,35-44,25-34K
+673,Steady or growing,Small and quiet,1,0,32.77,205.23,Not known,Not known
+674,Steady or growing,"High value, gone quiet",1,0,653.46,1031.90,Not known,Not known
+675,Down a little,Best customers,1,0,704.59,545.49,35-44,50-74K
+676,Down a little,Best customers,1,0,1852.51,1707.72,Not known,Not known
+677,Slipping,Small and quiet,1,1,187.54,7.27,Not known,Not known
+678,Stopped,Small and quiet,1,1,27.73,0.00,Not known,Not known
+679,Down a little,Best customers,1,0,647.31,512.28,Not known,Not known
+680,Steady or growing,Good customers,1,0,441.23,596.27,45-54,50-74K
+681,Down a little,"High value, gone quiet",1,0,370.02,321.46,Not known,Not known
+682,Steady or growing,"High value, gone quiet",1,0,30.35,242.26,65+,125-149K
+683,No Jan-Mar spend,Small and quiet,0,0,0.00,9.61,Not known,Not known
+684,Slipping,"High value, gone quiet",1,1,548.23,137.76,Not known,Not known
+685,Steady or growing,Best customers,1,0,537.13,816.47,35-44,Under 15K
+686,Slipping,Small and quiet,1,1,168.99,19.62,Not known,Not known
+687,Steady or growing,"High value, gone quiet",1,0,566.38,660.92,Not known,Not known
+688,Slipping,"High value, gone quiet",1,1,848.67,401.70,35-44,125-149K
+689,Stopped,Small and quiet,1,1,1.99,0.00,Not known,Not known
+690,Slipping,Best customers,1,1,1063.43,420.82,65+,15-24K
+691,Down a little,"High value, gone quiet",1,0,363.06,256.47,Not known,Not known
+692,Steady or growing,"High value, gone quiet",1,0,503.28,663.41,65+,35-49K
+693,Down a little,"High value, gone quiet",1,0,655.20,360.01,45-54,15-24K
+694,Steady or growing,Small but active,1,0,92.23,147.25,Not known,Not known
+695,Steady or growing,Best customers,1,0,1263.66,1837.17,35-44,35-49K
+696,Down a little,Best customers,1,0,2273.87,2076.26,35-44,50-74K
+697,Slipping,"High value, gone quiet",1,1,447.00,93.33,Not known,Not known
+698,Steady or growing,Small and quiet,1,0,44.22,135.97,Not known,Not known
+699,Steady or growing,"High value, gone quiet",1,0,1174.74,1261.57,45-54,50-74K
+700,Down a little,Good customers,1,0,1046.23,524.95,Not known,Not known
+701,Steady or growing,Good customers,1,0,539.71,691.38,Not known,Not known
+702,Down a little,Best customers,1,0,1461.74,1118.39,Not known,Not known
+703,Steady or growing,"High value, gone quiet",1,0,1044.19,1541.16,Not known,Not known
+704,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+705,Down a little,Small but active,1,0,189.20,176.46,Not known,Not known
+706,Steady or growing,Best customers,1,0,440.12,670.91,45-54,50-74K
+707,Down a little,Best customers,1,0,3160.22,2863.76,25-34,100-124K
+708,Steady or growing,"High value, gone quiet",1,0,304.72,311.95,35-44,100-124K
+709,Down a little,Best customers,1,0,1243.55,721.36,Not known,Not known
+710,Steady or growing,Good customers,1,0,391.81,566.77,Not known,Not known
+711,Steady or growing,Small but active,1,0,22.21,143.20,Not known,Not known
+712,Steady or growing,Best customers,1,0,1405.33,1460.01,65+,50-74K
+713,Steady or growing,Small and quiet,1,0,16.22,103.02,Not known,Not known
+714,Steady or growing,Good customers,1,0,381.76,793.45,55-64,15-24K
+715,Steady or growing,Good customers,1,0,269.63,569.40,55-64,15-24K
+716,Slipping,Small and quiet,1,1,328.08,107.34,45-54,75-99K
+717,Steady or growing,Small and quiet,1,0,43.92,71.68,Not known,Not known
+718,Down a little,Best customers,1,0,3042.83,2248.06,45-54,25-34K
+719,Steady or growing,Small and quiet,1,0,91.08,177.48,Not known,Not known
+720,Steady or growing,Small but active,1,0,207.03,270.03,Not known,Not known
+721,Slipping,Small and quiet,1,1,139.04,46.85,Not known,Not known
+722,Steady or growing,Best customers,1,0,1033.45,1141.24,35-44,50-74K
+723,Steady or growing,Small but active,1,0,66.62,372.79,Not known,Not known
+724,No Jan-Mar spend,Small and quiet,0,0,0.00,59.19,Not known,Not known
+725,Down a little,Best customers,1,0,972.62,709.57,45-54,25-34K
+726,Down a little,Good customers,1,0,330.47,305.11,Not known,Not known
+727,Down a little,"High value, gone quiet",1,0,607.96,556.92,Not known,Not known
+728,Slipping,Best customers,1,1,2201.40,319.07,Not known,Not known
+729,Down a little,Small and quiet,1,0,312.50,176.96,Not known,Not known
+730,Down a little,Small but active,1,0,167.89,155.29,Not known,Not known
+731,Slipping,"High value, gone quiet",1,1,656.34,291.84,45-54,35-49K
+732,Steady or growing,Good customers,1,0,747.16,912.31,55-64,75-99K
+733,Down a little,"High value, gone quiet",1,0,490.63,434.21,45-54,75-99K
+734,Steady or growing,Small and quiet,1,0,148.70,231.66,Not known,Not known
+735,Steady or growing,Small but active,1,0,11.18,175.58,Not known,Not known
+736,Steady or growing,Good customers,1,0,127.09,1222.99,Not known,Not known
+737,Steady or growing,Small but active,1,0,17.49,303.64,Not known,Not known
+738,Down a little,Small and quiet,1,0,461.37,346.00,Not known,Not known
+739,Stopped,Small and quiet,1,1,8.47,0.00,Not known,Not known
+740,Down a little,Best customers,1,0,1108.45,1106.27,45-54,175-199K
+741,Down a little,Good customers,1,0,624.50,443.65,65+,50-74K
+742,Slipping,Good customers,1,1,714.85,266.46,35-44,15-24K
+743,Slipping,Small but active,1,1,419.63,172.41,Not known,Not known
+744,Steady or growing,Best customers,1,0,534.48,1149.27,Not known,Not known
+745,Down a little,Best customers,1,0,951.82,805.49,Not known,Not known
+746,Steady or growing,Small and quiet,1,0,67.01,139.62,Not known,Not known
+747,Steady or growing,Small but active,1,0,141.11,162.17,Not known,Not known
+748,No Jan-Mar spend,"High value, gone quiet",0,0,0.00,85.05,45-54,Under 15K
+749,Stopped,Small and quiet,1,1,447.52,0.00,Not known,Not known
+750,No Jan-Mar spend,Small but active,0,0,0.00,296.23,Not known,Not known
+751,Steady or growing,Small and quiet,1,0,17.37,190.71,Not known,Not known
+752,Slipping,"High value, gone quiet",1,1,935.15,143.97,35-44,75-99K
+753,Steady or growing,Small but active,1,0,215.02,604.18,45-54,75-99K
+754,Down a little,Small and quiet,1,0,333.11,198.67,Not known,Not known
+755,Slipping,Best customers,1,1,1868.56,907.10,35-44,50-74K
+756,Steady or growing,Small and quiet,1,0,29.82,193.05,Not known,Not known
+757,Steady or growing,"High value, gone quiet",1,0,235.93,258.42,Not known,Not known
+758,Steady or growing,Small and quiet,1,0,8.37,66.56,Not known,Not known
+759,Steady or growing,Small but active,1,0,26.22,265.02,Not known,Not known
+760,Stopped,Small and quiet,1,1,413.95,0.00,Not known,Not known
+761,Steady or growing,Best customers,1,0,640.63,1748.89,25-34,125-149K
+762,Steady or growing,Best customers,1,0,1167.21,1451.50,35-44,125-149K
+763,Down a little,"High value, gone quiet",1,0,453.99,268.43,Not known,Not known
+764,Steady or growing,Good customers,1,0,373.12,745.81,35-44,50-74K
+765,Slipping,Small and quiet,1,1,158.18,70.39,Not known,Not known
+766,Down a little,"High value, gone quiet",1,0,1278.51,1223.61,45-54,150-174K
+767,Slipping,Small and quiet,1,1,75.35,34.21,Not known,Not known
+768,Steady or growing,Best customers,1,0,805.44,1160.91,35-44,50-74K
+769,Steady or growing,Small but active,1,0,108.88,221.02,Not known,Not known
+770,Down a little,Good customers,1,0,469.83,396.81,25-34,50-74K
+771,Steady or growing,Best customers,1,0,1109.03,1501.72,45-54,50-74K
+772,Slipping,Small and quiet,1,1,129.36,3.02,Not known,Not known
+773,Steady or growing,Small and quiet,1,0,40.87,298.71,Not known,Not known
+774,Slipping,Small and quiet,1,1,101.67,8.38,Not known,Not known
+775,Stopped,Small and quiet,1,1,266.07,0.00,Not known,Not known
+776,Slipping,Small but active,1,1,631.41,232.77,Not known,Not known
+777,No Jan-Mar spend,"High value, gone quiet",0,0,0.00,1109.86,Not known,Not known
+778,Slipping,Small and quiet,1,1,274.13,73.00,Not known,Not known
+779,Steady or growing,"High value, gone quiet",1,0,361.85,579.11,65+,125-149K
+780,Stopped,Small and quiet,1,1,58.30,0.00,Not known,Not known
+781,Steady or growing,Small but active,1,0,285.53,480.51,Not known,Not known
+782,Slipping,Small and quiet,1,1,367.06,108.31,Not known,Not known
+783,Slipping,Small and quiet,1,1,81.48,35.45,Not known,Not known
+784,Steady or growing,Good customers,1,0,376.40,460.50,45-54,100-124K
+785,Steady or growing,Small but active,1,0,21.15,395.83,65+,75-99K
+786,Down a little,"High value, gone quiet",1,0,1448.11,997.73,19-24,75-99K
+787,Down a little,"High value, gone quiet",1,0,417.46,366.00,25-34,25-34K
+788,Down a little,Best customers,1,0,1423.99,926.44,25-34,Under 15K
+789,No Jan-Mar spend,Small but active,0,0,0.00,138.65,Not known,Not known
+790,Steady or growing,"High value, gone quiet",1,0,293.48,841.97,45-54,50-74K
+791,No Jan-Mar spend,Small and quiet,0,0,0.00,125.72,Not known,Not known
+792,No Jan-Mar spend,Small and quiet,0,0,0.00,55.30,Not known,Not known
+793,Steady or growing,Small but active,1,0,51.14,352.14,Not known,Not known
+794,Steady or growing,Small and quiet,1,0,270.13,282.18,Not known,Not known
+795,Slipping,Small and quiet,1,1,124.29,54.12,Not known,Not known
+796,Slipping,Small and quiet,1,1,81.02,36.52,Not known,Not known
+797,Down a little,Good customers,1,0,696.67,404.22,25-34,75-99K
+798,Down a little,Small but active,1,0,376.79,222.15,Not known,Not known
+799,Down a little,"High value, gone quiet",1,0,488.99,271.49,Not known,Not known
+800,Steady or growing,Best customers,1,0,1417.11,1699.54,25-34,35-49K
+801,Steady or growing,Small and quiet,1,0,184.22,290.42,Not known,Not known
+802,Steady or growing,Small but active,1,0,168.14,282.24,65+,35-49K
+803,Down a little,Small but active,1,0,222.78,194.16,25-34,75-99K
+804,Slipping,Good customers,1,1,755.89,332.51,Not known,Not known
+805,Steady or growing,Best customers,1,0,700.68,1048.41,Not known,Not known
+806,Down a little,"High value, gone quiet",1,0,883.59,875.14,35-44,75-99K
+807,Down a little,Good customers,1,0,706.66,470.67,Not known,Not known
+808,Down a little,Good customers,1,0,452.39,279.70,45-54,75-99K
+809,Down a little,Small but active,1,0,109.00,91.51,Not known,Not known
+810,Down a little,Small and quiet,1,0,94.68,71.31,Not known,Not known
+811,Steady or growing,Small but active,1,0,79.52,185.95,Not known,Not known
+812,Steady or growing,Small and quiet,1,0,44.34,63.58,Not known,Not known
+813,Steady or growing,Small and quiet,1,0,34.28,263.68,Not known,Not known
+814,No Jan-Mar spend,Small and quiet,0,0,0.00,148.98,Not known,Not known
+815,No Jan-Mar spend,Small and quiet,0,0,0.00,171.59,Not known,Not known
+816,Down a little,Good customers,1,0,395.66,305.38,25-34,50-74K
+817,Steady or growing,Best customers,1,0,637.51,737.96,35-44,150-174K
+818,Steady or growing,Small and quiet,1,0,33.22,1064.34,Not known,Not known
+819,Steady or growing,Small and quiet,1,0,9.52,52.91,Not known,Not known
+820,Steady or growing,Good customers,1,0,169.53,761.03,Not known,Not known
+821,Steady or growing,Small and quiet,1,0,17.83,126.52,Not known,Not known
+822,Down a little,Small and quiet,1,0,105.49,60.45,Not known,Not known
+823,Down a little,Good customers,1,0,479.13,320.52,35-44,50-74K
+824,Steady or growing,Small and quiet,1,0,153.20,242.26,Not known,Not known
+825,Down a little,"High value, gone quiet",1,0,1551.46,1149.58,45-54,175-199K
+826,No Jan-Mar spend,Small but active,0,0,0.00,72.10,Not known,Not known
+827,Slipping,Small and quiet,1,1,12.39,2.19,Not known,Not known
+828,Stopped,Small and quiet,1,1,360.16,0.00,Not known,Not known
+829,No Jan-Mar spend,Small and quiet,0,0,0.00,482.34,Not known,Not known
+830,Down a little,Small and quiet,1,0,150.99,106.96,Not known,Not known
+831,Steady or growing,Best customers,1,0,1263.58,1571.31,45-54,50-74K
+832,Slipping,Small and quiet,1,1,68.02,25.56,Not known,Not known
+833,Slipping,Small and quiet,1,1,359.84,116.47,Not known,Not known
+834,Slipping,Small and quiet,1,1,18.28,1.00,Not known,Not known
+835,Steady or growing,Small and quiet,1,0,14.39,50.90,Not known,Not known
+836,Slipping,Small and quiet,1,1,352.24,34.63,Not known,Not known
+837,Steady or growing,Small and quiet,1,0,26.73,110.20,Not known,Not known
+838,Steady or growing,Small but active,1,0,59.09,66.06,Not known,Not known
+839,No Jan-Mar spend,Small but active,0,0,0.00,86.48,Not known,Not known
+840,Steady or growing,Best customers,1,0,1962.50,2417.90,35-44,75-99K
+841,Steady or growing,Good customers,1,0,193.90,603.50,Not known,Not known
+842,Down a little,Best customers,1,0,1496.37,1308.49,Not known,Not known
+843,Steady or growing,"High value, gone quiet",1,0,310.08,906.61,Not known,Not known
+844,Down a little,"High value, gone quiet",1,0,867.11,765.53,45-54,200-249K
+845,Slipping,Best customers,1,1,1018.86,493.88,19-24,50-74K
+846,Steady or growing,Small and quiet,1,0,9.93,383.14,Not known,Not known
+847,Steady or growing,Small but active,1,0,107.81,420.58,Not known,Not known
+848,Steady or growing,"High value, gone quiet",1,0,407.04,619.77,Not known,Not known
+849,Down a little,"High value, gone quiet",1,0,829.39,679.97,Not known,Not known
+850,Steady or growing,Small and quiet,1,0,138.42,284.84,Not known,Not known
+851,Stopped,Small and quiet,1,1,8.37,0.00,Not known,Not known
+852,Down a little,Small but active,1,0,263.84,160.76,25-34,35-49K
+853,Down a little,"High value, gone quiet",1,0,2048.07,1894.12,25-34,175-199K
+854,Down a little,Small and quiet,1,0,38.23,26.89,Not known,Not known
+855,Steady or growing,Best customers,1,0,661.33,1007.10,Not known,Not known
+856,Steady or growing,"High value, gone quiet",1,0,483.11,912.20,55-64,35-49K
+857,Down a little,"High value, gone quiet",1,0,722.95,639.52,65+,35-49K
+858,Steady or growing,Small and quiet,1,0,29.40,61.38,Not known,Not known
+859,Steady or growing,Best customers,1,0,659.16,1001.85,25-34,50-74K
+860,No Jan-Mar spend,Small and quiet,0,0,0.00,6.79,Not known,Not known
+861,Stopped,Small and quiet,1,1,53.34,0.00,Not known,Not known
+862,Steady or growing,"High value, gone quiet",1,0,193.50,277.40,Not known,Not known
+863,Steady or growing,Good customers,1,0,52.46,761.57,45-54,15-24K
+864,Steady or growing,Best customers,1,0,1085.26,1410.09,35-44,15-24K
+865,Steady or growing,Small but active,1,0,45.99,688.79,35-44,75-99K
+866,Steady or growing,Best customers,1,0,927.37,1043.48,45-54,15-24K
+867,Steady or growing,Best customers,1,0,797.91,874.09,45-54,75-99K
+868,Down a little,Best customers,1,0,1225.24,984.24,65+,35-49K
+869,Steady or growing,Small but active,1,0,235.55,245.01,Not known,Not known
+870,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+871,Down a little,"High value, gone quiet",1,0,2020.44,1332.72,35-44,200-249K
+872,No Jan-Mar spend,Small and quiet,0,0,0.00,68.70,Not known,Not known
+873,Steady or growing,"High value, gone quiet",1,0,318.00,500.54,Not known,Not known
+874,Stopped,Small and quiet,1,1,16.17,0.00,Not known,Not known
+875,Down a little,Small and quiet,1,0,103.80,102.47,25-34,25-34K
+876,Down a little,Best customers,1,0,1142.08,730.45,Not known,Not known
+877,Down a little,"High value, gone quiet",1,0,493.26,467.18,Not known,Not known
+878,Down a little,Best customers,1,0,1097.50,654.09,25-34,35-49K
+879,Steady or growing,Good customers,1,0,303.85,603.92,35-44,50-74K
+880,No Jan-Mar spend,Small and quiet,0,0,0.00,5.96,Not known,Not known
+881,Slipping,"High value, gone quiet",1,1,774.19,227.98,Not known,Not known
+882,Steady or growing,Good customers,1,0,376.39,587.16,45-54,50-74K
+883,Steady or growing,"High value, gone quiet",1,0,1159.69,1379.78,35-44,35-49K
+884,Steady or growing,Small and quiet,1,0,81.39,119.08,Not known,Not known
+885,Slipping,Good customers,1,1,446.38,201.71,Not known,Not known
+886,Slipping,Good customers,1,1,599.91,263.74,35-44,100-124K
+887,Steady or growing,Small and quiet,1,0,111.83,123.45,Not known,Not known
+888,Steady or growing,"High value, gone quiet",1,0,1523.27,1650.01,25-34,150-174K
+889,Steady or growing,Best customers,1,0,1711.14,2026.47,25-34,50-74K
+890,Slipping,Small and quiet,1,1,194.61,32.68,Not known,Not known
+891,Steady or growing,"High value, gone quiet",1,0,1010.26,1016.05,Not known,Not known
+892,Down a little,Small and quiet,1,0,68.39,51.71,Not known,Not known
+893,Steady or growing,Best customers,1,0,333.19,1444.77,Not known,Not known
+894,No Jan-Mar spend,Small and quiet,0,0,0.00,126.88,Not known,Not known
+895,Steady or growing,Best customers,1,0,873.10,1606.18,45-54,150-174K
+896,Slipping,"High value, gone quiet",1,1,1189.01,430.22,Not known,Not known
+897,Steady or growing,Small and quiet,1,0,69.76,182.09,Not known,Not known
+898,Steady or growing,"High value, gone quiet",1,0,1206.96,1363.32,55-64,125-149K
+899,Steady or growing,Small and quiet,1,0,17.97,91.60,Not known,Not known
+900,Steady or growing,Best customers,1,0,2177.24,2182.94,35-44,35-49K
+901,Down a little,"High value, gone quiet",1,0,546.61,428.16,Not known,Not known
+902,Steady or growing,Small and quiet,1,0,17.13,21.98,Not known,Not known
+903,Slipping,"High value, gone quiet",1,1,707.75,342.14,35-44,35-49K
+904,Steady or growing,Small but active,1,0,64.93,180.65,Not known,Not known
+905,Steady or growing,Small but active,1,0,18.95,153.79,Not known,Not known
+906,Slipping,"High value, gone quiet",1,1,1194.56,574.17,55-64,Under 15K
+907,Down a little,Small but active,1,0,268.61,209.93,Not known,Not known
+908,Down a little,"High value, gone quiet",1,0,892.72,731.62,45-54,100-124K
+909,Slipping,Best customers,1,1,2233.85,775.14,Not known,Not known
+910,No Jan-Mar spend,Small and quiet,0,0,0.00,588.58,Not known,Not known
+911,Steady or growing,Best customers,1,0,652.90,796.20,25-34,125-149K
+912,Steady or growing,Small and quiet,1,0,9.15,267.66,Not known,Not known
+913,Slipping,Small and quiet,1,1,216.90,40.95,Not known,Not known
+914,Steady or growing,Good customers,1,0,240.70,391.50,45-54,15-24K
+915,Steady or growing,Small but active,1,0,135.90,173.66,45-54,15-24K
+916,Steady or growing,Good customers,1,0,165.36,844.48,Not known,Not known
+917,Steady or growing,Small and quiet,1,0,35.99,146.13,Not known,Not known
+918,Slipping,Small and quiet,1,1,148.61,20.00,Not known,Not known
+919,Down a little,Small but active,1,0,264.37,202.13,Not known,Not known
+920,Steady or growing,Best customers,1,0,485.95,1579.90,45-54,35-49K
+921,No Jan-Mar spend,Small and quiet,0,0,0.00,26.41,Not known,Not known
+922,Steady or growing,"High value, gone quiet",1,0,179.30,685.30,45-54,35-49K
+923,Steady or growing,Good customers,1,0,377.04,569.45,Not known,Not known
+924,Steady or growing,Small and quiet,1,0,270.89,376.71,Not known,Not known
+925,Steady or growing,Small but active,1,0,6.34,86.49,Not known,Not known
+926,Down a little,"High value, gone quiet",1,0,989.13,630.95,35-44,Under 15K
+927,Down a little,Small but active,1,0,241.45,133.30,Not known,Not known
+928,Steady or growing,Good customers,1,0,280.73,630.39,Not known,Not known
+929,Steady or growing,Best customers,1,0,502.68,1089.72,45-54,25-34K
+930,Steady or growing,Small and quiet,1,0,86.95,115.92,Not known,Not known
+931,Steady or growing,"High value, gone quiet",1,0,461.06,770.05,Not known,Not known
+932,Steady or growing,"High value, gone quiet",1,0,720.03,1110.60,19-24,15-24K
+933,Steady or growing,"High value, gone quiet",1,0,26.93,446.37,Not known,Not known
+934,Steady or growing,Best customers,1,0,1573.79,1987.18,45-54,Under 15K
+935,Steady or growing,Small but active,1,0,126.84,164.08,Not known,Not known
+936,Steady or growing,Best customers,1,0,1179.60,1238.33,Not known,Not known
+937,Steady or growing,Small but active,1,0,179.32,301.19,Not known,Not known
+938,Slipping,Small and quiet,1,1,151.56,59.35,Not known,Not known
+939,Steady or growing,Best customers,1,0,94.73,1207.38,45-54,75-99K
+940,Steady or growing,Small and quiet,1,0,95.34,167.23,Not known,Not known
+941,Slipping,Small but active,1,1,423.95,121.95,19-24,200-249K
+942,Down a little,"High value, gone quiet",1,0,1326.13,1063.99,Not known,Not known
+943,Slipping,Best customers,1,1,1066.49,249.74,Not known,Not known
+944,Steady or growing,"High value, gone quiet",1,0,205.43,383.86,Not known,Not known
+945,Steady or growing,"High value, gone quiet",1,0,128.15,624.87,Not known,Not known
+946,Steady or growing,Good customers,1,0,430.28,488.05,19-24,Under 15K
+947,Down a little,Small but active,1,0,385.81,270.86,65+,35-49K
+948,Stopped,Small and quiet,1,1,14.35,0.00,Not known,Not known
+949,Down a little,Best customers,1,0,877.63,816.06,25-34,50-74K
+950,Down a little,"High value, gone quiet",1,0,325.51,282.55,Not known,Not known
+951,No Jan-Mar spend,Small and quiet,0,0,0.00,241.97,Not known,Not known
+952,Down a little,Good customers,1,0,420.94,238.75,Not known,Not known
+953,Steady or growing,Good customers,1,0,149.25,996.13,Not known,Not known
+954,Steady or growing,Good customers,1,0,385.74,396.75,Not known,Not known
+955,Steady or growing,Good customers,1,0,617.89,697.80,19-24,Under 15K
+956,Down a little,"High value, gone quiet",1,0,1333.19,1238.39,45-54,50-74K
+957,Steady or growing,Good customers,1,0,236.85,341.92,Not known,Not known
+958,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+959,Steady or growing,Small but active,1,0,25.78,460.94,Not known,Not known
+960,Down a little,"High value, gone quiet",1,0,288.56,242.89,35-44,125-149K
+961,Down a little,"High value, gone quiet",1,0,326.95,291.93,Not known,Not known
+962,Steady or growing,Small and quiet,1,0,147.67,273.99,Not known,Not known
+963,Slipping,Small and quiet,1,1,409.62,172.01,Not known,Not known
+964,Down a little,"High value, gone quiet",1,0,479.07,337.28,Not known,Not known
+965,Slipping,Small and quiet,1,1,850.40,94.44,Not known,Not known
+966,Steady or growing,Small and quiet,1,0,30.24,80.02,Not known,Not known
+967,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+968,Steady or growing,Best customers,1,0,891.37,1388.14,35-44,35-49K
+969,No Jan-Mar spend,Small and quiet,0,0,0.00,32.59,Not known,Not known
+970,Steady or growing,Small and quiet,1,0,85.03,110.45,Not known,Not known
+971,Steady or growing,"High value, gone quiet",1,0,362.55,723.84,25-34,35-49K
+972,Steady or growing,Good customers,1,0,447.85,602.31,Not known,Not known
+973,Down a little,"High value, gone quiet",1,0,2675.17,2357.48,35-44,50-74K
+974,Slipping,Small and quiet,1,1,336.88,137.87,Not known,Not known
+975,Down a little,"High value, gone quiet",1,0,803.57,704.15,Not known,Not known
+976,Steady or growing,Best customers,1,0,399.94,1439.36,25-34,200-249K
+977,Steady or growing,Small but active,1,0,92.95,145.01,Not known,Not known
+978,Steady or growing,Small but active,1,0,323.38,553.98,Not known,Not known
+979,Steady or growing,Best customers,1,0,1134.08,2215.80,35-44,35-49K
+980,Slipping,Small but active,1,1,337.47,114.41,Not known,Not known
+981,Steady or growing,Small but active,1,0,47.90,303.21,45-54,25-34K
+982,Down a little,Best customers,1,0,2714.61,2399.97,45-54,35-49K
+983,Down a little,Good customers,1,0,812.65,650.59,45-54,35-49K
+984,Steady or growing,Small but active,1,0,118.80,289.75,Not known,Not known
+985,Steady or growing,Good customers,1,0,182.37,427.76,Not known,Not known
+986,Steady or growing,Small but active,1,0,200.89,237.26,25-34,35-49K
+987,Down a little,Small but active,1,0,347.76,273.72,Not known,Not known
+988,Slipping,"High value, gone quiet",1,1,432.30,168.16,Not known,Not known
+989,Down a little,Best customers,1,0,1013.93,584.62,Not known,Not known
+990,Down a little,Small and quiet,1,0,30.20,20.00,Not known,Not known
+991,Slipping,Small and quiet,1,1,279.10,27.76,Not known,Not known
+992,Steady or growing,Small but active,1,0,60.76,178.75,45-54,35-49K
+993,Down a little,Good customers,1,0,588.76,554.56,55-64,50-74K
+994,Steady or growing,Small but active,1,0,47.30,255.06,Not known,Not known
+995,Stopped,Small and quiet,1,1,131.44,0.00,Not known,Not known
+996,Steady or growing,Small but active,1,0,282.35,347.11,55-64,25-34K
+997,Down a little,"High value, gone quiet",1,0,797.40,658.88,45-54,75-99K
+998,Down a little,"High value, gone quiet",1,0,1429.37,1036.28,Not known,Not known
+999,Steady or growing,Small and quiet,1,0,176.14,544.00,Not known,Not known
+1000,Down a little,Good customers,1,0,776.05,567.38,Not known,Not known
+1001,Steady or growing,Best customers,1,0,296.31,1060.43,45-54,50-74K
+1002,Steady or growing,Small but active,1,0,27.56,365.02,Not known,Not known
+1003,Slipping,"High value, gone quiet",1,1,200.68,42.04,35-44,25-34K
+1004,Down a little,Good customers,1,0,793.41,610.10,25-34,15-24K
+1005,Down a little,"High value, gone quiet",1,0,443.34,389.58,Not known,Not known
+1006,Steady or growing,Small and quiet,1,0,6.42,35.10,Not known,Not known
+1007,Slipping,Small and quiet,1,1,181.07,73.50,Not known,Not known
+1008,Steady or growing,Small and quiet,1,0,12.32,279.90,Not known,Not known
+1009,Slipping,Small and quiet,1,1,27.44,3.60,Not known,Not known
+1010,Steady or growing,Good customers,1,0,356.05,595.98,Not known,Not known
+1011,Down a little,"High value, gone quiet",1,0,451.73,393.80,Not known,Not known
+1012,Steady or growing,Small and quiet,1,0,125.06,392.92,35-44,35-49K
+1013,Slipping,Small and quiet,1,1,117.64,7.86,Not known,Not known
+1014,Steady or growing,Best customers,1,0,670.34,727.87,45-54,15-24K
+1015,Down a little,"High value, gone quiet",1,0,571.43,320.91,45-54,50-74K
+1016,Steady or growing,"High value, gone quiet",1,0,537.13,933.21,Not known,Not known
+1017,Steady or growing,Good customers,1,0,425.81,1050.61,Not known,Not known
+1018,Steady or growing,Small but active,1,0,250.93,322.54,45-54,35-49K
+1019,Steady or growing,Small but active,1,0,145.65,259.47,Not known,Not known
+1020,Steady or growing,Best customers,1,0,1093.63,1756.10,45-54,25-34K
+1021,Steady or growing,Small but active,1,0,146.73,258.58,35-44,50-74K
+1022,Steady or growing,Small and quiet,1,0,3.44,7.18,Not known,Not known
+1023,Steady or growing,"High value, gone quiet",1,0,5004.61,6940.12,Not known,Not known
+1024,Steady or growing,"High value, gone quiet",1,0,742.71,1019.53,25-34,Under 15K
+1025,Down a little,"High value, gone quiet",1,0,963.61,611.92,Not known,Not known
+1026,Stopped,Small and quiet,1,1,127.74,0.00,Not known,Not known
+1027,Steady or growing,Small and quiet,1,0,141.59,159.10,Not known,Not known
+1028,Down a little,Small and quiet,1,0,10.47,5.75,Not known,Not known
+1029,Steady or growing,Best customers,1,0,1899.03,2026.42,Not known,Not known
+1030,Steady or growing,Small and quiet,1,0,86.83,116.93,Not known,Not known
+1031,No Jan-Mar spend,"High value, gone quiet",0,0,0.00,0.00,35-44,75-99K
+1032,Slipping,"High value, gone quiet",1,1,453.59,149.46,Not known,Not known
+1033,No Jan-Mar spend,Small and quiet,0,0,0.00,128.30,Not known,Not known
+1034,Slipping,Small but active,1,1,133.27,11.79,Not known,Not known
+1035,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1036,Slipping,Small but active,1,1,143.77,24.58,Not known,Not known
+1037,Slipping,Small and quiet,1,1,199.84,23.63,Not known,Not known
+1038,Slipping,Small and quiet,1,1,291.72,122.53,55-64,Under 15K
+1039,Steady or growing,Best customers,1,0,810.36,908.77,Not known,Not known
+1040,Down a little,"High value, gone quiet",1,0,807.04,618.52,25-34,100-124K
+1041,Steady or growing,Best customers,1,0,943.17,1228.78,25-34,35-49K
+1042,Steady or growing,Best customers,1,0,722.22,849.70,25-34,75-99K
+1043,Stopped,Small and quiet,1,1,97.86,0.00,Not known,Not known
+1044,Slipping,Small and quiet,1,1,157.06,3.00,Not known,Not known
+1045,Steady or growing,Good customers,1,0,498.03,759.98,25-34,Under 15K
+1046,Steady or growing,Good customers,1,0,488.33,596.12,Not known,Not known
+1047,Down a little,Small but active,1,0,205.26,158.35,Not known,Not known
+1048,No Jan-Mar spend,Good customers,0,0,0.00,217.00,Not known,Not known
+1049,Steady or growing,Small and quiet,1,0,69.81,130.66,Not known,Not known
+1050,Down a little,Best customers,1,0,1154.69,776.93,Not known,Not known
+1051,Steady or growing,Small and quiet,1,0,132.89,344.78,Not known,Not known
+1053,Down a little,Best customers,1,0,697.87,663.54,55-64,100-124K
+1054,Down a little,Small but active,1,0,194.47,116.91,Not known,Not known
+1055,Down a little,Small and quiet,1,0,227.15,169.78,Not known,Not known
+1056,Down a little,Good customers,1,0,930.37,632.95,Not known,Not known
+1057,Down a little,Best customers,1,0,1079.48,1068.02,35-44,50-74K
+1058,Slipping,Good customers,1,1,583.30,257.65,Not known,Not known
+1059,Stopped,Small and quiet,1,1,7.47,0.00,Not known,Not known
+1060,Down a little,"High value, gone quiet",1,0,560.31,352.42,35-44,35-49K
+1061,Steady or growing,Best customers,1,0,116.56,1571.26,Not known,Not known
+1062,Slipping,Small but active,1,1,203.12,94.45,65+,15-24K
+1063,Steady or growing,Small and quiet,1,0,64.04,68.88,Not known,Not known
+1064,Steady or growing,"High value, gone quiet",1,0,375.09,423.25,Not known,Not known
+1065,Steady or growing,"High value, gone quiet",1,0,619.04,690.39,Not known,Not known
+1066,Down a little,Good customers,1,0,432.81,319.35,35-44,25-34K
+1067,Steady or growing,"High value, gone quiet",1,0,369.12,1069.11,Not known,Not known
+1068,Down a little,Small but active,1,0,256.39,133.74,Not known,Not known
+1069,Down a little,Good customers,1,0,756.28,531.45,25-34,35-49K
+1070,Down a little,Best customers,1,0,845.60,566.68,35-44,50-74K
+1071,Steady or growing,Small but active,1,0,200.51,284.05,Not known,Not known
+1072,Down a little,Good customers,1,0,487.91,333.27,Not known,Not known
+1073,Steady or growing,Good customers,1,0,425.56,508.39,Not known,Not known
+1074,Steady or growing,"High value, gone quiet",1,0,1092.56,1384.45,45-54,35-49K
+1075,Steady or growing,Small but active,1,0,195.43,231.29,Not known,Not known
+1076,Steady or growing,Small but active,1,0,171.83,321.60,25-34,35-49K
+1077,No Jan-Mar spend,Small but active,0,0,0.00,823.48,Not known,Not known
+1078,Slipping,"High value, gone quiet",1,1,1192.15,531.20,Not known,Not known
+1079,Stopped,Small and quiet,1,1,128.81,0.00,Not known,Not known
+1080,Down a little,Small but active,1,0,227.66,154.49,Not known,Not known
+1081,Steady or growing,Best customers,1,0,1391.37,1776.46,55-64,75-99K
+1082,Steady or growing,Good customers,1,0,168.45,412.09,45-54,35-49K
+1083,Steady or growing,Small but active,1,0,238.26,285.56,Not known,Not known
+1084,Down a little,Good customers,1,0,401.51,233.99,25-34,35-49K
+1085,Down a little,Best customers,1,0,739.84,578.48,Not known,Not known
+1086,Steady or growing,Small but active,1,0,125.25,274.24,Not known,Not known
+1087,Down a little,"High value, gone quiet",1,0,689.05,350.93,Not known,Not known
+1088,Down a little,Small but active,1,0,209.08,149.10,Not known,Not known
+1089,Steady or growing,Small but active,1,0,87.25,208.04,Not known,Not known
+1090,Steady or growing,Small and quiet,1,0,59.91,77.74,Not known,Not known
+1091,Slipping,"High value, gone quiet",1,1,1432.48,170.40,45-54,75-99K
+1092,Steady or growing,Small and quiet,1,0,176.10,219.94,Not known,Not known
+1093,Slipping,Small and quiet,1,1,78.49,38.67,Not known,Not known
+1094,Down a little,"High value, gone quiet",1,0,1101.55,841.28,45-54,75-99K
+1095,Slipping,Small but active,1,1,88.47,43.62,Not known,Not known
+1096,Steady or growing,Small and quiet,1,0,5.92,26.32,Not known,Not known
+1097,Steady or growing,"High value, gone quiet",1,0,787.23,1035.93,Not known,Not known
+1098,Steady or growing,Best customers,1,0,1216.65,1459.60,Not known,Not known
+1099,Steady or growing,Small but active,1,0,49.08,68.09,Not known,Not known
+1100,Down a little,Small and quiet,1,0,59.86,39.11,Not known,Not known
+1101,Slipping,Small and quiet,1,1,103.80,3.58,Not known,Not known
+1102,Steady or growing,Small and quiet,1,0,102.85,365.81,Not known,Not known
+1103,Slipping,"High value, gone quiet",1,1,1315.18,527.86,35-44,50-74K
+1104,Down a little,Good customers,1,0,917.30,477.22,Not known,Not known
+1106,Steady or growing,Small and quiet,1,0,76.90,232.43,Not known,Not known
+1107,Steady or growing,Small but active,1,0,89.73,274.38,Not known,Not known
+1108,Slipping,Small and quiet,1,1,46.02,15.63,Not known,Not known
+1109,Down a little,Good customers,1,0,511.62,411.74,Not known,Not known
+1110,Steady or growing,Best customers,1,0,817.06,1205.73,Not known,Not known
+1111,Down a little,Best customers,1,0,3321.42,2284.98,Not known,Not known
+1112,Steady or growing,Small and quiet,1,0,198.76,235.42,Not known,Not known
+1113,Steady or growing,Good customers,1,0,459.51,619.81,45-54,50-74K
+1114,Down a little,Small and quiet,1,0,100.85,51.59,Not known,Not known
+1115,Slipping,Small and quiet,1,1,111.44,17.98,Not known,Not known
+1116,Steady or growing,Small and quiet,1,0,19.50,443.47,Not known,Not known
+1117,Slipping,"High value, gone quiet",1,1,833.18,301.79,Not known,Not known
+1118,Slipping,Small and quiet,1,1,137.95,61.45,Not known,Not known
+1119,Slipping,Small but active,1,1,450.42,127.41,Not known,Not known
+1120,Slipping,Small and quiet,1,1,429.44,69.80,35-44,Under 15K
+1121,Steady or growing,"High value, gone quiet",1,0,153.31,624.00,Not known,Not known
+1122,Stopped,Small and quiet,1,1,283.57,0.00,Not known,Not known
+1123,Steady or growing,"High value, gone quiet",1,0,294.44,658.62,55-64,15-24K
+1124,Slipping,"High value, gone quiet",1,1,325.98,106.88,Not known,Not known
+1125,Slipping,Small but active,1,1,180.41,33.18,Not known,Not known
+1126,Steady or growing,"High value, gone quiet",1,0,219.53,365.29,Not known,Not known
+1127,Steady or growing,"High value, gone quiet",1,0,30.24,153.81,Not known,Not known
+1128,Steady or growing,Good customers,1,0,581.70,722.32,25-34,75-99K
+1129,Steady or growing,Small but active,1,0,83.69,403.67,Not known,Not known
+1130,Down a little,Best customers,1,0,823.66,701.95,55-64,25-34K
+1131,Steady or growing,Good customers,1,0,546.07,827.52,45-54,50-74K
+1132,Steady or growing,Small and quiet,1,0,369.03,376.25,Not known,Not known
+1133,Steady or growing,Small but active,1,0,215.14,345.28,Not known,Not known
+1134,Slipping,"High value, gone quiet",1,1,1388.92,504.14,Not known,Not known
+1135,Steady or growing,Small and quiet,1,0,71.12,117.72,45-54,50-74K
+1136,Steady or growing,Small but active,1,0,196.64,355.96,Not known,Not known
+1137,Steady or growing,Small but active,1,0,272.11,278.84,65+,35-49K
+1138,Down a little,Good customers,1,0,663.03,473.65,35-44,15-24K
+1139,Slipping,"High value, gone quiet",1,1,1481.00,728.98,Not known,Not known
+1140,No Jan-Mar spend,Small and quiet,0,0,0.00,669.05,Not known,Not known
+1141,Steady or growing,Small and quiet,1,0,123.88,434.78,Not known,Not known
+1142,Steady or growing,Best customers,1,0,1816.94,2445.47,45-54,50-74K
+1143,Steady or growing,Small and quiet,1,0,15.37,71.18,Not known,Not known
+1144,Stopped,Small and quiet,1,1,33.40,0.00,Not known,Not known
+1145,Down a little,"High value, gone quiet",1,0,1166.90,676.08,Not known,Not known
+1146,Steady or growing,Best customers,1,0,1326.17,1517.47,35-44,35-49K
+1147,Steady or growing,"High value, gone quiet",1,0,583.64,957.83,19-24,25-34K
+1148,No Jan-Mar spend,Small and quiet,0,0,0.00,136.04,Not known,Not known
+1149,No Jan-Mar spend,Small and quiet,0,0,0.00,78.02,Not known,Not known
+1150,Stopped,Small and quiet,1,1,111.09,0.00,Not known,Not known
+1151,Steady or growing,Good customers,1,0,327.95,510.59,45-54,Under 15K
+1152,No Jan-Mar spend,Small but active,0,0,0.00,205.67,Not known,Not known
+1153,Down a little,Small and quiet,1,0,117.24,69.11,Not known,Not known
+1154,Down a little,Good customers,1,0,742.74,553.15,45-54,35-49K
+1155,Down a little,Good customers,1,0,552.99,328.16,Not known,Not known
+1156,Steady or growing,Small and quiet,1,0,49.73,249.38,Not known,Not known
+1157,Down a little,Good customers,1,0,471.59,384.94,Not known,Not known
+1158,Steady or growing,Good customers,1,0,389.98,600.13,45-54,15-24K
+1159,Down a little,Good customers,1,0,679.03,410.78,45-54,15-24K
+1160,Steady or growing,Good customers,1,0,565.54,602.20,65+,35-49K
+1161,Steady or growing,Small and quiet,1,0,23.35,191.63,Not known,Not known
+1162,Stopped,Small and quiet,1,1,160.87,0.00,Not known,Not known
+1163,Down a little,"High value, gone quiet",1,0,783.15,454.45,35-44,Under 15K
+1164,Steady or growing,Best customers,1,0,532.30,764.47,25-34,15-24K
+1165,Steady or growing,Small but active,1,0,163.11,294.47,Not known,Not known
+1166,Down a little,Best customers,1,0,1878.49,1509.34,45-54,125-149K
+1167,Down a little,Best customers,1,0,1106.09,819.36,35-44,50-74K
+1168,Steady or growing,Small but active,1,0,116.67,159.82,Not known,Not known
+1169,Down a little,Good customers,1,0,740.17,454.87,19-24,15-24K
+1170,No Jan-Mar spend,Small but active,0,0,0.00,2.00,Not known,Not known
+1171,Down a little,Small and quiet,1,0,211.79,140.64,Not known,Not known
+1172,Steady or growing,Best customers,1,0,676.50,1035.26,25-34,50-74K
+1173,No Jan-Mar spend,Small and quiet,0,0,0.00,55.90,Not known,Not known
+1174,Steady or growing,Good customers,1,0,346.36,359.78,25-34,Under 15K
+1175,Down a little,"High value, gone quiet",1,0,1155.32,645.61,25-34,50-74K
+1176,No Jan-Mar spend,Small and quiet,0,0,0.00,35.96,Not known,Not known
+1177,No Jan-Mar spend,Small but active,0,0,0.00,90.06,Not known,Not known
+1178,Steady or growing,Good customers,1,0,486.64,847.73,45-54,15-24K
+1179,Steady or growing,Best customers,1,0,1187.04,1691.39,35-44,50-74K
+1180,Down a little,Best customers,1,0,551.36,528.41,Not known,Not known
+1181,Slipping,Good customers,1,1,533.76,169.06,Not known,Not known
+1182,Steady or growing,Small but active,1,0,124.33,215.47,Not known,Not known
+1185,Steady or growing,Small but active,1,0,58.23,523.30,Not known,Not known
+1186,Steady or growing,Best customers,1,0,452.35,1310.89,45-54,50-74K
+1187,Steady or growing,Good customers,1,0,480.48,644.12,Not known,Not known
+1188,Steady or growing,Good customers,1,0,189.95,806.77,45-54,35-49K
+1189,Steady or growing,Small but active,1,0,29.55,170.41,Not known,Not known
+1190,Steady or growing,Good customers,1,0,395.05,396.27,25-34,35-49K
+1191,Steady or growing,"High value, gone quiet",1,0,299.70,334.15,Not known,Not known
+1192,Down a little,Small but active,1,0,139.38,128.52,Not known,Not known
+1193,Down a little,Small but active,1,0,430.09,278.64,Not known,Not known
+1194,Down a little,Small and quiet,1,0,211.42,158.24,Not known,Not known
+1195,Steady or growing,Small and quiet,1,0,26.46,188.93,Not known,Not known
+1196,Steady or growing,Small and quiet,1,0,208.45,386.62,Not known,Not known
+1197,Steady or growing,Best customers,1,0,768.38,2318.83,35-44,150-174K
+1198,Down a little,Small and quiet,1,0,221.64,157.04,Not known,Not known
+1200,Steady or growing,Small and quiet,1,0,165.47,335.95,Not known,Not known
+1201,Down a little,Small but active,1,0,64.83,58.28,Not known,Not known
+1202,Steady or growing,Small but active,1,0,16.79,167.34,Not known,Not known
+1203,Down a little,Best customers,1,0,1063.67,1052.57,Not known,Not known
+1204,Down a little,Small and quiet,1,0,264.66,219.25,Not known,Not known
+1205,Steady or growing,"High value, gone quiet",1,0,524.09,591.28,Not known,Not known
+1206,Down a little,Best customers,1,0,892.59,677.06,Not known,Not known
+1207,Down a little,Small and quiet,1,0,99.27,67.39,Not known,Not known
+1208,Steady or growing,Small but active,1,0,27.24,125.22,Not known,Not known
+1209,Steady or growing,Small and quiet,1,0,27.44,102.19,Not known,Not known
+1210,Steady or growing,Small and quiet,1,0,31.26,112.81,Not known,Not known
+1211,Steady or growing,Best customers,1,0,1187.99,1349.97,Not known,Not known
+1212,Stopped,Small and quiet,1,1,15.97,0.00,Not known,Not known
+1213,Steady or growing,Small but active,1,0,5.53,93.56,Not known,Not known
+1214,Stopped,Small and quiet,1,1,11.62,0.00,Not known,Not known
+1215,Steady or growing,Small but active,1,0,6.34,327.36,Not known,Not known
+1216,Slipping,Best customers,1,1,1143.21,197.89,Not known,Not known
+1217,Steady or growing,Good customers,1,0,351.64,547.61,Not known,Not known
+1218,Slipping,Good customers,1,1,611.28,256.95,45-54,35-49K
+1219,Steady or growing,Small but active,1,0,88.85,140.71,19-24,15-24K
+1220,Slipping,Small and quiet,1,1,146.52,64.58,Not known,Not known
+1221,Down a little,Small but active,1,0,197.23,111.91,Not known,Not known
+1222,Slipping,Best customers,1,1,1308.30,548.70,45-54,15-24K
+1223,Steady or growing,Small and quiet,1,0,165.84,224.43,Not known,Not known
+1224,Steady or growing,Good customers,1,0,294.42,536.33,Not known,Not known
+1225,Steady or growing,Small but active,1,0,166.42,208.94,Not known,Not known
+1226,Steady or growing,Best customers,1,0,774.02,1375.40,25-34,35-49K
+1227,Down a little,"High value, gone quiet",1,0,771.57,396.45,Not known,Not known
+1228,Steady or growing,Best customers,1,0,1657.96,2289.46,45-54,100-124K
+1229,Down a little,Best customers,1,0,2887.74,2455.56,55-64,150-174K
+1230,Slipping,Small and quiet,1,1,48.40,11.51,Not known,Not known
+1231,Steady or growing,Small and quiet,1,0,231.38,384.80,Not known,Not known
+1232,Stopped,Small and quiet,1,1,223.76,0.00,Not known,Not known
+1233,Slipping,Small and quiet,1,1,411.07,5.00,Not known,Not known
+1234,Down a little,Best customers,1,0,943.48,655.74,45-54,35-49K
+1235,Steady or growing,Small and quiet,1,0,100.92,217.67,Not known,Not known
+1236,Slipping,Good customers,1,1,560.30,230.20,35-44,50-74K
+1237,No Jan-Mar spend,Small and quiet,0,0,0.00,221.05,Not known,Not known
+1238,Slipping,Small and quiet,1,1,339.35,118.77,Not known,Not known
+1239,Slipping,Small and quiet,1,1,338.86,84.82,Not known,Not known
+1240,Steady or growing,Best customers,1,0,1455.91,2092.37,45-54,Under 15K
+1241,Slipping,Small but active,1,1,318.63,112.03,Not known,Not known
+1242,Slipping,Small and quiet,1,1,83.87,2.78,Not known,Not known
+1243,Down a little,Small and quiet,1,0,29.51,21.22,Not known,Not known
+1244,Slipping,Small but active,1,1,108.37,53.22,Not known,Not known
+1245,Steady or growing,Good customers,1,0,597.82,917.86,Not known,Not known
+1246,Down a little,Good customers,1,0,813.35,718.20,Not known,Not known
+1247,Down a little,Best customers,1,0,984.06,837.68,35-44,35-49K
+1248,Slipping,"High value, gone quiet",1,1,1872.36,499.73,45-54,50-74K
+1249,Steady or growing,Small and quiet,1,0,55.89,98.53,Not known,Not known
+1250,No Jan-Mar spend,Small and quiet,0,0,0.00,46.54,Not known,Not known
+1251,Down a little,Small and quiet,1,0,19.48,10.74,Not known,Not known
+1252,Steady or growing,Small but active,1,0,9.77,435.95,Not known,Not known
+1253,No Jan-Mar spend,Small and quiet,0,0,0.00,34.21,Not known,Not known
+1254,No Jan-Mar spend,Small and quiet,0,0,0.00,36.86,Not known,Not known
+1255,Steady or growing,Small and quiet,1,0,116.24,156.41,Not known,Not known
+1256,Steady or growing,"High value, gone quiet",1,0,634.01,988.08,45-54,50-74K
+1257,No Jan-Mar spend,Small and quiet,0,0,0.00,194.26,45-54,50-74K
+1258,Down a little,Good customers,1,0,455.13,416.16,45-54,75-99K
+1259,Down a little,Small but active,1,0,153.83,139.12,Not known,Not known
+1260,Steady or growing,Best customers,1,0,1282.62,1369.80,65+,50-74K
+1261,Steady or growing,Good customers,1,0,308.50,549.66,45-54,25-34K
+1262,Stopped,Small and quiet,1,1,87.43,0.00,Not known,Not known
+1263,Slipping,"High value, gone quiet",1,1,1140.55,319.13,25-34,15-24K
+1264,Steady or growing,Best customers,1,0,662.75,711.63,45-54,15-24K
+1265,Steady or growing,Small and quiet,1,0,169.13,174.18,Not known,Not known
+1266,Down a little,Small but active,1,0,372.48,268.72,Not known,Not known
+1267,Down a little,Small but active,1,0,307.76,304.14,25-34,75-99K
+1268,Steady or growing,"High value, gone quiet",1,0,197.23,405.88,35-44,Under 15K
+1269,Slipping,Good customers,1,1,662.89,174.66,Not known,Not known
+1270,Steady or growing,"High value, gone quiet",1,0,173.01,880.82,45-54,15-24K
+1271,Steady or growing,Best customers,1,0,568.41,793.73,Not known,Not known
+1272,Steady or growing,Best customers,1,0,1142.82,1339.01,65+,35-49K
+1273,No Jan-Mar spend,Small and quiet,0,0,0.00,49.91,Not known,Not known
+1274,Down a little,Best customers,1,0,1766.14,1614.56,Not known,Not known
+1275,Stopped,Small and quiet,1,1,84.33,0.00,Not known,Not known
+1276,Slipping,Small and quiet,1,1,94.05,33.76,Not known,Not known
+1277,Steady or growing,Best customers,1,0,591.01,1112.15,Not known,Not known
+1278,Slipping,Small and quiet,1,1,64.59,5.79,Not known,Not known
+1279,Down a little,"High value, gone quiet",1,0,953.87,634.14,Not known,Not known
+1280,No Jan-Mar spend,Small and quiet,0,0,0.00,20.06,Not known,Not known
+1281,Steady or growing,Small but active,1,0,9.01,265.18,Not known,Not known
+1282,Slipping,"High value, gone quiet",1,1,1405.95,576.74,Not known,Not known
+1283,Steady or growing,Small and quiet,1,0,29.72,46.39,Not known,Not known
+1284,Steady or growing,Good customers,1,0,79.21,660.05,Not known,Not known
+1285,Steady or growing,Best customers,1,0,532.06,1111.19,25-34,25-34K
+1286,Steady or growing,Small and quiet,1,0,11.82,37.93,Not known,Not known
+1287,Down a little,Good customers,1,0,383.34,339.65,Not known,Not known
+1288,Down a little,Small but active,1,0,324.88,304.88,Not known,Not known
+1289,Steady or growing,Small but active,1,0,209.99,271.97,Not known,Not known
+1290,No Jan-Mar spend,Small but active,0,0,0.00,194.94,Not known,Not known
+1291,Down a little,Good customers,1,0,638.65,623.62,55-64,35-49K
+1292,Steady or growing,Small and quiet,1,0,34.69,48.33,Not known,Not known
+1293,Steady or growing,Good customers,1,0,391.86,595.59,Not known,Not known
+1294,Steady or growing,Good customers,1,0,597.78,748.12,Not known,Not known
+1295,Steady or growing,Small but active,1,0,77.32,231.81,Not known,Not known
+1296,Steady or growing,Good customers,1,0,311.70,360.64,65+,25-34K
+1297,Steady or growing,Good customers,1,0,430.60,890.43,35-44,75-99K
+1298,Steady or growing,Small but active,1,0,111.08,331.96,Not known,Not known
+1299,Steady or growing,Best customers,1,0,704.59,775.77,35-44,15-24K
+1300,Steady or growing,Good customers,1,0,69.60,793.37,45-54,50-74K
+1301,Slipping,Small and quiet,1,1,338.36,20.30,Not known,Not known
+1302,Steady or growing,Small but active,1,0,71.19,107.20,Not known,Not known
+1303,Steady or growing,Best customers,1,0,697.38,1571.71,Not known,Not known
+1304,Down a little,Small and quiet,1,0,160.77,127.29,Not known,Not known
+1305,Slipping,Best customers,1,1,1702.13,469.04,19-24,Under 15K
+1306,Down a little,Good customers,1,0,631.58,540.36,45-54,Under 15K
+1307,Slipping,Small but active,1,1,262.49,115.38,Not known,Not known
+1308,Steady or growing,Small and quiet,1,0,4.51,17.96,Not known,Not known
+1309,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1310,Steady or growing,Small and quiet,1,0,49.26,60.97,Not known,Not known
+1311,No Jan-Mar spend,Small and quiet,0,0,0.00,145.17,Not known,Not known
+1312,Slipping,"High value, gone quiet",1,1,1284.44,264.89,Not known,Not known
+1313,Slipping,Small and quiet,1,1,254.10,113.63,Not known,Not known
+1314,Down a little,Best customers,1,0,2316.37,1910.95,Not known,Not known
+1315,No Jan-Mar spend,Small and quiet,0,0,0.00,119.21,Not known,Not known
+1316,Slipping,Good customers,1,1,988.74,493.01,55-64,35-49K
+1317,Slipping,Good customers,1,1,767.43,239.75,Not known,Not known
+1318,Steady or growing,Best customers,1,0,634.49,1100.97,65+,50-74K
+1319,Down a little,Small and quiet,1,0,140.79,110.26,Not known,Not known
+1320,Steady or growing,Small but active,1,0,24.68,54.03,Not known,Not known
+1321,Down a little,Small but active,1,0,298.33,287.89,19-24,35-49K
+1322,Stopped,Small and quiet,1,1,40.03,0.00,Not known,Not known
+1323,Slipping,Small and quiet,1,1,47.40,3.26,Not known,Not known
+1324,Steady or growing,"High value, gone quiet",1,0,46.15,694.51,Not known,Not known
+1325,Steady or growing,Good customers,1,0,218.19,784.30,Not known,Not known
+1326,Steady or growing,Best customers,1,0,1974.60,2028.89,45-54,Under 15K
+1327,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1328,Steady or growing,Small and quiet,1,0,107.18,434.41,Not known,Not known
+1329,Down a little,Small and quiet,1,0,103.76,94.41,Not known,Not known
+1330,Steady or growing,Small and quiet,1,0,129.43,175.03,Not known,Not known
+1331,Slipping,Small but active,1,1,453.53,167.58,Not known,Not known
+1332,Down a little,Good customers,1,0,512.95,357.23,Not known,Not known
+1333,Steady or growing,Best customers,1,0,981.67,1351.55,45-54,125-149K
+1334,No Jan-Mar spend,Small and quiet,0,0,0.00,195.69,Not known,Not known
+1335,Down a little,Small and quiet,1,0,140.66,119.75,Not known,Not known
+1336,Steady or growing,Best customers,1,0,761.84,893.93,Not known,Not known
+1337,Steady or growing,Best customers,1,0,1703.76,1723.88,45-54,50-74K
+1338,No Jan-Mar spend,Small but active,0,0,0.00,601.66,Not known,Not known
+1339,No Jan-Mar spend,Small and quiet,0,0,0.00,129.99,Not known,Not known
+1340,Slipping,Small and quiet,1,1,61.55,29.74,Not known,Not known
+1341,No Jan-Mar spend,Small and quiet,0,0,0.00,56.84,Not known,Not known
+1342,Slipping,Small and quiet,1,1,13.94,6.38,Not known,Not known
+1343,Stopped,Small and quiet,1,1,14.31,0.00,Not known,Not known
+1344,Down a little,"High value, gone quiet",1,0,566.67,506.31,Not known,Not known
+1345,Steady or growing,Small but active,1,0,58.61,207.15,Not known,Not known
+1346,Steady or growing,Small and quiet,1,0,81.98,287.78,Not known,Not known
+1347,Steady or growing,"High value, gone quiet",1,0,349.97,854.84,Not known,Not known
+1348,Steady or growing,Small and quiet,1,0,22.26,57.83,Not known,Not known
+1349,Down a little,"High value, gone quiet",1,0,743.17,579.35,Not known,Not known
+1350,Steady or growing,Good customers,1,0,100.03,667.42,Not known,Not known
+1351,Steady or growing,Small and quiet,1,0,37.71,139.10,Not known,Not known
+1352,Down a little,Best customers,1,0,865.99,763.74,35-44,75-99K
+1353,Down a little,Best customers,1,0,804.22,454.23,Not known,Not known
+1354,Steady or growing,Good customers,1,0,341.73,510.82,65+,15-24K
+1355,No Jan-Mar spend,Small and quiet,0,0,0.00,52.41,Not known,Not known
+1356,Down a little,Small and quiet,1,0,307.83,155.99,Not known,Not known
+1357,Steady or growing,Good customers,1,0,465.92,602.36,55-64,25-34K
+1358,No Jan-Mar spend,Small but active,0,0,0.00,812.38,Not known,Not known
+1359,Down a little,Small and quiet,1,0,191.95,150.53,Not known,Not known
+1360,Steady or growing,Small and quiet,1,0,6.00,93.33,Not known,Not known
+1361,Stopped,Small and quiet,1,1,28.83,0.00,Not known,Not known
+1362,Steady or growing,Small but active,1,0,208.20,242.25,Not known,Not known
+1363,No Jan-Mar spend,"High value, gone quiet",0,0,0.00,737.98,25-34,15-24K
+1364,Steady or growing,Small but active,1,0,171.11,381.59,65+,100-124K
+1365,Stopped,Small and quiet,1,1,9.85,0.00,Not known,Not known
+1366,Steady or growing,Best customers,1,0,431.03,998.44,Not known,Not known
+1367,Steady or growing,Best customers,1,0,1207.95,1883.54,35-44,75-99K
+1368,Steady or growing,"High value, gone quiet",1,0,154.64,653.97,Not known,Not known
+1369,Steady or growing,Good customers,1,0,222.83,401.58,25-34,Under 15K
+1370,Steady or growing,Best customers,1,0,1193.36,1293.05,65+,25-34K
+1371,Stopped,Small and quiet,1,1,163.52,0.00,Not known,Not known
+1372,Down a little,Small and quiet,1,0,120.71,109.48,Not known,Not known
+1373,Steady or growing,Small but active,1,0,60.74,97.49,Not known,Not known
+1374,Down a little,Good customers,1,0,349.64,247.73,Not known,Not known
+1375,Slipping,"High value, gone quiet",1,1,601.85,208.86,Not known,Not known
+1376,Down a little,Best customers,1,0,1919.84,1507.54,55-64,50-74K
+1377,Slipping,Small and quiet,1,1,178.22,13.36,Not known,Not known
+1378,Down a little,Best customers,1,0,1111.45,953.48,25-34,100-124K
+1379,Steady or growing,Best customers,1,0,2009.10,2594.43,Not known,Not known
+1380,Slipping,Small and quiet,1,1,63.00,12.67,Not known,Not known
+1381,Slipping,Small and quiet,1,1,33.97,2.99,Not known,Not known
+1382,Slipping,Good customers,1,1,624.22,153.91,45-54,50-74K
+1383,Steady or growing,Small but active,1,0,107.58,481.53,Not known,Not known
+1384,Steady or growing,Small but active,1,0,135.74,245.44,Not known,Not known
+1385,Down a little,"High value, gone quiet",1,0,887.64,724.03,Not known,Not known
+1386,Stopped,Small and quiet,1,1,38.39,0.00,Not known,Not known
+1387,Steady or growing,Small but active,1,0,231.25,371.85,Not known,Not known
+1388,Down a little,"High value, gone quiet",1,0,906.71,561.54,35-44,100-124K
+1389,Steady or growing,Good customers,1,0,215.20,664.10,65+,100-124K
+1390,Down a little,"High value, gone quiet",1,0,1208.87,651.32,Not known,Not known
+1391,Down a little,"High value, gone quiet",1,0,1322.08,1003.30,45-54,50-74K
+1392,Slipping,Small and quiet,1,1,391.33,91.05,Not known,Not known
+1393,Steady or growing,"High value, gone quiet",1,0,851.94,1092.24,35-44,150-174K
+1394,Steady or growing,Good customers,1,0,520.38,670.02,45-54,50-74K
+1395,Steady or growing,Small but active,1,0,94.02,496.84,Not known,Not known
+1396,Slipping,"High value, gone quiet",1,1,963.52,173.82,65+,125-149K
+1397,Steady or growing,Best customers,1,0,489.67,1205.71,45-54,35-49K
+1398,Down a little,Small and quiet,1,0,72.22,37.20,Not known,Not known
+1399,Down a little,Small and quiet,1,0,203.98,177.35,Not known,Not known
+1400,No Jan-Mar spend,Small and quiet,0,0,0.00,22.58,Not known,Not known
+1401,Steady or growing,Small and quiet,1,0,71.20,184.21,Not known,Not known
+1402,Slipping,Small but active,1,1,543.60,66.39,55-64,15-24K
+1403,Slipping,"High value, gone quiet",1,1,512.06,39.29,Not known,Not known
+1404,Steady or growing,Small and quiet,1,0,11.98,306.03,Not known,Not known
+1405,Steady or growing,Small but active,1,0,388.63,471.39,Not known,Not known
+1406,Steady or growing,Good customers,1,0,453.96,620.32,Not known,Not known
+1407,Steady or growing,Good customers,1,0,23.36,938.26,Not known,Not known
+1408,Slipping,Small and quiet,1,1,85.29,37.97,Not known,Not known
+1409,Down a little,"High value, gone quiet",1,0,523.77,507.41,Not known,Not known
+1410,Slipping,Small and quiet,1,1,371.06,31.10,Not known,Not known
+1411,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1412,Down a little,"High value, gone quiet",1,0,705.58,571.02,45-54,50-74K
+1413,No Jan-Mar spend,Small and quiet,0,0,0.00,55.60,Not known,Not known
+1414,Down a little,Small and quiet,1,0,33.05,21.66,Not known,Not known
+1415,Steady or growing,Small but active,1,0,16.70,89.05,Not known,Not known
+1416,Steady or growing,Small and quiet,1,0,7.98,33.77,Not known,Not known
+1417,Steady or growing,Best customers,1,0,10.56,1218.79,Not known,Not known
+1418,Steady or growing,Good customers,1,0,197.48,426.11,25-34,35-49K
+1419,Down a little,Best customers,1,0,1334.45,667.30,35-44,35-49K
+1420,Slipping,"High value, gone quiet",1,1,833.12,154.37,Not known,Not known
+1421,Down a little,Best customers,1,0,772.94,735.37,35-44,50-74K
+1422,Steady or growing,Small and quiet,1,0,73.92,165.89,Not known,Not known
+1423,Steady or growing,Good customers,1,0,266.82,328.67,45-54,15-24K
+1424,Steady or growing,Small and quiet,1,0,38.62,188.83,Not known,Not known
+1425,Down a little,Good customers,1,0,441.72,361.51,19-24,50-74K
+1426,Steady or growing,Small and quiet,1,0,106.68,185.81,Not known,Not known
+1427,Steady or growing,Small and quiet,1,0,44.39,1017.26,Not known,Not known
+1428,Steady or growing,Best customers,1,0,755.18,1243.79,55-64,35-49K
+1429,Steady or growing,Small but active,1,0,91.72,118.64,45-54,35-49K
+1430,Down a little,Best customers,1,0,2865.11,2697.42,35-44,35-49K
+1431,Down a little,Good customers,1,0,418.90,360.08,Not known,Not known
+1432,No Jan-Mar spend,Small and quiet,0,0,0.00,130.83,Not known,Not known
+1433,No Jan-Mar spend,Small but active,0,0,0.00,43.60,Not known,Not known
+1434,Down a little,Best customers,1,0,784.18,612.09,Not known,Not known
+1435,Steady or growing,Small and quiet,1,0,61.52,195.26,Not known,Not known
+1436,No Jan-Mar spend,Small and quiet,0,0,0.00,55.80,Not known,Not known
+1437,Down a little,Good customers,1,0,888.43,596.50,25-34,15-24K
+1438,Slipping,"High value, gone quiet",1,1,471.20,229.28,45-54,Under 15K
+1439,Steady or growing,Small and quiet,1,0,69.54,71.26,Not known,Not known
+1440,Steady or growing,Good customers,1,0,60.21,357.67,Not known,Not known
+1441,Steady or growing,Small and quiet,1,0,35.79,99.28,Not known,Not known
+1442,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1443,Steady or growing,Small but active,1,0,285.67,291.76,35-44,150-174K
+1444,Slipping,Small and quiet,1,1,112.23,23.67,Not known,Not known
+1445,Steady or growing,Best customers,1,0,741.72,928.09,35-44,Under 15K
+1446,Slipping,Good customers,1,1,475.59,164.81,Not known,Not known
+1447,Steady or growing,Small and quiet,1,0,55.72,125.72,Not known,Not known
+1448,Stopped,"High value, gone quiet",1,1,603.67,0.00,Not known,Not known
+1449,Slipping,Small and quiet,1,1,171.94,54.18,Not known,Not known
+1450,Steady or growing,Small but active,1,0,47.93,116.20,Not known,Not known
+1451,Steady or growing,Best customers,1,0,841.38,1071.08,45-54,125-149K
+1452,Steady or growing,Good customers,1,0,392.28,412.76,45-54,25-34K
+1453,Steady or growing,Best customers,1,0,3552.30,3648.49,45-54,125-149K
+1454,Steady or growing,Best customers,1,0,682.63,1149.73,65+,75-99K
+1456,Slipping,Small and quiet,1,1,540.89,4.19,Not known,Not known
+1457,Steady or growing,Good customers,1,0,340.36,759.47,Not known,Not known
+1458,Steady or growing,Good customers,1,0,339.01,706.79,Not known,Not known
+1459,Steady or growing,Best customers,1,0,755.80,868.61,Not known,Not known
+1460,Down a little,"High value, gone quiet",1,0,298.96,254.49,Not known,Not known
+1461,Steady or growing,Best customers,1,0,998.51,1679.53,35-44,25-34K
+1462,Steady or growing,Best customers,1,0,688.14,1129.84,25-34,50-74K
+1463,Slipping,"High value, gone quiet",1,1,494.30,190.84,Not known,Not known
+1464,Down a little,"High value, gone quiet",1,0,473.25,273.85,Not known,Not known
+1465,Down a little,Small but active,1,0,132.16,119.30,Not known,Not known
+1466,Slipping,Small and quiet,1,1,152.19,50.62,Not known,Not known
+1467,Steady or growing,Good customers,1,0,270.12,743.86,35-44,50-74K
+1468,No Jan-Mar spend,"High value, gone quiet",0,0,0.00,100.40,65+,75-99K
+1469,Stopped,Small and quiet,1,1,125.08,0.00,Not known,Not known
+1470,Steady or growing,Small but active,1,0,303.44,483.71,45-54,35-49K
+1471,Steady or growing,Small and quiet,1,0,64.52,76.79,Not known,Not known
+1472,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1473,Steady or growing,Best customers,1,0,635.90,861.30,Not known,Not known
+1474,Steady or growing,"High value, gone quiet",1,0,240.26,518.61,35-44,50-74K
+1475,Steady or growing,Best customers,1,0,1910.76,2509.11,25-34,50-74K
+1476,Steady or growing,Best customers,1,0,1238.88,1358.65,Not known,Not known
+1477,No Jan-Mar spend,Small and quiet,0,0,0.00,10.56,Not known,Not known
+1478,Stopped,Small and quiet,1,1,6.58,0.00,Not known,Not known
+1479,Steady or growing,Best customers,1,0,1348.91,1785.42,45-54,15-24K
+1480,Slipping,Small and quiet,1,1,15.36,1.99,Not known,Not known
+1481,Steady or growing,Best customers,1,0,416.16,830.65,19-24,35-49K
+1482,Steady or growing,Small and quiet,1,0,24.17,35.74,Not known,Not known
+1483,Down a little,Best customers,1,0,925.79,800.27,19-24,Under 15K
+1484,Steady or growing,Good customers,1,0,381.75,483.47,19-24,35-49K
+1485,Down a little,Small and quiet,1,0,202.64,107.16,35-44,50-74K
+1486,Down a little,Small and quiet,1,0,158.26,129.78,Not known,Not known
+1487,No Jan-Mar spend,Small but active,0,0,0.00,519.45,Not known,Not known
+1488,Steady or growing,"High value, gone quiet",1,0,564.49,751.85,25-34,50-74K
+1489,Steady or growing,Best customers,1,0,2551.70,3272.40,Not known,Not known
+1490,Steady or growing,Good customers,1,0,470.47,681.31,Not known,Not known
+1491,Down a little,Best customers,1,0,1012.18,874.72,65+,35-49K
+1492,Down a little,Small but active,1,0,249.14,154.33,65+,15-24K
+1493,Down a little,Small but active,1,0,131.39,116.08,Not known,Not known
+1494,Down a little,Good customers,1,0,462.74,352.03,65+,25-34K
+1495,Steady or growing,Small but active,1,0,236.96,292.47,Not known,Not known
+1496,Stopped,Small and quiet,1,1,81.59,0.00,Not known,Not known
+1497,Steady or growing,Small and quiet,1,0,116.96,131.09,Not known,Not known
+1498,Steady or growing,Small and quiet,1,0,30.21,94.98,Not known,Not known
+1499,Steady or growing,"High value, gone quiet",1,0,344.32,349.40,55-64,15-24K
+1500,Down a little,Small and quiet,1,0,179.63,164.43,Not known,Not known
+1501,Steady or growing,Best customers,1,0,1198.84,1537.59,Not known,Not known
+1502,Slipping,Small and quiet,1,1,222.00,50.03,Not known,Not known
+1503,No Jan-Mar spend,Small but active,0,0,0.00,51.63,Not known,Not known
+1505,Steady or growing,Good customers,1,0,476.23,779.43,45-54,25-34K
+1506,Down a little,Good customers,1,0,517.78,315.81,Not known,Not known
+1507,Steady or growing,Small but active,1,0,95.09,643.12,Not known,Not known
+1508,Steady or growing,Small but active,1,0,66.87,204.01,Not known,Not known
+1509,Down a little,Best customers,1,0,903.84,884.28,45-54,50-74K
+1510,Steady or growing,Best customers,1,0,1547.05,2135.97,Not known,Not known
+1511,Steady or growing,Best customers,1,0,421.08,778.01,Not known,Not known
+1512,Steady or growing,Small and quiet,1,0,231.76,304.78,Not known,Not known
+1513,Slipping,Small and quiet,1,1,137.81,67.70,Not known,Not known
+1514,Steady or growing,"High value, gone quiet",1,0,149.11,311.46,Not known,Not known
+1515,Slipping,Good customers,1,1,731.59,40.54,Not known,Not known
+1516,Stopped,Small and quiet,1,1,67.25,0.00,Not known,Not known
+1517,Steady or growing,"High value, gone quiet",1,0,426.95,745.06,45-54,50-74K
+1518,Steady or growing,Small and quiet,1,0,46.25,50.66,Not known,Not known
+1519,Steady or growing,Good customers,1,0,67.17,1659.19,Not known,Not known
+1520,Steady or growing,Good customers,1,0,490.93,516.35,Not known,Not known
+1521,Steady or growing,Small but active,1,0,93.12,165.44,Not known,Not known
+1522,Steady or growing,Small and quiet,1,0,127.85,163.29,Not known,Not known
+1523,Stopped,Small and quiet,1,1,160.75,0.00,Not known,Not known
+1524,Down a little,"High value, gone quiet",1,0,469.86,248.96,45-54,35-49K
+1525,No Jan-Mar spend,Small but active,0,0,0.00,576.45,Not known,Not known
+1526,Down a little,Good customers,1,0,429.08,391.67,Not known,Not known
+1527,Down a little,Best customers,1,0,2882.16,2435.41,25-34,50-74K
+1528,Steady or growing,Best customers,1,0,1230.14,1426.67,35-44,125-149K
+1529,Down a little,"High value, gone quiet",1,0,1384.73,1063.07,45-54,50-74K
+1530,Down a little,Small and quiet,1,0,149.06,105.43,Not known,Not known
+1531,Steady or growing,Small and quiet,1,0,55.81,116.74,Not known,Not known
+1532,Steady or growing,Small and quiet,1,0,83.83,130.28,Not known,Not known
+1533,Steady or growing,Small and quiet,1,0,15.02,46.86,Not known,Not known
+1534,Steady or growing,Best customers,1,0,941.68,1458.59,25-34,75-99K
+1535,Steady or growing,Best customers,1,0,1257.03,1420.13,Not known,Not known
+1536,Down a little,Best customers,1,0,933.20,894.79,45-54,50-74K
+1537,Steady or growing,Small but active,1,0,219.66,299.23,19-24,35-49K
+1538,Stopped,Small and quiet,1,1,118.05,0.00,Not known,Not known
+1539,No Jan-Mar spend,Small and quiet,0,0,0.00,6.47,Not known,Not known
+1540,Down a little,Good customers,1,0,589.53,451.85,45-54,15-24K
+1541,Steady or growing,"High value, gone quiet",1,0,1116.28,1463.22,35-44,50-74K
+1542,Down a little,Small and quiet,1,0,339.71,232.93,Not known,Not known
+1543,Down a little,Small but active,1,0,292.22,177.67,Not known,Not known
+1544,Down a little,Small and quiet,1,0,63.32,42.91,Not known,Not known
+1545,Down a little,Best customers,1,0,765.29,538.24,45-54,35-49K
+1546,Steady or growing,Best customers,1,0,677.54,897.82,Not known,Not known
+1547,Steady or growing,Good customers,1,0,104.59,623.91,Not known,Not known
+1548,Steady or growing,Small and quiet,1,0,99.24,485.11,Not known,Not known
+1549,Steady or growing,Small but active,1,0,189.05,277.17,45-54,15-24K
+1550,No Jan-Mar spend,Small but active,0,0,0.00,490.20,Not known,Not known
+1552,Steady or growing,Small and quiet,1,0,95.48,182.09,Not known,Not known
+1553,Slipping,Small and quiet,1,1,10.29,0.75,Not known,Not known
+1554,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1555,Slipping,Small but active,1,1,334.97,90.03,Not known,Not known
+1556,Steady or growing,Good customers,1,0,486.62,748.89,45-54,35-49K
+1557,Slipping,Best customers,1,1,1304.65,548.69,25-34,100-124K
+1558,Steady or growing,Best customers,1,0,577.70,708.22,Not known,Not known
+1559,Down a little,"High value, gone quiet",1,0,228.72,218.16,Not known,Not known
+1560,Steady or growing,Small but active,1,0,46.56,412.71,Not known,Not known
+1561,No Jan-Mar spend,Small and quiet,0,0,0.00,102.26,Not known,Not known
+1562,Steady or growing,Small and quiet,1,0,209.92,275.21,Not known,Not known
+1563,Steady or growing,Good customers,1,0,711.08,906.91,45-54,75-99K
+1564,Slipping,Small and quiet,1,1,172.26,16.58,Not known,Not known
+1565,Slipping,Small but active,1,1,56.38,22.74,Not known,Not known
+1566,Steady or growing,Best customers,1,0,514.67,3106.60,35-44,75-99K
+1567,Steady or growing,Good customers,1,0,278.83,288.21,45-54,15-24K
+1568,Steady or growing,Best customers,1,0,307.26,967.95,55-64,35-49K
+1569,Slipping,Small but active,1,1,155.39,62.41,Not known,Not known
+1570,Steady or growing,Small and quiet,1,0,181.58,582.10,Not known,Not known
+1571,Steady or growing,Small and quiet,1,0,62.67,79.78,Not known,Not known
+1572,No Jan-Mar spend,Small and quiet,0,0,0.00,324.40,35-44,75-99K
+1573,Steady or growing,Small and quiet,1,0,9.16,41.33,Not known,Not known
+1574,Steady or growing,"High value, gone quiet",1,0,698.80,844.94,Not known,Not known
+1575,Steady or growing,"High value, gone quiet",1,0,193.37,273.30,Not known,Not known
+1576,Steady or growing,Small but active,1,0,15.44,107.37,Not known,Not known
+1577,Down a little,"High value, gone quiet",1,0,750.69,448.65,Not known,Not known
+1578,Down a little,Good customers,1,0,681.06,341.37,45-54,15-24K
+1579,Down a little,Best customers,1,0,1937.39,1723.15,Not known,Not known
+1580,Steady or growing,Good customers,1,0,160.78,491.93,19-24,50-74K
+1581,No Jan-Mar spend,Small and quiet,0,0,0.00,381.83,Not known,Not known
+1582,Slipping,Small and quiet,1,1,346.40,170.30,Not known,Not known
+1583,Down a little,Small and quiet,1,0,71.73,68.68,Not known,Not known
+1584,Down a little,Best customers,1,0,1534.68,806.32,Not known,Not known
+1585,Steady or growing,Best customers,1,0,964.40,2058.71,45-54,150-174K
+1586,Down a little,Small but active,1,0,326.37,234.23,Not known,Not known
+1587,Slipping,Small but active,1,1,276.58,85.02,Not known,Not known
+1588,Down a little,Best customers,1,0,641.67,567.30,35-44,50-74K
+1589,Slipping,Small and quiet,1,1,121.88,41.86,Not known,Not known
+1590,Down a little,"High value, gone quiet",1,0,1002.71,914.10,Not known,Not known
+1591,Steady or growing,Best customers,1,0,486.51,1103.40,25-34,25-34K
+1592,Steady or growing,Good customers,1,0,181.95,900.85,Not known,Not known
+1593,Steady or growing,Small and quiet,1,0,133.74,170.32,Not known,Not known
+1594,Steady or growing,Good customers,1,0,172.40,748.46,Not known,Not known
+1595,Down a little,Good customers,1,0,792.68,491.74,45-54,50-74K
+1596,Steady or growing,"High value, gone quiet",1,0,97.19,331.52,Not known,Not known
+1597,Steady or growing,Small and quiet,1,0,60.51,63.10,Not known,Not known
+1598,Steady or growing,Best customers,1,0,1046.08,1759.43,Not known,Not known
+1599,Steady or growing,"High value, gone quiet",1,0,860.85,1125.25,Not known,Not known
+1600,Steady or growing,Small and quiet,1,0,42.85,126.31,Not known,Not known
+1601,Stopped,Small and quiet,1,1,206.65,0.00,Not known,Not known
+1602,Down a little,"High value, gone quiet",1,0,1160.97,791.00,Not known,Not known
+1603,Slipping,Small and quiet,1,1,180.60,30.54,Not known,Not known
+1604,Steady or growing,Small but active,1,0,116.90,140.66,35-44,35-49K
+1605,Steady or growing,Small but active,1,0,77.27,121.23,Not known,Not known
+1606,Down a little,Small and quiet,1,0,168.21,97.73,Not known,Not known
+1607,Slipping,Good customers,1,1,715.88,269.38,Not known,Not known
+1608,Steady or growing,Small but active,1,0,9.69,198.46,Not known,Not known
+1609,Down a little,Best customers,1,0,4753.60,4223.21,45-54,125-149K
+1610,Stopped,Small and quiet,1,1,2.49,0.00,Not known,Not known
+1611,Steady or growing,Small and quiet,1,0,5.19,131.30,Not known,Not known
+1612,Steady or growing,Best customers,1,0,1003.64,1055.10,Not known,Not known
+1613,Steady or growing,Best customers,1,0,949.50,988.47,Not known,Not known
+1614,Down a little,Small and quiet,1,0,71.02,45.08,Not known,Not known
+1615,Slipping,Small and quiet,1,1,65.91,26.04,Not known,Not known
+1616,Steady or growing,Small and quiet,1,0,63.40,359.35,Not known,Not known
+1617,Slipping,"High value, gone quiet",1,1,1169.87,286.55,Not known,Not known
+1618,Steady or growing,"High value, gone quiet",1,0,685.43,755.80,35-44,75-99K
+1619,Down a little,Best customers,1,0,598.59,581.37,Not known,Not known
+1620,Down a little,Best customers,1,0,1793.19,1573.16,Not known,Not known
+1621,Steady or growing,Good customers,1,0,540.96,957.30,Not known,Not known
+1622,Steady or growing,Good customers,1,0,307.81,675.23,Not known,Not known
+1623,Steady or growing,"High value, gone quiet",1,0,301.15,1004.90,Not known,Not known
+1624,Steady or growing,"High value, gone quiet",1,0,59.50,285.96,Not known,Not known
+1625,Steady or growing,Small and quiet,1,0,9.33,257.01,Not known,Not known
+1626,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1627,Steady or growing,Good customers,1,0,5.00,924.93,25-34,35-49K
+1629,Steady or growing,Small and quiet,1,0,6.49,118.64,Not known,Not known
+1630,Steady or growing,Best customers,1,0,1196.34,1530.88,Not known,Not known
+1631,Down a little,Best customers,1,0,1793.16,1171.00,19-24,Under 15K
+1632,Down a little,Small and quiet,1,0,243.56,139.38,Not known,Not known
+1633,Steady or growing,Best customers,1,0,1300.88,1583.81,45-54,50-74K
+1634,Down a little,Good customers,1,0,551.32,499.10,25-34,35-49K
+1635,Steady or growing,Small and quiet,1,0,19.15,21.52,Not known,Not known
+1636,No Jan-Mar spend,Small and quiet,0,0,0.00,82.37,Not known,Not known
+1637,Steady or growing,Small but active,1,0,52.66,169.15,Not known,Not known
+1638,Down a little,Small and quiet,1,0,108.51,94.55,Not known,Not known
+1639,Down a little,Good customers,1,0,472.70,368.46,Not known,Not known
+1640,Slipping,Good customers,1,1,894.58,282.39,Not known,Not known
+1641,Slipping,Small and quiet,1,1,56.73,10.79,Not known,Not known
+1642,Down a little,Small but active,1,0,262.28,237.96,Not known,Not known
+1643,Down a little,Small and quiet,1,0,295.09,216.09,Not known,Not known
+1644,No Jan-Mar spend,Small but active,0,0,0.00,133.90,Not known,Not known
+1645,Stopped,Small and quiet,1,1,136.47,0.00,Not known,Not known
+1646,Down a little,Small and quiet,1,0,216.68,122.24,Not known,Not known
+1647,No Jan-Mar spend,Small and quiet,0,0,0.00,4.39,Not known,Not known
+1648,Down a little,Best customers,1,0,946.76,915.77,35-44,15-24K
+1649,Steady or growing,Small and quiet,1,0,83.77,349.28,35-44,150-174K
+1650,Down a little,Good customers,1,0,368.25,345.42,45-54,75-99K
+1651,Steady or growing,"High value, gone quiet",1,0,356.35,546.98,Not known,Not known
+1652,Down a little,Small and quiet,1,0,78.16,61.93,Not known,Not known
+1653,Steady or growing,Best customers,1,0,2537.50,3258.03,35-44,Under 15K
+1654,Steady or growing,Small but active,1,0,49.55,107.28,Not known,Not known
+1655,No Jan-Mar spend,Small and quiet,0,0,0.00,105.18,Not known,Not known
+1656,No Jan-Mar spend,Small but active,0,0,0.00,103.36,Not known,Not known
+1657,Slipping,Small and quiet,1,1,55.71,6.65,Not known,Not known
+1658,Steady or growing,Small but active,1,0,136.63,268.36,Not known,Not known
+1659,Steady or growing,"High value, gone quiet",1,0,360.97,648.93,Not known,Not known
+1660,Steady or growing,Small and quiet,1,0,58.57,267.17,Not known,Not known
+1661,Steady or growing,Small and quiet,1,0,46.37,248.93,Not known,Not known
+1662,Down a little,"High value, gone quiet",1,0,1736.80,1211.54,35-44,150-174K
+1663,Steady or growing,"High value, gone quiet",1,0,309.47,337.87,Not known,Not known
+1664,No Jan-Mar spend,Good customers,0,0,0.00,791.71,Not known,Not known
+1665,Steady or growing,Small but active,1,0,100.70,187.69,Not known,Not known
+1666,Down a little,Small and quiet,1,0,161.93,86.85,Not known,Not known
+1667,Steady or growing,Small and quiet,1,0,36.84,44.58,Not known,Not known
+1668,Steady or growing,Good customers,1,0,185.81,451.34,Not known,Not known
+1669,No Jan-Mar spend,Small and quiet,0,0,0.00,83.74,Not known,Not known
+1670,Steady or growing,Small and quiet,1,0,2.17,10.00,Not known,Not known
+1671,Down a little,Small and quiet,1,0,141.47,123.48,Not known,Not known
+1672,Steady or growing,Small but active,1,0,268.04,354.89,Not known,Not known
+1673,Slipping,"High value, gone quiet",1,1,730.84,311.82,Not known,Not known
+1674,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1675,Down a little,"High value, gone quiet",1,0,867.27,526.88,Not known,Not known
+1676,Steady or growing,Best customers,1,0,870.22,975.64,35-44,75-99K
+1677,Steady or growing,Best customers,1,0,1665.81,1824.28,45-54,75-99K
+1678,Slipping,Small and quiet,1,1,143.08,27.97,45-54,75-99K
+1679,No Jan-Mar spend,Small but active,0,0,0.00,89.59,Not known,Not known
+1680,Down a little,"High value, gone quiet",1,0,213.68,195.45,25-34,15-24K
+1681,Down a little,Good customers,1,0,565.74,439.59,Not known,Not known
+1682,No Jan-Mar spend,Small and quiet,0,0,0.00,10.76,Not known,Not known
+1683,Steady or growing,Small and quiet,1,0,173.02,325.26,Not known,Not known
+1684,Steady or growing,Small but active,1,0,35.94,127.38,Not known,Not known
+1685,Steady or growing,Small but active,1,0,191.71,233.48,Not known,Not known
+1686,Steady or growing,Small but active,1,0,180.76,231.44,45-54,15-24K
+1687,Down a little,"High value, gone quiet",1,0,484.79,447.70,Not known,Not known
+1688,Steady or growing,Small but active,1,0,43.00,132.27,Not known,Not known
+1689,Steady or growing,Good customers,1,0,486.82,519.32,45-54,50-74K
+1690,Steady or growing,Small and quiet,1,0,127.04,369.22,Not known,Not known
+1691,Steady or growing,Good customers,1,0,358.50,408.86,Not known,Not known
+1692,Steady or growing,Good customers,1,0,343.08,431.80,35-44,50-74K
+1693,Steady or growing,Best customers,1,0,987.02,1439.99,25-34,35-49K
+1694,Steady or growing,Best customers,1,0,1089.08,1617.39,35-44,15-24K
+1695,Down a little,Small but active,1,0,86.87,83.84,35-44,25-34K
+1696,Slipping,"High value, gone quiet",1,1,560.37,273.56,45-54,50-74K
+1697,Steady or growing,Small but active,1,0,98.17,170.05,Not known,Not known
+1698,Steady or growing,Good customers,1,0,207.37,562.91,Not known,Not known
+1699,Steady or growing,Small and quiet,1,0,94.61,124.62,Not known,Not known
+1700,Steady or growing,Small and quiet,1,0,175.01,677.45,Not known,Not known
+1701,Down a little,Small and quiet,1,0,230.00,216.30,Not known,Not known
+1702,Steady or growing,Good customers,1,0,134.20,756.70,Not known,Not known
+1703,Steady or growing,Best customers,1,0,231.45,1065.80,Not known,Not known
+1704,Down a little,Small but active,1,0,76.80,76.33,Not known,Not known
+1705,Steady or growing,Small and quiet,1,0,229.48,317.89,Not known,Not known
+1706,No Jan-Mar spend,Small but active,0,0,0.00,83.54,Not known,Not known
+1707,Down a little,Best customers,1,0,652.69,560.33,35-44,25-34K
+1708,Down a little,Good customers,1,0,757.45,628.88,45-54,25-34K
+1709,Slipping,"High value, gone quiet",1,1,603.12,156.88,25-34,35-49K
+1710,Down a little,Best customers,1,0,1759.82,1250.41,35-44,150-174K
+1711,Steady or growing,Small but active,1,0,28.75,125.83,Not known,Not known
+1712,Down a little,Small and quiet,1,0,123.90,104.36,Not known,Not known
+1713,Steady or growing,"High value, gone quiet",1,0,226.11,449.71,Not known,Not known
+1714,Stopped,Small and quiet,1,1,38.64,0.00,Not known,Not known
+1715,Steady or growing,Small and quiet,1,0,113.63,130.97,Not known,Not known
+1716,Slipping,Small but active,1,1,488.94,179.57,Not known,Not known
+1717,Steady or growing,Small but active,1,0,205.57,421.99,Not known,Not known
+1718,No Jan-Mar spend,Small and quiet,0,0,0.00,247.46,Not known,Not known
+1719,Steady or growing,Small but active,1,0,308.15,546.42,Not known,Not known
+1720,Steady or growing,Best customers,1,0,854.98,926.82,45-54,50-74K
+1721,No Jan-Mar spend,Small and quiet,0,0,0.00,78.08,Not known,Not known
+1722,Down a little,Best customers,1,0,1581.40,866.78,45-54,15-24K
+1723,Steady or growing,"High value, gone quiet",1,0,381.31,633.06,Not known,Not known
+1724,Steady or growing,Small but active,1,0,215.95,341.27,Not known,Not known
+1725,No Jan-Mar spend,Small and quiet,0,0,0.00,5.66,Not known,Not known
+1726,Steady or growing,Best customers,1,0,816.77,1705.62,55-64,75-99K
+1728,Steady or growing,Small and quiet,1,0,9.99,488.26,Not known,Not known
+1729,Slipping,Small but active,1,1,432.18,147.44,Not known,Not known
+1730,Down a little,Good customers,1,0,433.74,252.22,Not known,Not known
+1731,Steady or growing,Good customers,1,0,314.27,723.05,Not known,Not known
+1732,Steady or growing,"High value, gone quiet",1,0,530.50,575.65,Not known,Not known
+1733,No Jan-Mar spend,Small and quiet,0,0,0.00,341.66,Not known,Not known
+1734,Slipping,Small and quiet,1,1,65.80,10.37,Not known,Not known
+1735,Steady or growing,Good customers,1,0,231.60,934.60,Not known,Not known
+1736,Slipping,Small and quiet,1,1,109.81,21.27,Not known,Not known
+1737,No Jan-Mar spend,Small but active,0,0,0.00,136.21,Not known,Not known
+1738,Steady or growing,Small but active,1,0,224.71,301.53,Not known,Not known
+1739,Steady or growing,Small but active,1,0,151.30,173.77,Not known,Not known
+1740,Down a little,Best customers,1,0,2368.81,2176.74,19-24,250K+
+1741,Steady or growing,Small and quiet,1,0,22.24,27.90,Not known,Not known
+1742,Down a little,Good customers,1,0,442.22,295.13,Not known,Not known
+1743,Slipping,Small but active,1,1,235.57,97.48,Not known,Not known
+1744,Steady or growing,Small but active,1,0,64.58,188.09,Not known,Not known
+1745,Slipping,"High value, gone quiet",1,1,498.50,71.24,45-54,Under 15K
+1746,Steady or growing,Small and quiet,1,0,181.09,334.91,Not known,Not known
+1747,Steady or growing,Good customers,1,0,267.90,435.80,Not known,Not known
+1748,Steady or growing,Best customers,1,0,787.50,1054.58,45-54,35-49K
+1749,Steady or growing,"High value, gone quiet",1,0,574.17,593.00,55-64,35-49K
+1750,No Jan-Mar spend,Small and quiet,0,0,0.00,144.03,Not known,Not known
+1751,Down a little,Best customers,1,0,970.74,600.45,25-34,15-24K
+1752,Steady or growing,Best customers,1,0,878.86,889.91,Not known,Not known
+1753,Steady or growing,"High value, gone quiet",1,0,169.47,610.94,45-54,35-49K
+1754,Down a little,Best customers,1,0,726.31,498.31,Not known,Not known
+1755,Steady or growing,Small but active,1,0,16.84,237.85,Not known,Not known
+1756,Stopped,Small and quiet,1,1,458.46,0.00,Not known,Not known
+1757,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1758,Steady or growing,Good customers,1,0,366.05,452.27,Not known,Not known
+1759,Steady or growing,Best customers,1,0,581.79,603.34,35-44,35-49K
+1760,Steady or growing,Small but active,1,0,94.94,118.54,Not known,Not known
+1761,Steady or growing,"High value, gone quiet",1,0,294.04,326.77,Not known,Not known
+1762,Steady or growing,"High value, gone quiet",1,0,2294.80,2358.40,45-54,125-149K
+1763,Steady or growing,Best customers,1,0,513.08,661.63,Not known,Not known
+1764,Steady or growing,Best customers,1,0,1790.98,3383.37,45-54,75-99K
+1765,Slipping,"High value, gone quiet",1,1,910.76,425.47,45-54,35-49K
+1766,Steady or growing,Small and quiet,1,0,81.93,183.74,Not known,Not known
+1767,Slipping,Best customers,1,1,2887.13,492.58,Not known,Not known
+1768,Down a little,Small and quiet,1,0,344.06,253.49,Not known,Not known
+1769,Steady or growing,Best customers,1,0,1060.58,1069.99,Not known,Not known
+1770,Slipping,Best customers,1,1,1910.05,424.67,Not known,Not known
+1771,Steady or growing,Small but active,1,0,12.64,146.84,Not known,Not known
+1772,Slipping,Small and quiet,1,1,449.94,76.38,Not known,Not known
+1773,Down a little,"High value, gone quiet",1,0,584.91,355.73,Not known,Not known
+1774,Steady or growing,Good customers,1,0,317.43,800.53,Not known,Not known
+1775,Steady or growing,"High value, gone quiet",1,0,1354.29,1481.40,45-54,75-99K
+1776,Slipping,Good customers,1,1,757.37,97.04,Not known,Not known
+1777,Down a little,Small but active,1,0,347.54,213.69,Not known,Not known
+1778,Down a little,Best customers,1,0,1744.69,1045.71,25-34,35-49K
+1779,Down a little,"High value, gone quiet",1,0,616.38,419.70,65+,75-99K
+1780,Steady or growing,Small and quiet,1,0,40.58,184.05,Not known,Not known
+1781,Down a little,"High value, gone quiet",1,0,488.78,274.47,Not known,Not known
+1782,Slipping,Small and quiet,1,1,483.68,81.59,Not known,Not known
+1783,Steady or growing,Good customers,1,0,187.35,791.27,Not known,Not known
+1784,Down a little,Small but active,1,0,373.16,229.38,Not known,Not known
+1785,Steady or growing,Small but active,1,0,210.10,356.25,25-34,35-49K
+1786,Steady or growing,Small but active,1,0,19.84,68.43,Not known,Not known
+1787,Slipping,Small and quiet,1,1,232.25,49.01,Not known,Not known
+1788,Down a little,Best customers,1,0,1524.33,1478.72,35-44,75-99K
+1789,No Jan-Mar spend,Small and quiet,0,0,0.00,25.16,Not known,Not known
+1790,Down a little,"High value, gone quiet",1,0,406.12,357.14,Not known,Not known
+1791,Down a little,Good customers,1,0,515.32,455.93,45-54,100-124K
+1792,No Jan-Mar spend,Small but active,0,0,0.00,586.45,Not known,Not known
+1793,Down a little,Small and quiet,1,0,255.25,182.59,Not known,Not known
+1794,Steady or growing,Good customers,1,0,377.74,536.36,Not known,Not known
+1795,Steady or growing,Best customers,1,0,1157.71,1437.23,45-54,25-34K
+1796,Steady or growing,Good customers,1,0,147.39,484.43,19-24,35-49K
+1797,Steady or growing,Best customers,1,0,667.03,1093.80,65+,Under 15K
+1798,Down a little,"High value, gone quiet",1,0,422.97,421.06,Not known,Not known
+1799,Slipping,Small and quiet,1,1,143.19,38.78,Not known,Not known
+1800,Down a little,"High value, gone quiet",1,0,402.86,345.83,35-44,175-199K
+1801,Steady or growing,Small and quiet,1,0,28.97,251.70,Not known,Not known
+1802,Steady or growing,"High value, gone quiet",1,0,352.27,964.31,45-54,150-174K
+1803,Down a little,Best customers,1,0,2128.61,1265.25,19-24,50-74K
+1804,Steady or growing,Best customers,1,0,1189.54,1230.95,65+,35-49K
+1805,Down a little,Small but active,1,0,108.87,59.22,Not known,Not known
+1806,Steady or growing,Good customers,1,0,521.02,634.55,Not known,Not known
+1807,Down a little,"High value, gone quiet",1,0,1836.94,1003.09,Not known,Not known
+1808,Down a little,Small and quiet,1,0,245.46,178.05,Not known,Not known
+1809,Steady or growing,Small and quiet,1,0,222.85,335.50,Not known,Not known
+1810,Steady or growing,"High value, gone quiet",1,0,172.39,667.35,Not known,Not known
+1811,Steady or growing,Small and quiet,1,0,45.20,93.53,Not known,Not known
+1812,Steady or growing,Good customers,1,0,271.01,327.62,45-54,50-74K
+1813,No Jan-Mar spend,Small and quiet,0,0,0.00,200.26,Not known,Not known
+1814,Slipping,"High value, gone quiet",1,1,720.58,293.76,65+,150-174K
+1815,Steady or growing,Best customers,1,0,516.71,1334.87,45-54,25-34K
+1816,Down a little,Good customers,1,0,542.93,498.09,19-24,Under 15K
+1817,Steady or growing,Small and quiet,1,0,2.99,329.37,Not known,Not known
+1818,No Jan-Mar spend,Small but active,0,0,0.00,107.35,Not known,Not known
+1819,Down a little,Small and quiet,1,0,237.53,162.20,Not known,Not known
+1820,Slipping,"High value, gone quiet",1,1,849.08,387.23,45-54,150-174K
+1821,Steady or growing,Best customers,1,0,1023.21,1115.47,Not known,Not known
+1822,Slipping,"High value, gone quiet",1,1,584.69,198.63,55-64,35-49K
+1823,Steady or growing,Best customers,1,0,1636.52,2205.45,45-54,75-99K
+1824,Down a little,"High value, gone quiet",1,0,404.81,369.52,Not known,Not known
+1825,Slipping,Small and quiet,1,1,214.56,25.99,Not known,Not known
+1826,Down a little,Small but active,1,0,270.68,214.18,Not known,Not known
+1827,No Jan-Mar spend,Small but active,0,0,0.00,159.93,Not known,Not known
+1828,Slipping,Small and quiet,1,1,477.58,130.35,Not known,Not known
+1829,Down a little,"High value, gone quiet",1,0,1154.92,726.20,65+,75-99K
+1831,Steady or growing,Best customers,1,0,465.15,1107.55,55-64,75-99K
+1832,Steady or growing,Small and quiet,1,0,66.70,165.72,Not known,Not known
+1833,Down a little,Good customers,1,0,517.75,312.82,25-34,25-34K
+1834,Slipping,"High value, gone quiet",1,1,556.51,150.78,45-54,125-149K
+1835,Down a little,Best customers,1,0,1492.98,1487.23,Not known,Not known
+1836,Down a little,"High value, gone quiet",1,0,408.85,330.13,Not known,Not known
+1837,Steady or growing,Best customers,1,0,868.65,1658.43,Not known,Not known
+1838,Steady or growing,Small and quiet,1,0,17.53,62.69,Not known,Not known
+1839,Steady or growing,Small but active,1,0,261.30,395.28,Not known,Not known
+1840,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1841,Steady or growing,Good customers,1,0,281.71,612.00,45-54,35-49K
+1842,Slipping,Small and quiet,1,1,39.51,11.33,Not known,Not known
+1843,Steady or growing,Small and quiet,1,0,22.19,223.96,Not known,Not known
+1844,Steady or growing,Small and quiet,1,0,195.72,278.49,45-54,250K+
+1845,Down a little,Best customers,1,0,1697.31,1404.71,45-54,175-199K
+1846,Steady or growing,Small but active,1,0,182.04,205.21,Not known,Not known
+1847,Down a little,Good customers,1,0,525.08,366.71,45-54,175-199K
+1848,Down a little,Best customers,1,0,2044.70,1404.15,45-54,75-99K
+1849,Steady or growing,"High value, gone quiet",1,0,370.18,427.64,Not known,Not known
+1850,Down a little,Best customers,1,0,982.33,892.95,65+,75-99K
+1851,Slipping,Small and quiet,1,1,291.00,139.50,Not known,Not known
+1852,Slipping,Best customers,1,1,1814.37,363.94,Not known,Not known
+1853,Steady or growing,Small and quiet,1,0,16.81,46.37,Not known,Not known
+1854,Steady or growing,Best customers,1,0,654.28,1196.25,Not known,Not known
+1855,Slipping,Small and quiet,1,1,44.82,5.50,Not known,Not known
+1856,Down a little,Best customers,1,0,741.95,697.73,Not known,Not known
+1857,Slipping,Good customers,1,1,804.07,75.06,Not known,Not known
+1858,Steady or growing,"High value, gone quiet",1,0,371.82,430.13,25-34,150-174K
+1859,Slipping,Small and quiet,1,1,346.39,61.80,Not known,Not known
+1860,No Jan-Mar spend,Small and quiet,0,0,0.00,97.63,Not known,Not known
+1861,Down a little,Small and quiet,1,0,259.58,202.29,25-34,15-24K
+1862,Slipping,Small and quiet,1,1,465.49,29.56,Not known,Not known
+1863,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1864,Down a little,"High value, gone quiet",1,0,2895.60,2560.24,45-54,125-149K
+1865,Down a little,Best customers,1,0,907.08,718.87,45-54,50-74K
+1866,No Jan-Mar spend,Small but active,0,0,0.00,25.50,Not known,Not known
+1867,No Jan-Mar spend,Small but active,0,0,0.00,147.53,Not known,Not known
+1868,Slipping,Small and quiet,1,1,159.57,3.00,Not known,Not known
+1869,Down a little,Good customers,1,0,489.66,381.64,19-24,35-49K
+1870,Steady or growing,Small and quiet,1,0,26.45,66.15,Not known,Not known
+1871,Steady or growing,Small and quiet,1,0,32.56,46.29,Not known,Not known
+1872,Down a little,Good customers,1,0,470.83,451.12,Not known,Not known
+1873,Steady or growing,Best customers,1,0,537.65,947.08,35-44,15-24K
+1874,Steady or growing,Small and quiet,1,0,51.32,66.32,Not known,Not known
+1875,Steady or growing,Small but active,1,0,198.61,342.27,Not known,Not known
+1877,Steady or growing,Small but active,1,0,183.22,294.95,Not known,Not known
+1878,Stopped,Small and quiet,1,1,92.33,0.00,Not known,Not known
+1879,Down a little,Best customers,1,0,755.19,701.85,65+,35-49K
+1880,Down a little,Small but active,1,0,82.32,55.97,Not known,Not known
+1881,Steady or growing,"High value, gone quiet",1,0,459.94,496.76,Not known,Not known
+1882,Steady or growing,Small and quiet,1,0,2.69,22.71,Not known,Not known
+1883,Slipping,"High value, gone quiet",1,1,865.82,156.01,Not known,Not known
+1884,No Jan-Mar spend,Small but active,0,0,0.00,53.70,Not known,Not known
+1885,No Jan-Mar spend,Small and quiet,0,0,0.00,146.06,Not known,Not known
+1886,Stopped,Small and quiet,1,1,12.50,0.00,Not known,Not known
+1887,Down a little,Small and quiet,1,0,212.07,151.94,Not known,Not known
+1888,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1889,Slipping,Small and quiet,1,1,205.15,72.23,Not known,Not known
+1890,Steady or growing,Small but active,1,0,11.06,285.29,Not known,Not known
+1891,Steady or growing,Small and quiet,1,0,53.83,379.53,Not known,Not known
+1892,Down a little,"High value, gone quiet",1,0,1091.48,549.57,35-44,35-49K
+1893,Slipping,Small and quiet,1,1,47.00,7.99,Not known,Not known
+1894,Steady or growing,Good customers,1,0,379.92,434.13,35-44,100-124K
+1895,Steady or growing,Small but active,1,0,27.25,135.13,Not known,Not known
+1896,Steady or growing,Good customers,1,0,1.99,546.72,45-54,50-74K
+1898,Down a little,Small and quiet,1,0,81.20,58.12,Not known,Not known
+1899,Steady or growing,Good customers,1,0,1681.85,2024.31,25-34,25-34K
+1900,Steady or growing,"High value, gone quiet",1,0,150.04,1840.35,Not known,Not known
+1901,Down a little,Best customers,1,0,1320.52,1286.42,45-54,35-49K
+1902,Steady or growing,Small and quiet,1,0,139.62,342.61,Not known,Not known
+1903,Down a little,Small and quiet,1,0,290.47,148.21,Not known,Not known
+1904,Slipping,Small and quiet,1,1,25.81,11.97,Not known,Not known
+1905,Down a little,Small but active,1,0,159.41,107.81,Not known,Not known
+1906,Steady or growing,Best customers,1,0,1196.95,1810.68,Not known,Not known
+1907,Steady or growing,Best customers,1,0,1299.53,1508.13,25-34,50-74K
+1908,No Jan-Mar spend,Small and quiet,0,0,0.00,56.58,Not known,Not known
+1909,Slipping,Small but active,1,1,261.86,75.79,Not known,Not known
+1910,Steady or growing,Small and quiet,1,0,57.17,64.97,Not known,Not known
+1911,Down a little,Small but active,1,0,383.87,248.71,35-44,50-74K
+1912,Slipping,Small but active,1,1,438.99,184.58,Not known,Not known
+1913,Steady or growing,Small and quiet,1,0,126.12,204.45,Not known,Not known
+1914,Steady or growing,Good customers,1,0,435.50,588.23,55-64,75-99K
+1915,Stopped,Small and quiet,1,1,181.37,0.00,Not known,Not known
+1916,Steady or growing,"High value, gone quiet",1,0,304.56,305.73,Not known,Not known
+1917,Steady or growing,Best customers,1,0,608.84,830.82,65+,15-24K
+1918,Steady or growing,Small but active,1,0,77.17,576.41,Not known,Not known
+1919,Steady or growing,Good customers,1,0,495.26,747.33,35-44,35-49K
+1920,Down a little,Small but active,1,0,469.04,269.35,55-64,50-74K
+1921,Steady or growing,Small but active,1,0,56.82,293.59,35-44,35-49K
+1922,Steady or growing,Good customers,1,0,334.10,624.08,Not known,Not known
+1923,Steady or growing,Best customers,1,0,679.07,779.71,19-24,35-49K
+1924,Down a little,"High value, gone quiet",1,0,1103.20,673.19,Not known,Not known
+1925,Steady or growing,Small and quiet,1,0,142.69,163.33,Not known,Not known
+1926,Down a little,"High value, gone quiet",1,0,363.93,288.93,25-34,35-49K
+1927,Down a little,"High value, gone quiet",1,0,875.06,803.99,19-24,Under 15K
+1928,Down a little,Small but active,1,0,242.67,240.03,35-44,75-99K
+1929,Steady or growing,"High value, gone quiet",1,0,593.01,627.77,35-44,25-34K
+1930,Slipping,Good customers,1,1,313.45,76.67,Not known,Not known
+1931,Slipping,"High value, gone quiet",1,1,505.67,240.55,45-54,50-74K
+1932,Slipping,"High value, gone quiet",1,1,319.58,26.63,Not known,Not known
+1933,Down a little,Good customers,1,0,202.28,169.60,Not known,Not known
+1934,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+1935,Steady or growing,Best customers,1,0,1764.94,2425.61,55-64,150-174K
+1936,Down a little,"High value, gone quiet",1,0,656.65,521.68,Not known,Not known
+1937,Steady or growing,Best customers,1,0,644.59,967.05,45-54,50-74K
+1938,Steady or growing,Small but active,1,0,34.98,264.10,Not known,Not known
+1939,Steady or growing,"High value, gone quiet",1,0,57.81,837.81,35-44,50-74K
+1940,Slipping,Small and quiet,1,1,341.25,114.97,Not known,Not known
+1941,Down a little,Small and quiet,1,0,153.23,80.18,Not known,Not known
+1942,Steady or growing,"High value, gone quiet",1,0,89.89,944.63,Not known,Not known
+1943,Slipping,Good customers,1,1,1508.53,312.74,Not known,Not known
+1944,Steady or growing,"High value, gone quiet",1,0,1445.31,2025.09,25-34,125-149K
+1945,Slipping,Small and quiet,1,1,159.21,53.95,Not known,Not known
+1946,Down a little,"High value, gone quiet",1,0,885.70,553.54,25-34,75-99K
+1947,Down a little,Best customers,1,0,1366.96,1208.68,Not known,Not known
+1948,Steady or growing,Small but active,1,0,120.24,377.37,35-44,50-74K
+1949,Steady or growing,"High value, gone quiet",1,0,208.17,448.74,45-54,Under 15K
+1950,No Jan-Mar spend,Small and quiet,0,0,0.00,293.58,Not known,Not known
+1951,Steady or growing,Small and quiet,1,0,33.61,90.09,Not known,Not known
+1952,Steady or growing,Small and quiet,1,0,30.84,248.80,Not known,Not known
+1953,Slipping,Good customers,1,1,891.87,124.72,45-54,50-74K
+1954,Steady or growing,Good customers,1,0,266.11,335.29,Not known,Not known
+1955,Steady or growing,"High value, gone quiet",1,0,1004.91,1228.16,25-34,35-49K
+1956,Steady or growing,Small but active,1,0,43.63,754.90,Not known,Not known
+1957,Steady or growing,"High value, gone quiet",1,0,71.19,462.59,Not known,Not known
+1958,Down a little,Small and quiet,1,0,127.01,102.90,Not known,Not known
+1959,No Jan-Mar spend,"High value, gone quiet",0,0,0.00,301.41,Not known,Not known
+1960,Steady or growing,"High value, gone quiet",1,0,311.50,368.94,Not known,Not known
+1961,Steady or growing,Small but active,1,0,69.53,259.74,Not known,Not known
+1962,Steady or growing,Good customers,1,0,168.41,720.95,65+,25-34K
+1963,Down a little,Small and quiet,1,0,343.19,203.30,Not known,Not known
+1964,Down a little,Good customers,1,0,290.88,220.45,65+,Under 15K
+1965,Down a little,Best customers,1,0,795.71,399.87,25-34,50-74K
+1966,Steady or growing,Best customers,1,0,621.94,1128.49,Not known,Not known
+1967,Steady or growing,Good customers,1,0,215.06,402.53,Not known,Not known
+1968,Down a little,Good customers,1,0,472.76,344.95,Not known,Not known
+1969,Steady or growing,Good customers,1,0,249.29,443.97,Not known,Not known
+1970,Steady or growing,Small but active,1,0,66.46,309.93,Not known,Not known
+1971,Slipping,"High value, gone quiet",1,1,685.86,280.31,Not known,Not known
+1972,Down a little,Small and quiet,1,0,341.81,185.29,Not known,Not known
+1973,Slipping,Small and quiet,1,1,183.63,10.81,Not known,Not known
+1974,Stopped,"High value, gone quiet",1,1,945.23,0.00,Not known,Not known
+1975,Steady or growing,Best customers,1,0,2727.34,2818.05,35-44,75-99K
+1976,Down a little,"High value, gone quiet",1,0,480.04,341.93,25-34,50-74K
+1977,Down a little,Small and quiet,1,0,81.89,77.26,Not known,Not known
+1978,Slipping,Small and quiet,1,1,302.75,67.40,Not known,Not known
+1979,Down a little,Small but active,1,0,137.34,98.64,45-54,150-174K
+1980,Steady or growing,Good customers,1,0,355.72,953.90,55-64,50-74K
+1981,Steady or growing,Small but active,1,0,100.33,279.49,Not known,Not known
+1982,Down a little,"High value, gone quiet",1,0,905.18,854.30,25-34,100-124K
+1983,Down a little,Small and quiet,1,0,151.25,88.05,Not known,Not known
+1984,No Jan-Mar spend,Small but active,0,0,0.00,38.94,Not known,Not known
+1985,Steady or growing,Best customers,1,0,987.74,1554.36,25-34,50-74K
+1986,Steady or growing,Small and quiet,1,0,7.76,9.41,Not known,Not known
+1987,Steady or growing,"High value, gone quiet",1,0,288.08,460.48,Not known,Not known
+1988,Steady or growing,Best customers,1,0,1272.78,1455.95,Not known,Not known
+1989,Steady or growing,"High value, gone quiet",1,0,381.98,430.28,65+,15-24K
+1990,Steady or growing,Best customers,1,0,514.51,738.74,35-44,125-149K
+1991,Steady or growing,Small and quiet,1,0,33.55,51.31,Not known,Not known
+1992,Steady or growing,Small and quiet,1,0,70.34,131.39,Not known,Not known
+1993,Down a little,Small but active,1,0,204.72,179.73,Not known,Not known
+1994,Down a little,Small and quiet,1,0,181.98,155.68,Not known,Not known
+1995,Steady or growing,"High value, gone quiet",1,0,1207.55,2703.04,25-34,25-34K
+1996,Down a little,Good customers,1,0,428.95,296.24,Not known,Not known
+1997,Down a little,Good customers,1,0,806.17,576.60,25-34,50-74K
+1998,Slipping,Good customers,1,1,442.32,162.55,Not known,Not known
+1999,Steady or growing,Small but active,1,0,3.81,63.54,Not known,Not known
+2000,Steady or growing,Small and quiet,1,0,95.43,98.94,Not known,Not known
+2001,Steady or growing,Small and quiet,1,0,3.50,166.76,Not known,Not known
+2002,Steady or growing,"High value, gone quiet",1,0,7.73,566.79,35-44,35-49K
+2003,Steady or growing,Small and quiet,1,0,138.98,492.56,Not known,Not known
+2004,Steady or growing,Best customers,1,0,1339.67,1538.47,45-54,50-74K
+2005,Steady or growing,Small but active,1,0,200.94,212.71,Not known,Not known
+2006,Steady or growing,"High value, gone quiet",1,0,249.98,1072.39,45-54,Under 15K
+2007,Steady or growing,Best customers,1,0,1322.74,1692.01,45-54,50-74K
+2008,Steady or growing,Good customers,1,0,266.81,408.61,Not known,Not known
+2009,Stopped,Small and quiet,1,1,20.48,0.00,Not known,Not known
+2010,No Jan-Mar spend,Small and quiet,0,0,0.00,27.26,Not known,Not known
+2011,Down a little,Small but active,1,0,209.21,188.84,45-54,75-99K
+2012,Steady or growing,Best customers,1,0,543.49,1684.83,45-54,25-34K
+2013,Slipping,Small and quiet,1,1,189.38,9.56,19-24,25-34K
+2014,Slipping,Small and quiet,1,1,387.39,145.95,Not known,Not known
+2015,Steady or growing,Best customers,1,0,745.68,949.42,Not known,Not known
+2016,Slipping,Small but active,1,1,441.05,43.33,Not known,Not known
+2017,Steady or growing,Best customers,1,0,763.22,1374.67,45-54,75-99K
+2018,Steady or growing,Best customers,1,0,105.29,1197.54,45-54,50-74K
+2019,Slipping,Best customers,1,1,3574.00,1126.71,Not known,Not known
+2020,Down a little,Best customers,1,0,1569.84,1249.66,35-44,100-124K
+2021,Slipping,Small but active,1,1,277.86,112.67,Not known,Not known
+2022,Steady or growing,Best customers,1,0,824.69,1574.87,Not known,Not known
+2023,Steady or growing,Good customers,1,0,239.33,419.35,45-54,35-49K
+2024,Down a little,Best customers,1,0,803.27,761.45,25-34,125-149K
+2025,Down a little,Small but active,1,0,82.81,64.00,Not known,Not known
+2026,Slipping,Small but active,1,1,258.57,78.01,Not known,Not known
+2027,Slipping,"High value, gone quiet",1,1,147.63,69.59,Not known,Not known
+2028,Down a little,Small but active,1,0,276.46,196.73,Not known,Not known
+2029,No Jan-Mar spend,"High value, gone quiet",0,0,0.00,400.23,Not known,Not known
+2030,Steady or growing,Good customers,1,0,335.25,599.95,35-44,75-99K
+2031,Stopped,Small and quiet,1,1,30.59,0.00,Not known,Not known
+2032,Slipping,Small but active,1,1,228.90,15.65,Not known,Not known
+2033,Steady or growing,"High value, gone quiet",1,0,187.40,405.75,Not known,Not known
+2034,Down a little,Good customers,1,0,636.66,611.59,Not known,Not known
+2035,Slipping,Small and quiet,1,1,264.65,56.54,Not known,Not known
+2036,Steady or growing,Good customers,1,0,689.08,1370.11,Not known,Not known
+2037,Down a little,Small but active,1,0,253.61,155.12,Not known,Not known
+2038,Steady or growing,Small but active,1,0,2.28,253.39,Not known,Not known
+2040,Slipping,"High value, gone quiet",1,1,784.77,104.19,25-34,25-34K
+2041,Steady or growing,Best customers,1,0,543.41,1350.38,35-44,35-49K
+2042,Down a little,"High value, gone quiet",1,0,817.31,663.90,Not known,Not known
+2043,Steady or growing,Small and quiet,1,0,155.31,384.66,Not known,Not known
+2044,Slipping,Small but active,1,1,145.72,58.26,Not known,Not known
+2045,Steady or growing,Small and quiet,1,0,38.16,42.07,Not known,Not known
+2046,Slipping,Small and quiet,1,1,96.21,3.99,Not known,Not known
+2047,Down a little,"High value, gone quiet",1,0,758.11,617.54,Not known,Not known
+2048,Steady or growing,Small and quiet,1,0,67.58,614.63,Not known,Not known
+2049,Steady or growing,Small and quiet,1,0,7.86,118.58,Not known,Not known
+2050,Slipping,Good customers,1,1,801.36,397.43,35-44,25-34K
+2051,Stopped,Small and quiet,1,1,306.80,0.00,Not known,Not known
+2052,No Jan-Mar spend,Small and quiet,0,0,0.00,3.00,Not known,Not known
+2053,Steady or growing,Good customers,1,0,424.16,494.52,45-54,15-24K
+2054,Steady or growing,Small and quiet,1,0,7.00,26.34,Not known,Not known
+2055,Down a little,Good customers,1,0,533.52,445.58,Not known,Not known
+2056,Steady or growing,Good customers,1,0,266.01,302.68,Not known,Not known
+2057,Steady or growing,Good customers,1,0,439.60,516.95,35-44,35-49K
+2058,Steady or growing,Best customers,1,0,569.82,1014.73,25-34,125-149K
+2059,Slipping,Small and quiet,1,1,446.27,152.73,Not known,Not known
+2060,Down a little,Small and quiet,1,0,127.64,122.17,Not known,Not known
+2061,Slipping,Small but active,1,1,19.53,9.20,Not known,Not known
+2062,Slipping,Good customers,1,1,847.51,315.47,25-34,25-34K
+2063,Down a little,Small and quiet,1,0,307.33,232.03,55-64,75-99K
+2064,Steady or growing,Best customers,1,0,424.85,1153.92,19-24,50-74K
+2065,Down a little,Good customers,1,0,688.51,546.69,Not known,Not known
+2066,Slipping,Small and quiet,1,1,513.73,7.93,Not known,Not known
+2068,Steady or growing,Good customers,1,0,393.80,405.61,55-64,50-74K
+2069,Steady or growing,Small and quiet,1,0,45.63,237.38,35-44,15-24K
+2070,Steady or growing,Best customers,1,0,636.72,1690.75,45-54,50-74K
+2071,Down a little,"High value, gone quiet",1,0,315.77,236.15,Not known,Not known
+2073,Slipping,Small and quiet,1,1,439.64,19.84,Not known,Not known
+2074,Slipping,Small but active,1,1,158.27,35.02,Not known,Not known
+2075,Steady or growing,Best customers,1,0,358.85,742.29,Not known,Not known
+2076,Slipping,Best customers,1,1,1646.96,699.56,25-34,100-124K
+2077,Steady or growing,Small and quiet,1,0,164.58,361.24,Not known,Not known
+2078,Steady or growing,Small but active,1,0,146.97,152.23,Not known,Not known
+2079,Slipping,"High value, gone quiet",1,1,971.05,303.44,Not known,Not known
+2080,Down a little,Good customers,1,0,744.35,459.43,Not known,Not known
+2081,Steady or growing,Small and quiet,1,0,76.45,119.99,Not known,Not known
+2082,Steady or growing,Best customers,1,0,733.91,748.56,45-54,Under 15K
+2083,Steady or growing,Best customers,1,0,934.66,1331.12,Not known,Not known
+2084,Steady or growing,Good customers,1,0,224.94,790.11,55-64,125-149K
+2085,Down a little,Best customers,1,0,1988.71,1770.36,35-44,35-49K
+2086,Steady or growing,Best customers,1,0,633.37,1680.62,45-54,25-34K
+2087,Steady or growing,Best customers,1,0,871.25,1098.70,45-54,100-124K
+2088,Steady or growing,Best customers,1,0,452.98,1161.58,25-34,35-49K
+2089,Steady or growing,Small and quiet,1,0,16.62,21.72,Not known,Not known
+2090,Steady or growing,Small but active,1,0,160.54,170.45,Not known,Not known
+2091,Down a little,Small and quiet,1,0,66.47,36.94,Not known,Not known
+2092,Slipping,Small and quiet,1,1,368.49,13.98,35-44,Under 15K
+2093,Steady or growing,Small and quiet,1,0,16.73,22.40,Not known,Not known
+2094,Steady or growing,Good customers,1,0,214.06,554.61,45-54,50-74K
+2095,Down a little,"High value, gone quiet",1,0,711.74,633.90,Not known,Not known
+2096,Steady or growing,Small and quiet,1,0,34.54,336.73,Not known,Not known
+2097,Slipping,Best customers,1,1,1456.57,428.43,35-44,15-24K
+2098,Slipping,Small and quiet,1,1,368.14,26.67,Not known,Not known
+2099,Steady or growing,Small and quiet,1,0,32.01,38.59,Not known,Not known
+2100,Down a little,Good customers,1,0,610.15,594.46,65+,35-49K
+2101,No Jan-Mar spend,Small and quiet,0,0,0.00,218.40,Not known,Not known
+2102,Steady or growing,Good customers,1,0,296.54,888.05,55-64,175-199K
+2103,Slipping,Small and quiet,1,1,44.36,4.59,Not known,Not known
+2104,Steady or growing,Small and quiet,1,0,111.30,198.39,Not known,Not known
+2105,Stopped,Small and quiet,1,1,70.07,0.00,Not known,Not known
+2106,Stopped,Small and quiet,1,1,195.25,0.00,Not known,Not known
+2107,Steady or growing,"High value, gone quiet",1,0,529.95,550.39,35-44,75-99K
+2108,Down a little,Good customers,1,0,238.88,154.57,Not known,Not known
+2109,Down a little,Good customers,1,0,550.06,412.37,Not known,Not known
+2110,Steady or growing,Best customers,1,0,1064.28,1955.73,35-44,125-149K
+2111,Slipping,Good customers,1,1,560.96,193.77,45-54,75-99K
+2112,Steady or growing,"High value, gone quiet",1,0,778.22,815.82,45-54,35-49K
+2113,Steady or growing,Small and quiet,1,0,112.11,441.20,Not known,Not known
+2114,Down a little,Good customers,1,0,378.63,367.59,Not known,Not known
+2115,Steady or growing,Best customers,1,0,2055.09,2181.02,35-44,150-174K
+2116,Slipping,Best customers,1,1,1959.29,935.61,35-44,75-99K
+2117,Steady or growing,Small but active,1,0,166.54,193.99,Not known,Not known
+2118,Down a little,Small and quiet,1,0,340.48,180.37,Not known,Not known
+2119,Steady or growing,Good customers,1,0,454.18,505.23,25-34,50-74K
+2120,Steady or growing,"High value, gone quiet",1,0,490.04,583.00,Not known,Not known
+2121,Steady or growing,"High value, gone quiet",1,0,785.64,963.41,55-64,35-49K
+2122,No Jan-Mar spend,Small and quiet,0,0,0.00,113.09,Not known,Not known
+2123,Steady or growing,Good customers,1,0,762.88,987.15,45-54,75-99K
+2124,Steady or growing,Best customers,1,0,1093.61,1163.37,25-34,50-74K
+2125,No Jan-Mar spend,Best customers,0,0,0.00,1187.13,Not known,Not known
+2126,Steady or growing,Best customers,1,0,411.45,464.13,Not known,Not known
+2127,Slipping,Small and quiet,1,1,547.65,179.56,Not known,Not known
+2128,Stopped,Small and quiet,1,1,43.72,0.00,Not known,Not known
+2129,Steady or growing,Best customers,1,0,1090.38,1145.29,25-34,35-49K
+2130,Steady or growing,"High value, gone quiet",1,0,482.37,2047.72,25-34,50-74K
+2131,Slipping,Good customers,1,1,800.68,363.89,Not known,Not known
+2132,Steady or growing,Small but active,1,0,9.99,148.17,Not known,Not known
+2133,Steady or growing,Best customers,1,0,842.91,1301.68,55-64,100-124K
+2134,Steady or growing,Best customers,1,0,1310.48,1433.86,35-44,35-49K
+2135,Slipping,Small and quiet,1,1,200.14,38.57,Not known,Not known
+2136,Steady or growing,Small but active,1,0,24.71,362.36,Not known,Not known
+2137,Steady or growing,Good customers,1,0,366.08,368.97,Not known,Not known
+2138,Slipping,Small and quiet,1,1,549.25,235.13,Not known,Not known
+2139,Slipping,Best customers,1,1,1446.36,236.30,Not known,Not known
+2140,Steady or growing,Good customers,1,0,63.42,584.52,65+,15-24K
+2141,Down a little,"High value, gone quiet",1,0,807.08,597.81,Not known,Not known
+2142,Steady or growing,Best customers,1,0,1213.78,1215.40,Not known,Not known
+2143,No Jan-Mar spend,Small and quiet,0,0,0.00,70.05,Not known,Not known
+2144,Steady or growing,"High value, gone quiet",1,0,349.92,713.61,Not known,Not known
+2145,Slipping,Small and quiet,1,1,260.94,70.24,Not known,Not known
+2146,Steady or growing,Small and quiet,1,0,243.52,274.25,Not known,Not known
+2147,Steady or growing,Best customers,1,0,773.55,988.72,25-34,75-99K
+2148,Steady or growing,"High value, gone quiet",1,0,347.52,416.61,55-64,35-49K
+2149,Down a little,Best customers,1,0,659.92,596.45,Not known,Not known
+2150,No Jan-Mar spend,Small and quiet,0,0,0.00,17.20,Not known,Not known
+2151,No Jan-Mar spend,Small and quiet,0,0,0.00,85.35,Not known,Not known
+2152,Steady or growing,Small and quiet,1,0,2.32,55.59,Not known,Not known
+2153,Steady or growing,Small but active,1,0,146.41,475.11,Not known,Not known
+2154,Down a little,Good customers,1,0,517.06,416.58,45-54,35-49K
+2155,No Jan-Mar spend,Small and quiet,0,0,0.00,23.43,Not known,Not known
+2156,Steady or growing,"High value, gone quiet",1,0,775.79,802.13,45-54,50-74K
+2157,Down a little,Small and quiet,1,0,50.38,26.84,Not known,Not known
+2158,Steady or growing,Good customers,1,0,486.31,556.44,25-34,50-74K
+2159,Down a little,Good customers,1,0,419.95,217.02,Not known,Not known
+2160,Steady or growing,Small and quiet,1,0,22.76,181.70,Not known,Not known
+2161,Steady or growing,Small but active,1,0,71.65,803.55,Not known,Not known
+2162,Steady or growing,Best customers,1,0,1911.45,3258.67,45-54,75-99K
+2163,Steady or growing,Small and quiet,1,0,78.92,82.65,Not known,Not known
+2164,Stopped,Small and quiet,1,1,383.85,0.00,Not known,Not known
+2165,Steady or growing,Small and quiet,1,0,11.95,129.33,Not known,Not known
+2166,Stopped,Small and quiet,1,1,1.00,0.00,Not known,Not known
+2167,Slipping,Small and quiet,1,1,658.23,13.49,Not known,Not known
+2168,Down a little,Best customers,1,0,792.89,770.69,35-44,50-74K
+2169,Steady or growing,Small and quiet,1,0,125.38,145.54,Not known,Not known
+2170,Steady or growing,Best customers,1,0,944.89,1002.20,Not known,Not known
+2171,Steady or growing,Best customers,1,0,408.10,777.37,Not known,Not known
+2172,Steady or growing,Good customers,1,0,373.55,587.50,25-34,100-124K
+2173,Steady or growing,Good customers,1,0,14.34,617.16,25-34,35-49K
+2174,Slipping,Small but active,1,1,105.20,16.27,Not known,Not known
+2175,Steady or growing,Small but active,1,0,97.75,179.17,Not known,Not known
+2176,Slipping,"High value, gone quiet",1,1,976.31,24.74,Not known,Not known
+2177,No Jan-Mar spend,Small and quiet,0,0,0.00,42.24,Not known,Not known
+2178,Slipping,"High value, gone quiet",1,1,995.07,49.32,Not known,Not known
+2179,Steady or growing,Small and quiet,1,0,175.27,287.65,45-54,35-49K
+2180,Steady or growing,Small and quiet,1,0,40.88,288.10,Not known,Not known
+2181,Steady or growing,Good customers,1,0,83.74,1855.53,55-64,100-124K
+2182,Slipping,Small and quiet,1,1,282.61,119.01,45-54,75-99K
+2183,Steady or growing,Best customers,1,0,416.66,752.46,65+,25-34K
+2184,Down a little,"High value, gone quiet",1,0,545.19,327.08,25-34,50-74K
+2185,Slipping,"High value, gone quiet",1,1,1098.89,362.59,25-34,125-149K
+2186,Steady or growing,"High value, gone quiet",1,0,761.50,1095.63,35-44,25-34K
+2187,Steady or growing,Small and quiet,1,0,329.90,376.53,Not known,Not known
+2188,Steady or growing,Best customers,1,0,617.19,620.28,65+,35-49K
+2189,Steady or growing,Small but active,1,0,123.89,194.31,Not known,Not known
+2190,Down a little,Best customers,1,0,1502.65,1238.72,35-44,50-74K
+2191,Slipping,Small and quiet,1,1,108.43,40.99,Not known,Not known
+2192,No Jan-Mar spend,Small and quiet,0,0,0.00,2.42,Not known,Not known
+2193,Slipping,Best customers,1,1,1362.13,551.69,25-34,50-74K
+2194,Steady or growing,Best customers,1,0,990.88,1063.31,55-64,25-34K
+2195,Steady or growing,Small but active,1,0,111.25,208.66,Not known,Not known
+2196,Steady or growing,Small but active,1,0,113.88,142.18,Not known,Not known
+2197,Steady or growing,Small and quiet,1,0,31.97,38.88,Not known,Not known
+2198,Steady or growing,Best customers,1,0,356.45,1274.75,35-44,25-34K
+2199,Slipping,Best customers,1,1,990.79,463.32,19-24,50-74K
+2200,Steady or growing,Best customers,1,0,1145.41,1198.07,45-54,Under 15K
+2202,Slipping,Small and quiet,1,1,101.57,24.82,Not known,Not known
+2203,Down a little,"High value, gone quiet",1,0,504.68,313.44,45-54,50-74K
+2204,Down a little,Good customers,1,0,321.45,213.74,Not known,Not known
+2205,Slipping,Small and quiet,1,1,301.52,145.32,Not known,Not known
+2206,Slipping,Small and quiet,1,1,109.63,44.90,Not known,Not known
+2207,Slipping,Best customers,1,1,1430.19,555.94,Not known,Not known
+2208,Slipping,"High value, gone quiet",1,1,1758.09,223.53,35-44,50-74K
+2209,Steady or growing,Best customers,1,0,815.42,1240.49,25-34,35-49K
+2210,Slipping,Good customers,1,1,764.96,77.61,Not known,Not known
+2211,Steady or growing,Good customers,1,0,307.63,368.44,Not known,Not known
+2212,Stopped,Small and quiet,1,1,86.68,0.00,Not known,Not known
+2213,Steady or growing,Small and quiet,1,0,134.37,178.04,Not known,Not known
+2214,Steady or growing,Small and quiet,1,0,3.59,149.46,Not known,Not known
+2215,Down a little,"High value, gone quiet",1,0,285.58,272.05,Not known,Not known
+2216,Steady or growing,Small but active,1,0,28.73,89.57,Not known,Not known
+2217,Steady or growing,Good customers,1,0,517.07,553.71,35-44,15-24K
+2218,Steady or growing,Small but active,1,0,38.61,165.95,Not known,Not known
+2219,Slipping,Small and quiet,1,1,114.00,21.00,Not known,Not known
+2220,Steady or growing,Small but active,1,0,1.69,10.07,Not known,Not known
+2221,Down a little,Good customers,1,0,353.31,271.13,65+,35-49K
+2222,Slipping,"High value, gone quiet",1,1,652.51,286.49,Not known,Not known
+2223,Steady or growing,Small but active,1,0,43.52,178.85,Not known,Not known
+2224,Steady or growing,Good customers,1,0,401.30,539.03,19-24,250K+
+2225,Steady or growing,Good customers,1,0,412.76,470.60,Not known,Not known
+2226,Down a little,"High value, gone quiet",1,0,1612.18,1050.49,Not known,Not known
+2227,Slipping,"High value, gone quiet",1,1,681.02,325.40,Not known,Not known
+2228,Stopped,"High value, gone quiet",1,1,954.63,0.00,Not known,Not known
+2229,Steady or growing,Good customers,1,0,18.42,1267.66,Not known,Not known
+2230,Steady or growing,Small and quiet,1,0,100.84,361.30,Not known,Not known
+2231,Steady or growing,"High value, gone quiet",1,0,250.77,541.09,35-44,200-249K
+2232,Down a little,Small and quiet,1,0,190.99,124.57,Not known,Not known
+2233,Steady or growing,Best customers,1,0,1254.27,1374.76,25-34,150-174K
+2234,Steady or growing,Best customers,1,0,1224.63,1553.86,65+,Under 15K
+2235,Steady or growing,Good customers,1,0,612.09,809.79,45-54,175-199K
+2236,Slipping,"High value, gone quiet",1,1,711.45,114.37,Not known,Not known
+2237,Steady or growing,Best customers,1,0,708.96,831.44,45-54,50-74K
+2238,Steady or growing,Good customers,1,0,494.59,721.21,Not known,Not known
+2239,Slipping,"High value, gone quiet",1,1,500.26,201.73,Not known,Not known
+2240,Steady or growing,Best customers,1,0,631.53,676.34,Not known,Not known
+2241,Slipping,Small but active,1,1,463.21,116.13,Not known,Not known
+2242,Steady or growing,Small and quiet,1,0,45.66,93.13,Not known,Not known
+2243,Steady or growing,"High value, gone quiet",1,0,554.10,919.44,45-54,50-74K
+2244,Down a little,Best customers,1,0,748.42,551.14,Not known,Not known
+2245,Steady or growing,Good customers,1,0,626.77,864.60,Not known,Not known
+2246,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+2247,Steady or growing,Good customers,1,0,409.77,660.31,Not known,Not known
+2248,Slipping,Small and quiet,1,1,162.13,73.28,Not known,Not known
+2249,Stopped,Small and quiet,1,1,139.68,0.00,Not known,Not known
+2250,Down a little,"High value, gone quiet",1,0,371.90,284.25,35-44,75-99K
+2251,Steady or growing,Small and quiet,1,0,172.05,555.08,Not known,Not known
+2252,Steady or growing,Best customers,1,0,1155.03,1879.02,45-54,50-74K
+2253,No Jan-Mar spend,Small and quiet,0,0,0.00,6.64,Not known,Not known
+2254,Slipping,Small and quiet,1,1,187.36,21.95,19-24,35-49K
+2255,Steady or growing,Small but active,1,0,9.58,78.58,Not known,Not known
+2256,Down a little,Small and quiet,1,0,228.09,206.60,Not known,Not known
+2257,Steady or growing,Small and quiet,1,0,54.38,131.64,Not known,Not known
+2258,Steady or growing,Small and quiet,1,0,162.11,297.20,Not known,Not known
+2260,Down a little,Best customers,1,0,698.94,594.23,45-54,25-34K
+2261,Steady or growing,Best customers,1,0,2119.31,2157.58,Not known,Not known
+2262,Steady or growing,Small but active,1,0,207.63,254.59,Not known,Not known
+2263,Down a little,Good customers,1,0,547.30,512.38,Not known,Not known
+2264,Steady or growing,"High value, gone quiet",1,0,2470.53,2731.03,45-54,250K+
+2266,Steady or growing,Best customers,1,0,1304.62,1327.49,25-34,35-49K
+2267,Steady or growing,Small but active,1,0,89.76,657.93,Not known,Not known
+2268,Steady or growing,Small and quiet,1,0,47.96,94.17,Not known,Not known
+2269,Steady or growing,Good customers,1,0,394.30,485.59,55-64,35-49K
+2270,Down a little,Best customers,1,0,797.05,557.89,Not known,Not known
+2271,Slipping,Small and quiet,1,1,89.31,37.15,Not known,Not known
+2272,No Jan-Mar spend,"High value, gone quiet",0,0,0.00,675.03,65+,25-34K
+2273,Down a little,Small and quiet,1,0,230.51,225.20,Not known,Not known
+2274,Steady or growing,Good customers,1,0,558.46,1318.77,Not known,Not known
+2275,Steady or growing,Good customers,1,0,222.77,753.60,Not known,Not known
+2276,Steady or growing,Small and quiet,1,0,201.43,202.74,Not known,Not known
+2277,Slipping,"High value, gone quiet",1,1,1412.79,29.37,Not known,Not known
+2278,Steady or growing,Small but active,1,0,114.99,126.65,Not known,Not known
+2279,Steady or growing,Small but active,1,0,107.09,349.01,25-34,50-74K
+2280,Steady or growing,Best customers,1,0,1679.03,1793.74,35-44,15-24K
+2281,Steady or growing,Best customers,1,0,281.96,1798.55,Not known,Not known
+2282,Steady or growing,Small but active,1,0,85.36,143.46,55-64,175-199K
+2283,No Jan-Mar spend,Small and quiet,0,0,0.00,425.82,Not known,Not known
+2284,Steady or growing,Best customers,1,0,2291.49,2817.47,45-54,250K+
+2285,Steady or growing,Good customers,1,0,57.99,501.70,Not known,Not known
+2286,Steady or growing,Small and quiet,1,0,20.23,193.11,Not known,Not known
+2287,No Jan-Mar spend,Small and quiet,0,0,0.00,309.50,Not known,Not known
+2288,Slipping,Small and quiet,1,1,247.45,90.60,Not known,Not known
+2289,Steady or growing,Good customers,1,0,124.58,636.94,Not known,Not known
+2290,Steady or growing,Small but active,1,0,125.10,134.08,Not known,Not known
+2291,Steady or growing,Small and quiet,1,0,29.59,121.68,Not known,Not known
+2292,No Jan-Mar spend,Small but active,0,0,0.00,327.83,45-54,35-49K
+2293,Steady or growing,"High value, gone quiet",1,0,250.61,524.33,Not known,Not known
+2294,Slipping,Best customers,1,1,1021.07,341.32,45-54,25-34K
+2295,Down a little,"High value, gone quiet",1,0,1120.58,605.09,35-44,35-49K
+2296,Down a little,Best customers,1,0,2258.18,2068.89,35-44,125-149K
+2297,Steady or growing,Small and quiet,1,0,68.15,94.89,Not known,Not known
+2298,Down a little,Good customers,1,0,523.34,492.63,65+,50-74K
+2299,Slipping,Small and quiet,1,1,419.37,154.49,Not known,Not known
+2300,Steady or growing,"High value, gone quiet",1,0,628.51,924.10,45-54,50-74K
+2301,Slipping,"High value, gone quiet",1,1,688.98,156.50,Not known,Not known
+2302,Down a little,Small but active,1,0,440.80,269.02,35-44,35-49K
+2303,Down a little,Good customers,1,0,353.38,224.73,Not known,Not known
+2304,Steady or growing,Small and quiet,1,0,3.59,6.40,Not known,Not known
+2305,Down a little,"High value, gone quiet",1,0,765.78,707.43,45-54,50-74K
+2306,Stopped,Small and quiet,1,1,11.60,0.00,Not known,Not known
+2307,Down a little,Best customers,1,0,1087.44,942.95,45-54,75-99K
+2308,No Jan-Mar spend,Small and quiet,0,0,0.00,18.85,Not known,Not known
+2309,Steady or growing,Small and quiet,1,0,9.48,144.88,Not known,Not known
+2310,Down a little,Small and quiet,1,0,270.47,234.41,Not known,Not known
+2311,Slipping,Small and quiet,1,1,379.85,63.30,Not known,Not known
+2312,Steady or growing,"High value, gone quiet",1,0,2012.91,2287.86,45-54,250K+
+2313,Steady or growing,Small and quiet,1,0,23.04,33.06,Not known,Not known
+2314,Down a little,Best customers,1,0,831.49,792.92,45-54,125-149K
+2316,Slipping,Small and quiet,1,1,99.22,34.23,Not known,Not known
+2317,Steady or growing,Best customers,1,0,1685.27,1728.32,35-44,50-74K
+2318,Slipping,"High value, gone quiet",1,1,2040.74,186.24,19-24,Under 15K
+2319,Steady or growing,Small and quiet,1,0,55.85,117.89,Not known,Not known
+2320,Down a little,Small and quiet,1,0,81.04,66.06,Not known,Not known
+2321,No Jan-Mar spend,Small and quiet,0,0,0.00,73.61,Not known,Not known
+2322,Down a little,Best customers,1,0,3871.51,3471.61,45-54,175-199K
+2323,Down a little,Small and quiet,1,0,108.69,75.76,Not known,Not known
+2324,Steady or growing,Good customers,1,0,214.13,663.28,35-44,50-74K
+2326,Steady or growing,Small and quiet,1,0,118.09,496.30,Not known,Not known
+2327,Slipping,Small and quiet,1,1,316.16,31.72,Not known,Not known
+2328,Down a little,Best customers,1,0,2223.38,2063.50,45-54,250K+
+2329,Slipping,Small and quiet,1,1,503.44,26.60,Not known,Not known
+2330,Slipping,Good customers,1,1,1254.71,609.93,45-54,50-74K
+2331,Down a little,Best customers,1,0,656.62,577.98,35-44,35-49K
+2332,Steady or growing,Small and quiet,1,0,38.70,149.87,Not known,Not known
+2333,Steady or growing,Small and quiet,1,0,3.74,25.40,Not known,Not known
+2334,Steady or growing,Best customers,1,0,1844.03,2054.63,35-44,50-74K
+2335,Steady or growing,Good customers,1,0,399.11,581.62,Not known,Not known
+2336,Steady or growing,Small and quiet,1,0,247.00,284.47,Not known,Not known
+2337,Slipping,Best customers,1,1,2112.61,667.63,65+,Under 15K
+2338,Steady or growing,"High value, gone quiet",1,0,297.34,315.95,Not known,Not known
+2340,Steady or growing,"High value, gone quiet",1,0,371.96,437.13,Not known,Not known
+2341,Slipping,Best customers,1,1,1192.91,514.90,45-54,50-74K
+2342,Steady or growing,Best customers,1,0,776.55,960.37,55-64,100-124K
+2343,Down a little,Best customers,1,0,686.46,622.99,19-24,50-74K
+2344,Down a little,Good customers,1,0,351.97,320.25,Not known,Not known
+2345,Down a little,Good customers,1,0,974.50,738.59,Not known,Not known
+2346,Steady or growing,Small and quiet,1,0,128.83,230.41,Not known,Not known
+2347,Down a little,Good customers,1,0,625.70,550.95,45-54,35-49K
+2348,No Jan-Mar spend,Small and quiet,0,0,0.00,49.78,Not known,Not known
+2349,Steady or growing,Small but active,1,0,16.56,365.15,Not known,Not known
+2350,Stopped,Small and quiet,1,1,503.17,0.00,Not known,Not known
+2351,Steady or growing,Best customers,1,0,2129.00,2634.13,45-54,75-99K
+2352,Down a little,Small and quiet,1,0,252.89,160.96,Not known,Not known
+2353,Steady or growing,Small and quiet,1,0,34.92,50.32,Not known,Not known
+2354,Steady or growing,Best customers,1,0,552.23,702.97,Not known,Not known
+2355,Steady or growing,Small and quiet,1,0,2.69,31.11,Not known,Not known
+2356,Slipping,Small and quiet,1,1,183.63,36.26,Not known,Not known
+2357,Slipping,Small and quiet,1,1,59.82,17.16,Not known,Not known
+2358,Steady or growing,Good customers,1,0,211.67,427.25,Not known,Not known
+2359,Slipping,"High value, gone quiet",1,1,778.05,344.31,45-54,25-34K
+2360,Down a little,Best customers,1,0,1565.04,1100.50,25-34,50-74K
+2361,Down a little,"High value, gone quiet",1,0,636.63,569.25,25-34,35-49K
+2362,Steady or growing,Small but active,1,0,29.57,33.74,Not known,Not known
+2363,Steady or growing,Small and quiet,1,0,45.59,135.82,Not known,Not known
+2364,Steady or growing,Best customers,1,0,1087.82,1185.38,45-54,25-34K
+2366,Down a little,Best customers,1,0,960.73,668.28,Not known,Not known
+2367,Slipping,"High value, gone quiet",1,1,1325.59,194.13,45-54,Under 15K
+2368,Slipping,Small but active,1,1,368.54,73.44,Not known,Not known
+2369,Down a little,Good customers,1,0,413.90,294.06,Not known,Not known
+2370,Steady or growing,Best customers,1,0,617.87,819.41,25-34,Under 15K
+2371,Down a little,Small and quiet,1,0,248.46,147.30,Not known,Not known
+2372,Down a little,"High value, gone quiet",1,0,523.31,493.89,Not known,Not known
+2373,Slipping,"High value, gone quiet",1,1,380.75,167.97,Not known,Not known
+2374,Steady or growing,Best customers,1,0,1091.12,1226.04,45-54,150-174K
+2375,Down a little,Good customers,1,0,766.32,654.14,Not known,Not known
+2376,Steady or growing,Good customers,1,0,420.88,1044.36,45-54,35-49K
+2377,Steady or growing,Small but active,1,0,134.68,224.15,Not known,Not known
+2378,Steady or growing,Best customers,1,0,1547.38,1852.28,25-34,50-74K
+2379,Steady or growing,Small and quiet,1,0,58.05,110.00,Not known,Not known
+2380,Steady or growing,Best customers,1,0,557.80,1095.39,45-54,50-74K
+2381,Steady or growing,Small but active,1,0,239.66,299.15,Not known,Not known
+2382,Slipping,Small and quiet,1,1,190.42,74.47,Not known,Not known
+2383,Steady or growing,Small but active,1,0,59.55,141.66,Not known,Not known
+2384,Stopped,Small and quiet,1,1,125.98,0.00,Not known,Not known
+2385,Slipping,"High value, gone quiet",1,1,2035.95,558.79,Not known,Not known
+2386,Steady or growing,Small but active,1,0,148.49,212.77,Not known,Not known
+2387,Steady or growing,Small and quiet,1,0,103.68,218.19,Not known,Not known
+2388,Down a little,Small and quiet,1,0,575.61,315.46,Not known,Not known
+2389,Down a little,Small but active,1,0,269.30,207.07,Not known,Not known
+2390,Steady or growing,Small and quiet,1,0,90.15,220.62,25-34,50-74K
+2391,Steady or growing,Small and quiet,1,0,2.99,73.39,Not known,Not known
+2392,Steady or growing,Small and quiet,1,0,156.42,570.79,Not known,Not known
+2393,Steady or growing,Good customers,1,0,473.60,499.35,35-44,75-99K
+2394,Slipping,Small and quiet,1,1,408.53,120.73,Not known,Not known
+2395,Slipping,Best customers,1,1,893.98,395.00,Not known,Not known
+2396,Steady or growing,Small and quiet,1,0,71.56,214.59,Not known,Not known
+2397,No Jan-Mar spend,Small and quiet,0,0,0.00,478.00,65+,125-149K
+2398,No Jan-Mar spend,Small but active,0,0,0.00,238.37,Not known,Not known
+2399,Stopped,Small and quiet,1,1,32.86,0.00,Not known,Not known
+2400,Down a little,Best customers,1,0,2405.49,2309.98,35-44,25-34K
+2401,Steady or growing,Small and quiet,1,0,89.17,143.17,Not known,Not known
+2402,Down a little,Small and quiet,1,0,170.56,136.80,Not known,Not known
+2403,Steady or growing,Small and quiet,1,0,7.00,55.26,Not known,Not known
+2404,No Jan-Mar spend,Small but active,0,0,0.00,191.76,Not known,Not known
+2405,Steady or growing,"High value, gone quiet",1,0,461.75,796.99,25-34,15-24K
+2406,Steady or growing,Best customers,1,0,582.72,940.16,25-34,125-149K
+2407,Steady or growing,Best customers,1,0,764.54,1282.13,45-54,100-124K
+2408,Steady or growing,Good customers,1,0,338.60,917.72,Not known,Not known
+2409,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+2410,Down a little,Good customers,1,0,519.05,482.86,Not known,Not known
+2411,Slipping,"High value, gone quiet",1,1,600.66,68.32,65+,Under 15K
+2412,Down a little,Best customers,1,0,1975.99,1434.14,Not known,Not known
+2413,Down a little,Small and quiet,1,0,49.37,44.08,Not known,Not known
+2414,Slipping,Small and quiet,1,1,54.50,14.90,Not known,Not known
+2415,Slipping,Small but active,1,1,248.90,67.33,Not known,Not known
+2416,Steady or growing,Best customers,1,0,569.83,581.37,Not known,Not known
+2417,Stopped,Small and quiet,1,1,45.94,0.00,Not known,Not known
+2418,Steady or growing,Small but active,1,0,218.01,371.82,Not known,Not known
+2419,Slipping,Small and quiet,1,1,274.41,94.05,Not known,Not known
+2420,Steady or growing,Best customers,1,0,341.24,952.31,45-54,15-24K
+2421,Steady or growing,Good customers,1,0,818.17,1385.72,45-54,150-174K
+2422,No Jan-Mar spend,Small and quiet,0,0,0.00,0.00,Not known,Not known
+2423,Down a little,"High value, gone quiet",1,0,512.46,381.75,Not known,Not known
+2424,Down a little,"High value, gone quiet",1,0,465.63,409.17,Not known,Not known
+2425,Slipping,"High value, gone quiet",1,1,711.13,180.48,Not known,Not known
+2426,Down a little,"High value, gone quiet",1,0,458.28,360.07,19-24,Under 15K
+2427,Down a little,Best customers,1,0,1328.04,1218.73,35-44,50-74K
+2428,Slipping,Small and quiet,1,1,101.28,35.82,Not known,Not known
+2429,Down a little,Small and quiet,1,0,169.35,161.60,Not known,Not known
+2430,Slipping,Small and quiet,1,1,489.10,189.11,Not known,Not known
+2431,Down a little,Small and quiet,1,0,181.53,130.62,Not known,Not known
+2432,Slipping,Best customers,1,1,1055.09,410.40,19-24,35-49K
+2433,Down a little,Small and quiet,1,0,95.11,91.89,Not known,Not known
+2434,Slipping,Small and quiet,1,1,123.64,56.82,Not known,Not known
+2435,Steady or growing,Good customers,1,0,296.56,453.65,45-54,50-74K
+2436,Down a little,Small and quiet,1,0,106.01,97.45,Not known,Not known
+2437,Steady or growing,"High value, gone quiet",1,0,610.81,898.41,35-44,125-149K
+2438,Steady or growing,Good customers,1,0,343.52,522.61,Not known,Not known
+2439,Slipping,Small and quiet,1,1,127.43,15.69,Not known,Not known
+2440,Steady or growing,Good customers,1,0,238.08,786.79,Not known,Not known
+2441,Steady or growing,Small but active,1,0,114.38,206.67,Not known,Not known
+2442,Down a little,Small and quiet,1,0,87.42,52.29,Not known,Not known
+2443,Stopped,"High value, gone quiet",1,1,997.34,0.00,Not known,Not known
+2445,Steady or growing,Best customers,1,0,724.02,942.59,45-54,35-49K
+2446,Down a little,Best customers,1,0,919.12,784.24,35-44,125-149K
+2447,Slipping,Best customers,1,1,1443.91,646.96,35-44,25-34K
+2448,Steady or growing,Best customers,1,0,895.40,1134.99,45-54,50-74K
+2449,Down a little,Best customers,1,0,1903.61,1202.60,35-44,175-199K
+2450,Steady or growing,"High value, gone quiet",1,0,253.42,769.00,Not known,Not known
+2451,Steady or growing,Best customers,1,0,738.55,1731.07,Not known,Not known
+2452,Steady or growing,Good customers,1,0,391.48,704.66,Not known,Not known
+2453,Steady or growing,Good customers,1,0,477.40,1016.41,45-54,50-74K
+2454,Steady or growing,Small and quiet,1,0,35.27,110.32,Not known,Not known
+2455,Steady or growing,"High value, gone quiet",1,0,732.56,959.49,45-54,25-34K
+2456,Slipping,Small and quiet,1,1,291.71,115.94,Not known,Not known
+2457,Steady or growing,Small and quiet,1,0,76.90,252.14,Not known,Not known
+2458,Steady or growing,Small but active,1,0,110.40,125.06,Not known,Not known
+2459,Slipping,Best customers,1,1,3492.38,1715.57,Not known,Not known
+2460,Steady or growing,Small and quiet,1,0,190.80,197.22,Not known,Not known
+2461,Steady or growing,Small and quiet,1,0,40.80,197.22,Not known,Not known
+2462,Steady or growing,Best customers,1,0,1437.67,2020.44,Not known,Not known
+2463,Stopped,Small and quiet,1,1,95.68,0.00,Not known,Not known
+2464,Down a little,Small and quiet,1,0,101.38,78.30,Not known,Not known
+2465,Steady or growing,Small but active,1,0,203.70,348.22,65+,15-24K
+2466,Down a little,Good customers,1,0,489.95,287.82,Not known,Not known
+2467,Steady or growing,Best customers,1,0,1822.19,2224.64,35-44,75-99K
+2468,Slipping,Good customers,1,1,249.95,100.00,Not known,Not known
+2469,Down a little,Small but active,1,0,69.24,63.75,Not known,Not known
+2470,Steady or growing,Small and quiet,1,0,60.84,109.98,Not known,Not known
+2471,Steady or growing,Small but active,1,0,83.54,247.80,Not known,Not known
+2472,Steady or growing,Small and quiet,1,0,21.10,103.61,Not known,Not known
+2473,Steady or growing,Small and quiet,1,0,20.21,71.88,Not known,Not known
+2474,Steady or growing,Small but active,1,0,34.65,52.62,Not known,Not known
+2475,Steady or growing,Best customers,1,0,839.33,1010.03,Not known,Not known
+2476,Stopped,Small and quiet,1,1,290.71,0.00,Not known,Not known
+2477,Steady or growing,Small and quiet,1,0,32.54,411.66,Not known,Not known
+2478,Down a little,"High value, gone quiet",1,0,464.51,315.27,Not known,Not known
+2479,Steady or growing,Best customers,1,0,1779.63,2442.62,25-34,150-174K
+2480,Stopped,Small and quiet,1,1,52.51,0.00,Not known,Not known
+2481,Steady or growing,Best customers,1,0,554.02,951.50,Not known,Not known
+2482,Steady or growing,Small and quiet,1,0,197.41,233.86,Not known,Not known
+2483,Steady or growing,Small but active,1,0,57.73,573.89,45-54,75-99K
+2484,Steady or growing,"High value, gone quiet",1,0,963.86,1005.26,Not known,Not known
+2485,Slipping,Small and quiet,1,1,431.85,58.69,Not known,Not known
+2486,Steady or growing,Good customers,1,0,405.86,616.76,35-44,25-34K
+2487,Slipping,Small and quiet,1,1,81.42,7.65,Not known,Not known
+2488,Down a little,Best customers,1,0,916.79,905.78,45-54,35-49K
+2489,Down a little,Best customers,1,0,1593.70,802.09,35-44,50-74K
+2490,Steady or growing,Small but active,1,0,32.87,95.17,Not known,Not known
+2491,Slipping,Small and quiet,1,1,165.57,32.29,Not known,Not known
+2492,Steady or growing,"High value, gone quiet",1,0,91.89,382.53,Not known,Not known
+2493,Stopped,Small and quiet,1,1,869.13,0.00,Not known,Not known
+2494,Slipping,Good customers,1,1,670.90,296.90,35-44,50-74K
+2495,Slipping,Small but active,1,1,16.00,2.49,Not known,Not known
+2496,Steady or growing,"High value, gone quiet",1,0,503.45,677.56,45-54,75-99K
+2497,Down a little,Best customers,1,0,1092.17,986.92,45-54,35-49K
+2498,Down a little,Good customers,1,0,712.36,535.49,25-34,50-74K
+2499,Steady or growing,"High value, gone quiet",1,0,102.59,725.46,25-34,Under 15K
+2500,Steady or growing,Best customers,1,0,806.81,1026.31,Not known,Not known

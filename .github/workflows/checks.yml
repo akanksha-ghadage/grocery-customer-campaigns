@@ -28,7 +28,7 @@ jobs:
         with:
           python-version: "3.13"
           cache: pip
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements-dev.txt
       - run: python pipeline/load.py
       - run: dbt build --profiles-dir .
         working-directory: dbt
@@ -36,3 +36,7 @@ jobs:
         working-directory: dbt
         env:
           DBT_PROFILES_DIR: .
+      - name: The app's data files match a fresh build
+        run: |
+          python pipeline/export.py
+          python -m pytest -q

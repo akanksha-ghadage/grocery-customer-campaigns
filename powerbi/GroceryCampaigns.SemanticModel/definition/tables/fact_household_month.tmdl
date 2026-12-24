@@ -1,0 +1,53 @@
+table fact_household_month
+	lineageTag: 372f25ff-5f54-5ca4-808e-d3197cc62939
+
+	column household_id
+		dataType: int64
+		formatString: 0
+		lineageTag: ce900404-7c0e-547c-8743-b6a0263d7258
+		summarizeBy: none
+		sourceColumn: household_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_start
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 740f6594-ff5a-534f-ba1d-1de9e5119440
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column baskets
+		dataType: int64
+		formatString: 0
+		lineageTag: 1744eab9-71cc-54cf-b1ff-3823a2cdfc19
+		summarizeBy: none
+		sourceColumn: baskets
+
+		annotation SummarizationSetBy = Automatic
+
+	column spend
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c6551b1f-d5ae-5ece-ac65-c85e454ed3f9
+		summarizeBy: none
+		sourceColumn: spend
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_household_month = m
+		mode: import
+		source =
+				let
+				    File = if Text.StartsWith(Source, "http") then Web.Contents(Source & "fact_household_month.csv") else File.Contents(Source & "fact_household_month.csv"),
+				    Rows = Csv.Document(File, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Rows, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"household_id", Int64.Type}, {"month_start", type date}, {"baskets", Int64.Type}, {"spend", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,138 @@
+table _Measures
+	lineageTag: e0aa17fd-e760-589b-a15e-9b5d62beb710
+
+	/// Dollars the shop received, after discounts.
+	measure 'Total Spend' = ```
+			SUM ( fact_household_month[spend] )
+			```
+		formatString: $#,0
+		displayFolder: Spend
+		lineageTag: bdcf291f-2a4b-5ff9-b119-3783571e68d1
+
+	/// Number of shopping trips.
+	measure 'Baskets' = ```
+			SUM ( fact_household_month[baskets] )
+			```
+		formatString: #,0
+		displayFolder: Spend
+		lineageTag: dc9b694b-ab38-5940-b576-8f84550709cb
+
+	/// Total spend divided by baskets.
+	measure 'Spend per Basket' = ```
+			DIVIDE ( [Total Spend], [Baskets] )
+			```
+		formatString: $#,0.00
+		displayFolder: Spend
+		lineageTag: 3f555d28-e2d0-578a-97c3-a68e8f30a88b
+
+	/// Households with at least one basket.
+	measure 'Active Households' = ```
+			CALCULATE ( DISTINCTCOUNT ( fact_household_month[household_id] ), fact_household_month[baskets] > 0 )
+			```
+		formatString: #,0
+		displayFolder: Spend
+		lineageTag: 81b50395-46b7-52d1-9efa-ef41e9f6f5fa
+
+	/// Households that spent in January to March.
+	measure 'Comparable Households' = ```
+			SUM ( dim_household[is_comparable] )
+			```
+		formatString: #,0
+		displayFolder: Slipping
+		lineageTag: 8c2b2b99-fb07-5bf9-a776-11124dd9893d
+
+	/// Comparable households whose October to December spend was under half of January to March.
+	measure 'Slipping Households' = ```
+			SUM ( dim_household[is_slipping] )
+			```
+		formatString: #,0
+		displayFolder: Slipping
+		lineageTag: f72c2694-507a-5562-b435-7a037b1e765f
+
+	/// Slipping households divided by comparable households.
+	measure 'Slipping %' = ```
+			DIVIDE ( [Slipping Households], [Comparable Households] )
+			```
+		formatString: 0.0%
+		displayFolder: Slipping
+		lineageTag: dd97d14c-5e25-5c75-a014-c49f5fa90e8c
+
+	/// January to March spend minus October to December spend, slipping households only.
+	measure 'Spend Lost' = ```
+			SUM ( contact_list[spend_lost] )
+			```
+		formatString: $#,0
+		displayFolder: Slipping
+		lineageTag: 8e7c64a8-fc07-5636-ac10-8f2c5d092755
+
+	/// Spend by slipping households.
+	measure 'Slipping Spend' = ```
+			CALCULATE ( [Total Spend], dim_household[is_slipping] = 1 )
+			```
+		formatString: $#,0
+		displayFolder: Slipping
+		lineageTag: 1f3984cb-486f-53a8-82f3-19c6fd285ac5
+
+	/// Share of the loss from the first 100 households on the list.
+	measure 'Loss in Top 100' = ```
+			DIVIDE ( CALCULATE ( [Spend Lost], contact_list[contact_rank] <= 100 ), [Spend Lost] )
+			```
+		formatString: 0%
+		displayFolder: Slipping
+		lineageTag: 86eeb730-04d3-520a-aef4-4a31e781584e
+
+	/// Times a campaign was sent to a household.
+	measure 'Mailings' = ```
+			COUNTROWS ( fact_mailings )
+			```
+		formatString: #,0
+		displayFolder: Campaigns
+		lineageTag: 17264798-890a-57f1-851f-2c8aabca5774
+
+	/// Share of mailings where the household used a coupon. Not proof of extra spending.
+	measure 'Coupon Use %' = ```
+			DIVIDE ( SUM ( fact_mailings[used_a_coupon] ), [Mailings] )
+			```
+		formatString: 0.0%
+		displayFolder: Campaigns
+		lineageTag: d865e259-5ce2-5c0e-97fc-29701f2af5d1
+
+	/// Extra weekly spend by households sent a campaign, against similar households.
+	measure 'Weekly Gap' = ```
+			AVERAGE ( campaign_effect[gap] )
+			```
+		formatString: $#,0.00
+		displayFolder: Campaigns
+		lineageTag: d4b1ab63-0f76-59cc-8a1a-c9f1ce23f479
+
+	/// Low end of the 95% range.
+	measure 'Gap Low' = ```
+			AVERAGE ( campaign_effect[low] )
+			```
+		formatString: $#,0.00
+		displayFolder: Campaigns
+		lineageTag: 0a38c57b-79f1-5cb4-9bca-7d194ed19984
+
+	/// High end of the 95% range.
+	measure 'Gap High' = ```
+			AVERAGE ( campaign_effect[high] )
+			```
+		formatString: $#,0.00
+		displayFolder: Campaigns
+		lineageTag: 6d8a7a1f-e0a2-5129-a1c9-07b5671f7bf6
+
+	column Value
+		isHidden
+		formatString: 0
+		lineageTag: e614aa86-17aa-5287-9809-88a1e229fe51
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = ```
+				{0}
+				```

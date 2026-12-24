@@ -1,0 +1,60 @@
+table contact_list
+	lineageTag: 761db7ca-8577-5f8d-8410-fa0d7e367dad
+
+	column contact_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 7aff5149-2d41-521e-a672-0ab9a1fb139c
+		summarizeBy: none
+		sourceColumn: contact_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column household_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 84cb30e1-59e2-5cfe-9d85-364a5e2b577f
+		summarizeBy: none
+		sourceColumn: household_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column spend_lost
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 65d77e4f-c2b7-5880-8556-ee96012a7418
+		summarizeBy: none
+		sourceColumn: spend_lost
+
+		annotation SummarizationSetBy = Automatic
+
+	column days_since_last_trip
+		dataType: int64
+		formatString: 0
+		lineageTag: 104c9de6-e9ee-516b-961f-2061b4a3d825
+		summarizeBy: none
+		sourceColumn: days_since_last_trip
+
+		annotation SummarizationSetBy = Automatic
+
+	column campaigns_sent
+		dataType: int64
+		formatString: 0
+		lineageTag: 9a460a70-95fe-5081-971d-5b3d5e5545ca
+		summarizeBy: none
+		sourceColumn: campaigns_sent
+
+		annotation SummarizationSetBy = Automatic
+
+	partition contact_list = m
+		mode: import
+		source =
+				let
+				    File = if Text.StartsWith(Source, "http") then Web.Contents(Source & "contact_list.csv") else File.Contents(Source & "contact_list.csv"),
+				    Rows = Csv.Document(File, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Rows, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"contact_rank", Int64.Type}, {"household_id", Int64.Type}, {"spend_lost", type number}, {"days_since_last_trip", Int64.Type}, {"campaigns_sent", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

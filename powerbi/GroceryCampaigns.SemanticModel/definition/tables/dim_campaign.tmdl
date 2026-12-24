@@ -1,0 +1,54 @@
+table dim_campaign
+	lineageTag: c8f53724-075f-5cba-ab5b-de065f79a183
+
+	column campaign_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 481b4968-a790-500f-8a33-caeac5d10353
+		summarizeBy: none
+		sourceColumn: campaign_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column campaign_type
+		dataType: string
+		lineageTag: a783751a-1e6c-5cd9-82d4-9cc344067b9d
+		summarizeBy: none
+		sourceColumn: campaign_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column start_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: f3931a52-8ed6-5c13-a2c3-2fa655367c27
+		summarizeBy: none
+		sourceColumn: start_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column end_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: be2b3e1f-4229-5f05-a339-4930115c912f
+		summarizeBy: none
+		sourceColumn: end_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition dim_campaign = m
+		mode: import
+		source =
+				let
+				    File = if Text.StartsWith(Source, "http") then Web.Contents(Source & "dim_campaign.csv") else File.Contents(Source & "dim_campaign.csv"),
+				    Rows = Csv.Document(File, [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Rows, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"campaign_id", Int64.Type}, {"campaign_type", type text}, {"start_date", type date}, {"end_date", type date}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

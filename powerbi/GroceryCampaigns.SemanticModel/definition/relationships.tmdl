@@ -1,0 +1,20 @@
+relationship dba3b1b7-22f2-5e43-9915-f7e45e89ecea
+	fromColumn: fact_household_month.household_id
+	toColumn: dim_household.household_id
+
+relationship f289745a-0a1c-58d4-855a-9799c9ef8517
+	fromColumn: fact_household_month.month_start
+	toColumn: dim_date.month_start
+
+relationship 2cb1ec03-9fc6-5504-b191-b0b6eb5ebed9
+	fromColumn: contact_list.household_id
+	toColumn: dim_household.household_id
+
+relationship b8a02b73-e652-5160-9062-cea8ca8e23d5
+	fromColumn: fact_mailings.household_id
+	toColumn: dim_household.household_id
+
+relationship 48ccc3a2-43d6-5145-9232-060c173faaf9
+	fromColumn: fact_mailings.campaign_id
+	toColumn: dim_campaign.campaign_id
+
