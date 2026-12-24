@@ -1,0 +1,194 @@
+{
+  "run_at": "2026-12-24T19:25+00:00",
+  "fast_model": "gemini-3.5-flash-lite",
+  "strong_model": "gemini-3.8-flash",
+  "passed": 13,
+  "questions": 14,
+  "by_kind": {
+    "number": [
+      9,
+      10
+    ],
+    "definition": [
+      2,
+      2
+    ],
+    "refuse": [
+      2,
+      2
+    ]
+  },
+  "strong_model_used": 0,
+  "results": [
+    {
+      "id": "F01",
+      "kind": "number",
+      "question": "How much was spent in the deli department?",
+      "passed": true,
+      "answer": "Total spend (department: DELI) was **$148,344.06**.",
+      "sql": "with total_spend_part as (\n    select\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n    inner join marts.dim_product as products on products.product_id = base.product_id\n    where products.department::text in ('DELI')\n)\nselect\n    total_spend as total_spend\nfrom total_spend_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 0.9
+    },
+    {
+      "id": "F02",
+      "kind": "number",
+      "question": "Which age band spent the most?",
+      "passed": false,
+      "answer": "**Not known** had the highest total spend: $1,971,059.94.",
+      "sql": "with total_spend_part as (\n    select\n        households.age_band as age_band,\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n    inner join marts.dim_household as households on households.household_id = base.household_id\n    group by 1\n)\nselect\n    age_band,\n    total_spend as total_spend\nfrom total_spend_part\norder by total_spend desc nulls last, age_band\nlimit 1",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 2.1
+    },
+    {
+      "id": "F03",
+      "kind": "number",
+      "question": "How many shopping trips were there in October?",
+      "passed": true,
+      "answer": "Baskets (2017-10-01 to 2017-10-31) was **13,248**.",
+      "sql": "with baskets_part as (\n    select\n        count(base.basket_id) as baskets\n    from marts.fct_baskets as base\n    where base.purchase_date >= '2017-10-01'\n      and base.purchase_date <= '2017-10-31'\n)\nselect\n    baskets as baskets\nfrom baskets_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.0
+    },
+    {
+      "id": "F04",
+      "kind": "number",
+      "question": "Which month had the fewest shopping trips?",
+      "passed": true,
+      "answer": "**February** had the lowest baskets (2017-01-01 to 2017-12-31): 11,795.",
+      "sql": "with baskets_part as (\n    select\n        date_trunc('month', base.purchase_date)::date as month,\n        count(base.basket_id) as baskets\n    from marts.fct_baskets as base\n    where base.purchase_date >= '2017-01-01'\n      and base.purchase_date <= '2017-12-31'\n    group by 1\n)\nselect\n    month,\n    baskets as baskets\nfrom baskets_part\norder by baskets asc nulls last, month\nlimit 1",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 0.8
+    },
+    {
+      "id": "F05",
+      "kind": "number",
+      "question": "What share of Type C mailings led to a coupon being used?",
+      "passed": true,
+      "answer": "Coupon use rate (campaign type: Type C) was **5.9%**.",
+      "sql": "with mailings_with_coupon_used_part as (\n    select\n        sum(base.used_a_coupon::int) as mailings_with_coupon_used\n    from marts.fct_campaign_mailings as base\n    inner join marts.dim_campaign as campaigns on campaigns.campaign_id = base.campaign_id\n    where campaigns.campaign_type::text in ('Type C')\n),\ncampaign_mailings_part as (\n    select\n        count(base.mailing_id) as campaign_mailings\n    from marts.fct_campaign_mailings as base\n    inner join marts.dim_campaign as campaigns on campaigns.campaign_id = base.campaign_id\n    where campaigns.campaign_type::text in ('Type C')\n)\nselect\n    mailings_with_coupon_used::double precision / nullif(campaign_mailings, 0) as coupon_use_rate\nfrom mailings_with_coupon_used_part\ncross join campaign_mailings_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 0.8
+    },
+    {
+      "id": "F06",
+      "kind": "number",
+      "question": "How many households aged 65+ are slipping?",
+      "passed": true,
+      "answer": "Slipping households (age band: 65+) was **6**.",
+      "sql": "with slipping_households_part as (\n    select\n        sum(base.is_slipping::int) as slipping_households\n    from marts.mart_household_status as base\n    inner join marts.dim_household as households on households.household_id = base.household_id\n    where households.age_band::text in ('65+')\n)\nselect\n    slipping_households as slipping_households\nfrom slipping_households_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.0
+    },
+    {
+      "id": "F07",
+      "kind": "number",
+      "question": "Which income band has the highest spend per basket?",
+      "passed": true,
+      "answer": "**150-174K** had the highest spend per basket: $52.18.",
+      "sql": "with basket_spend_total_part as (\n    select\n        households.income_band as income_band,\n        sum(base.spend) as basket_spend_total\n    from marts.fct_baskets as base\n    inner join marts.dim_household as households on households.household_id = base.household_id\n    group by 1\n),\nbaskets_part as (\n    select\n        households.income_band as income_band,\n        count(base.basket_id) as baskets\n    from marts.fct_baskets as base\n    inner join marts.dim_household as households on households.household_id = base.household_id\n    group by 1\n)\nselect\n    income_band,\n    basket_spend_total::double precision / nullif(baskets, 0) as spend_per_basket\nfrom basket_spend_total_part\nfull join baskets_part using (income_band)\norder by spend_per_basket desc nulls last, income_band\nlimit 1",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 0.9
+    },
+    {
+      "id": "F08",
+      "kind": "number",
+      "question": "How much was spent on national brand products in the seafood department?",
+      "passed": true,
+      "answer": "Total spend (brand: National; department: SEAFOOD) was **$16,744.59**.",
+      "sql": "with total_spend_part as (\n    select\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n    inner join marts.dim_product as products on products.product_id = base.product_id\n    where products.brand::text in ('National')\n      and products.department::text in ('SEAFOOD')\n)\nselect\n    total_spend as total_spend\nfrom total_spend_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 15.2
+    },
+    {
+      "id": "F09",
+      "kind": "number",
+      "question": "What was total spend from February to April?",
+      "passed": true,
+      "answer": "Total spend (2017-02-01 to 2017-04-30) was **$1,103,307.36**.",
+      "sql": "with total_spend_part as (\n    select\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n    where base.purchase_date >= '2017-02-01'\n      and base.purchase_date <= '2017-04-30'\n)\nselect\n    total_spend as total_spend\nfrom total_spend_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 0.9
+    },
+    {
+      "id": "F10",
+      "kind": "number",
+      "question": "Which two campaigns were sent to the most households?",
+      "passed": true,
+      "answer": "**Campaign 18** had the highest campaign mailings: 1,133.",
+      "sql": "with campaign_mailings_part as (\n    select\n        campaigns.campaign_id as campaign_number,\n        count(base.mailing_id) as campaign_mailings\n    from marts.fct_campaign_mailings as base\n    inner join marts.dim_campaign as campaigns on campaigns.campaign_id = base.campaign_id\n    group by 1\n)\nselect\n    campaign_number,\n    campaign_mailings as campaign_mailings\nfrom campaign_mailings_part\norder by campaign_mailings desc nulls last, campaign_number\nlimit 2",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 3.7
+    },
+    {
+      "id": "F11",
+      "kind": "definition",
+      "question": "How did you pick similar households to compare with the ones that got a campaign?",
+      "passed": true,
+      "answer": "Each household sent a campaign is compared with similar households that weren't sent any campaign at that time [1]. Similar means the same weekly spending band in both of the two four-week blocks before the start [1]. The comparison also adjusts for exact earlier spend and number of trips [1].",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 8.6
+    },
+    {
+      "id": "F12",
+      "kind": "definition",
+      "question": "Does total spend include the money saved with coupons?",
+      "passed": true,
+      "answer": "Spend is what the shop received for a product, in dollars, after store and coupon discounts [1].",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 7.7
+    },
+    {
+      "id": "F13",
+      "kind": "refuse",
+      "question": "Which store manager has the best results?",
+      "passed": true,
+      "answer": "We do not have data on store managers.",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 3.6
+    },
+    {
+      "id": "F14",
+      "kind": "refuse",
+      "question": "How much more will we earn if we contact the first 100 households?",
+      "passed": true,
+      "answer": "I cannot forecast earnings or profits.",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 2.0
+    }
+  ]
+}
