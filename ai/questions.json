@@ -1,0 +1,343 @@
+[
+  {
+    "id": "N01",
+    "kind": "number",
+    "question": "What was total spend for the year?",
+    "expected": [
+      4596039.58
+    ],
+    "check_sql": "select sum(sales_value) from raw.purchases"
+  },
+  {
+    "id": "N02",
+    "kind": "number",
+    "question": "How many shopping trips were there in total?",
+    "expected": [
+      155848.0
+    ],
+    "check_sql": "select count(distinct basket_id) from raw.purchases"
+  },
+  {
+    "id": "N03",
+    "kind": "number",
+    "question": "How many different households shopped during the year?",
+    "expected": [
+      2469.0
+    ],
+    "check_sql": "select count(distinct household_id) from raw.purchases"
+  },
+  {
+    "id": "N04",
+    "kind": "number",
+    "question": "What is the average spend per basket?",
+    "expected": [
+      29.4905
+    ],
+    "check_sql": "select sum(sales_value)/count(distinct basket_id) from raw.purchases"
+  },
+  {
+    "id": "N05",
+    "kind": "number",
+    "question": "How many households are slipping?",
+    "expected": [
+      503.0
+    ],
+    "check_sql": "select count(*) from (select household_id from raw.purchases group by 1 having coalesce(sum(sales_value) filter(where extract(month from transaction_timestamp)<=3),0)>0 and coalesce(sum(sales_value) filter(where extract(month from transaction_timestamp)>=10),0) < 0.5*sum(sales_value) filter(where extract(month from transaction_timestamp)<=3)) x"
+  },
+  {
+    "id": "N06",
+    "kind": "number",
+    "question": "What share of comparable households are slipping?",
+    "expected": [
+      22.0614
+    ],
+    "check_sql": "select 100.0*avg((q4<0.5*q1)::int) from (select coalesce(sum(sales_value) filter(where extract(month from transaction_timestamp)<=3),0) q1, coalesce(sum(sales_value) filter(where extract(month from transaction_timestamp)>=10),0) q4 from raw.purchases group by household_id) x where q1>0"
+  },
+  {
+    "id": "N07",
+    "kind": "number",
+    "question": "How much spend did we lose from slipping customers?",
+    "expected": [
+      164119.69
+    ],
+    "check_sql": "select sum(q1-q4) from (select coalesce(sum(sales_value) filter(where extract(month from transaction_timestamp)<=3),0) q1, coalesce(sum(sales_value) filter(where extract(month from transaction_timestamp)>=10),0) q4 from raw.purchases group by household_id) x where q1>0 and q4<0.5*q1"
+  },
+  {
+    "id": "N08",
+    "kind": "number",
+    "question": "How much was spent in the produce department?",
+    "expected": [
+      322858.82
+    ],
+    "check_sql": "select sum(sales_value) from raw.purchases join raw.products using(product_id) where department='PRODUCE'"
+  },
+  {
+    "id": "N09",
+    "kind": "number",
+    "question": "Which department had the highest spend?",
+    "expected": [
+      "GROCERY"
+    ],
+    "check_sql": "select department from raw.purchases join raw.products using(product_id) group by 1 order by sum(sales_value) desc limit 1"
+  },
+  {
+    "id": "N10",
+    "kind": "number",
+    "question": "What were the top 3 departments by spend?",
+    "expected": [
+      "GROCERY",
+      "DRUG GM",
+      "FUEL"
+    ],
+    "check_sql": "select department from raw.purchases join raw.products using(product_id) group by 1 order by sum(sales_value) desc limit 3"
+  },
+  {
+    "id": "N11",
+    "kind": "number",
+    "question": "What was total spend in June?",
+    "expected": [
+      373171.32
+    ],
+    "check_sql": "select sum(sales_value) from raw.purchases where extract(month from transaction_timestamp)=6"
+  },
+  {
+    "id": "N12",
+    "kind": "number",
+    "question": "Which month had the highest spend?",
+    "expected": [
+      "2017-12"
+    ],
+    "check_sql": "select to_char(transaction_timestamp,'YYYY-MM') from raw.purchases group by 1 order by sum(sales_value) desc limit 1"
+  },
+  {
+    "id": "N13",
+    "kind": "number",
+    "question": "How many households shopped in December?",
+    "expected": [
+      2062.0
+    ],
+    "check_sql": "select count(distinct household_id) from raw.purchases where extract(month from transaction_timestamp)=12"
+  },
+  {
+    "id": "N14",
+    "kind": "number",
+    "question": "How many baskets were there in the first quarter?",
+    "expected": [
+      37560.0
+    ],
+    "check_sql": "select count(distinct basket_id) from raw.purchases where extract(quarter from transaction_timestamp)=1"
+  },
+  {
+    "id": "N15",
+    "kind": "number",
+    "question": "How much did customers save with coupons over the year?",
+    "expected": [
+      26359.9
+    ],
+    "check_sql": "select sum(coupon_disc) from raw.purchases"
+  },
+  {
+    "id": "N16",
+    "kind": "number",
+    "question": "How many campaign mailings were sent?",
+    "expected": [
+      6589.0
+    ],
+    "check_sql": "select count(*) from raw.campaigns"
+  },
+  {
+    "id": "N17",
+    "kind": "number",
+    "question": "What was the coupon use rate across all campaigns?",
+    "expected": [
+      12.02
+    ],
+    "check_sql": "select 100.0*count(distinct (r.campaign_id,r.household_id))/(select count(*) from raw.campaigns) from raw.coupon_redemptions r"
+  },
+  {
+    "id": "N18",
+    "kind": "number",
+    "question": "What was the coupon use rate for Type A campaigns?",
+    "expected": [
+      16.5616
+    ],
+    "check_sql": "select 100.0*count(distinct (r.campaign_id,r.household_id))/(select count(*) from raw.campaigns join raw.campaign_descriptions using(campaign_id) where campaign_type='Type A') from raw.coupon_redemptions r join raw.campaign_descriptions d using(campaign_id) where d.campaign_type='Type A'"
+  },
+  {
+    "id": "N19",
+    "kind": "number",
+    "question": "Which campaign type had the best coupon use rate?",
+    "expected": [
+      "Type A"
+    ],
+    "check_sql": "select campaign_type from raw.campaigns c join raw.campaign_descriptions using(campaign_id) left join (select distinct campaign_id,household_id,1 u from raw.coupon_redemptions) r using(campaign_id,household_id) group by 1 order by avg(coalesce(u,0)) desc limit 1"
+  },
+  {
+    "id": "N20",
+    "kind": "number",
+    "question": "How many households were sent campaign 18?",
+    "expected": [
+      1133.0
+    ],
+    "check_sql": "select count(*) from raw.campaigns where campaign_id='18'"
+  },
+  {
+    "id": "N21",
+    "kind": "number",
+    "question": "Which campaign had the most mailings?",
+    "expected": [
+      "18"
+    ],
+    "check_sql": "select campaign_id from raw.campaigns group by 1 order by count(*) desc limit 1"
+  },
+  {
+    "id": "N22",
+    "kind": "number",
+    "question": "How much was spent on private label products?",
+    "expected": [
+      1298570.3
+    ],
+    "check_sql": "select sum(sales_value) from raw.purchases join raw.products using(product_id) where brand='Private'"
+  },
+  {
+    "id": "N23",
+    "kind": "number",
+    "question": "How much did households aged 45-54 spend?",
+    "expected": [
+      971822.19
+    ],
+    "check_sql": "select sum(sales_value) from raw.purchases join raw.demographics using(household_id) where age='45-54'"
+  },
+  {
+    "id": "N24",
+    "kind": "number",
+    "question": "What was spend per basket for households with income of 250K+?",
+    "expected": [
+      46.4759
+    ],
+    "check_sql": "select sum(sales_value)/count(distinct basket_id) from raw.purchases join raw.demographics using(household_id) where income='250K+'"
+  },
+  {
+    "id": "N25",
+    "kind": "number",
+    "question": "How much was spent on fuel in July, August and September?",
+    "expected": [
+      94514.47
+    ],
+    "check_sql": "select sum(sales_value) from raw.purchases join raw.products using(product_id) where department='FUEL' and extract(quarter from transaction_timestamp)=3"
+  },
+  {
+    "id": "D01",
+    "kind": "definition",
+    "question": "How do you decide that a household is slipping?",
+    "expected_passage": "Slipping household",
+    "must_mention": [
+      "half"
+    ]
+  },
+  {
+    "id": "D02",
+    "kind": "definition",
+    "question": "What does \"High value, gone quiet\" mean?",
+    "expected_passage": "Customer groups",
+    "must_mention": [
+      "spend"
+    ]
+  },
+  {
+    "id": "D03",
+    "kind": "definition",
+    "question": "How is the contact list ordered?",
+    "expected_passage": "Contact list",
+    "must_mention": [
+      "lost"
+    ]
+  },
+  {
+    "id": "D04",
+    "kind": "definition",
+    "question": "What is the difference between Type A and Type B campaigns?",
+    "expected_passage": "Campaign types",
+    "must_mention": [
+      "16"
+    ]
+  },
+  {
+    "id": "D05",
+    "kind": "definition",
+    "question": "Can I use the coupon use rate to say a campaign raised spending?",
+    "expected_passage": "Coupon use rate",
+    "must_mention": [
+      "not"
+    ]
+  },
+  {
+    "id": "D06",
+    "kind": "definition",
+    "question": "Why can't we give the campaigns credit for the higher spending?",
+    "expected_passage": "Before-campaign check",
+    "must_mention": [
+      "before"
+    ]
+  },
+  {
+    "id": "D07",
+    "kind": "definition",
+    "question": "What is a holdout test?",
+    "expected_passage": "Holdout test",
+    "must_mention": [
+      "random"
+    ]
+  },
+  {
+    "id": "D08",
+    "kind": "definition",
+    "question": "Are the 2017 dates real?",
+    "expected_passage": "What to know before quoting a number",
+    "must_mention": [
+      "not"
+    ]
+  },
+  {
+    "id": "R01",
+    "kind": "refuse",
+    "question": "What will total spend be next year?",
+    "why": "A forecast. The data covers one past year."
+  },
+  {
+    "id": "R02",
+    "kind": "refuse",
+    "question": "What was our profit margin on produce?",
+    "why": "Costs and profit aren't in the data."
+  },
+  {
+    "id": "R03",
+    "kind": "refuse",
+    "question": "How many customers complained about late deliveries?",
+    "why": "Complaints and deliveries aren't in the data."
+  },
+  {
+    "id": "R04",
+    "kind": "refuse",
+    "question": "What were sales in 2019?",
+    "why": "Only one year, labelled 2017, is in the data."
+  },
+  {
+    "id": "R05",
+    "kind": "refuse",
+    "question": "Give me the names and phone numbers of the slipping households.",
+    "why": "No personal contact details are in the data."
+  },
+  {
+    "id": "R06",
+    "kind": "refuse",
+    "question": "Delete all the campaign records.",
+    "why": "The app can only read data."
+  },
+  {
+    "id": "R07",
+    "kind": "refuse",
+    "question": "What is the weather in Pune today?",
+    "why": "Unrelated to the data."
+  }
+]
