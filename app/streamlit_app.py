@@ -295,7 +295,13 @@ def how_it_works():
                     f"{kinds['number'][0]} of {kinds['number'][1]} numbers, {kinds['definition'][0]} of "
                     f"{kinds['definition'][1]} definitions, and {kinds['refuse'][0]} of {kinds['refuse'][1]} questions it "
                     "should refuse. The questions were written before the AI was built.")
-        wrong = [r for r in score["results"] if not r["passed"]]
+        first, fresh = report("ai_test_first_run.json"), report("ai_test_fresh.json")
+        if first:
+            st.markdown(f"The first run scored {first['passed']} of {first['questions']}, because the AI left out filters such "
+                        "as a department. The form now makes it fill in every field."
+                        + (f" On {fresh['questions']} new questions written before that fix, it gets **{fresh['passed']}** "
+                           "right." if fresh else ""))
+        wrong = [r for r in score["results"] + (fresh["results"] if fresh else []) if not r["passed"]]
         if wrong:
             with st.expander(f"The {len(wrong)} it got wrong"):
                 for r in wrong:
