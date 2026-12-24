@@ -1,4 +1,4 @@
-# Scores the AI analyst on the 40 test questions. Started by hand, because each run uses the free Gemini allowance.
+# Scores the AI analyst on the 40 test questions and the 14 fresh ones. Started by hand, because each run uses the free Gemini allowance.
 name: AI test
 on:
   workflow_dispatch:
@@ -17,13 +17,16 @@ jobs:
           python-version: "3.13"
           cache: pip
       - run: pip install -r requirements-dev.txt
-      - run: python -u -m ai.evaluate
+      - name: Score both sets
+        run: |
+          python -u -m ai.evaluate
+          python -u -m ai.evaluate fresh
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: Save the score, right or wrong
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reports/ai_test.json
+          git add reports
           git commit -m "Save the AI test score"
           git push

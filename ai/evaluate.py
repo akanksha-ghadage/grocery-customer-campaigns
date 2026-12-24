@@ -3,7 +3,11 @@
 The questions and expected answers were committed before the AI was written. Expected numbers come from
 separate SQL on the raw tables, not from the dbt models the AI uses.
 
+The first run scored 24 of 40 and led to a fix. The fresh questions were written before that fix, and show
+whether it also works on questions it wasn't made for.
+
     GEMINI_API_KEY=... python -m ai.evaluate
+    GEMINI_API_KEY=... python -m ai.evaluate fresh
 """
 from __future__ import annotations
 
@@ -19,8 +23,8 @@ from ai.analyst import Analyst, Answer
 from ai.catalog import PERCENT
 from ai.gemini import FAST, STRONG, Gemini
 
-QUESTIONS = Path(__file__).with_name("questions.json")
-REPORT = Path(__file__).resolve().parents[1] / "reports" / "ai_test.json"
+REPORTS = Path(__file__).resolve().parents[1] / "reports"
+SETS = {"main": ("questions.json", "ai_test.json"), "fresh": ("questions_fresh.json", "ai_test_fresh.json")}
 PAUSE = 7  # seconds between questions, to stay under the free per-minute limit
 
 
@@ -53,9 +57,10 @@ def main() -> None:
     key = os.getenv("GEMINI_API_KEY")
     if not key:
         sys.exit("Set GEMINI_API_KEY first.")
+    questions, report_file = SETS[sys.argv[1] if len(sys.argv) > 1 else "main"]
     analyst = Analyst(data.connect(), Gemini(key))
     results = []
-    for question in json.loads(QUESTIONS.read_text()):
+    for question in json.loads(Path(__file__).with_name(questions).read_text()):
         answer = analyst.ask(question["question"])
         if answer.kind == "error":  # a limit or an outage says nothing about the AI, so stop instead of scoring it
             sys.exit(f"Stopped at {question['id']}: {answer.text}")
@@ -69,7 +74,7 @@ def main() -> None:
     report = {"run_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "fast_model": FAST,
               "strong_model": STRONG, "passed": sum(r["passed"] for r in results), "questions": len(results),
               "by_kind": score, "strong_model_used": sum(STRONG in r["models"] for r in results), "results": results}
-    REPORT.write_text(json.dumps(report, indent=2) + "\n")
+    (REPORTS / report_file).write_text(json.dumps(report, indent=2) + "\n")
     print(f"{report['passed']}/{report['questions']}", score)
 
 

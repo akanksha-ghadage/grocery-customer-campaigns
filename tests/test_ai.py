@@ -15,6 +15,12 @@ QUESTIONS = {q["id"]: q for q in json.loads((AI / "questions.json").read_text())
 READY = json.loads((AI / "ready_made.json").read_text())
 
 
+def form(*metrics, **fields):
+    blank = {"group_by": [], "time_grain": "none", "filters": [], "start_date": "", "end_date": "", "order": "desc",
+             "limit": 0, "reason": ""}
+    return {"action": "metric", "metrics": list(metrics), **blank, **fields}
+
+
 class FakeGemini:
     def __init__(self, *replies):
         self.replies, self.calls = list(replies), []
@@ -80,14 +86,21 @@ def test_app_database_cannot_read_files(analyst):
 
 
 def test_strong_model_is_used_only_after_a_failed_check(analyst):
-    good = {"action": "metric", "metrics": ["total_spend"]}
+    good = form("total_spend")
     bot, client = with_replies(analyst, good)
     assert bot.ask("Total spend?").kind == "number" and [c[0] for c in client.calls] == [FAST]
-    bot, client = with_replies(analyst, {"action": "metric", "metrics": ["revenue"]}, good)
+    bot, client = with_replies(analyst, form("revenue"), good)
     assert bot.ask("Total spend?").models == [FAST, STRONG]
     assert "There is no metric called revenue" in client.calls[1][1]
-    bot, _ = with_replies(analyst, *[{"action": "metric", "metrics": ["revenue"]}] * 2)
+    bot, _ = with_replies(analyst, *[form("revenue")] * 2)
     assert bot.ask("Total spend?").kind == "refuse"
+
+
+def test_a_form_with_a_gap_goes_to_the_strong_model(analyst):
+    gap = {"action": "metric", "metrics": ["total_spend"]}
+    full = form("total_spend", filters=[{"field": "department", "values": ["DELI"]}])
+    bot, client = with_replies(analyst, gap, full)
+    assert "department: DELI" in bot.ask("Deli spend?").text and "left out group_by" in client.calls[1][1]
 
 
 def test_refusals_and_errors_are_kept_apart(analyst):
