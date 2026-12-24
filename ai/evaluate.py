@@ -58,7 +58,7 @@ def main() -> None:
     if not key:
         sys.exit("Set GEMINI_API_KEY first.")
     questions, report_file = SETS[sys.argv[1] if len(sys.argv) > 1 else "main"]
-    analyst = Analyst(data.connect(), Gemini(key))
+    analyst = Analyst(data.connect(), Gemini(key, retries=5))  # an overloaded model gets a minute to recover
     results = []
     for question in json.loads(Path(__file__).with_name(questions).read_text()):
         answer = analyst.ask(question["question"])

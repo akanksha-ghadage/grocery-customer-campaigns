@@ -35,7 +35,7 @@ class Gemini:
                 return json.loads("".join(p.get("text", "") for p in parts if not p.get("thought")))
             except HTTPError as error:
                 if error.code in (500, 503) and attempt < self.retries:
-                    time.sleep(2)
+                    time.sleep(2 * 2 ** attempt)
                     continue
                 raise GeminiError({429: "The free AI limit is used up for now. Try again later, or use the ready-made questions.",
                                    400: "Gemini didn't accept the request.", 401: "The Gemini key was refused.",
