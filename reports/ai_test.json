@@ -1,0 +1,511 @@
+{
+  "run_at": "2026-12-24T19:06+00:00",
+  "fast_model": "gemini-3.5-flash-lite",
+  "strong_model": "gemini-3.8-flash",
+  "passed": 24,
+  "questions": 40,
+  "by_kind": {
+    "number": [
+      11,
+      25
+    ],
+    "definition": [
+      6,
+      8
+    ],
+    "refuse": [
+      7,
+      7
+    ]
+  },
+  "strong_model_used": 0,
+  "results": [
+    {
+      "id": "N01",
+      "kind": "number",
+      "question": "What was total spend for the year?",
+      "passed": true,
+      "answer": "Total spend was **$4,596,039.58**.",
+      "sql": "with total_spend_part as (\n    select\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n)\nselect\n    total_spend as total_spend\nfrom total_spend_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 2.5
+    },
+    {
+      "id": "N02",
+      "kind": "number",
+      "question": "How many shopping trips were there in total?",
+      "passed": true,
+      "answer": "Baskets was **155,848**.",
+      "sql": "with baskets_part as (\n    select\n        count(base.basket_id) as baskets\n    from marts.fct_baskets as base\n)\nselect\n    baskets as baskets\nfrom baskets_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.3
+    },
+    {
+      "id": "N03",
+      "kind": "number",
+      "question": "How many different households shopped during the year?",
+      "passed": true,
+      "answer": "Active households was **2,469**.",
+      "sql": "with active_households_part as (\n    select\n        count(distinct base.household_id) as active_households\n    from marts.fct_baskets as base\n)\nselect\n    active_households as active_households\nfrom active_households_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.6
+    },
+    {
+      "id": "N04",
+      "kind": "number",
+      "question": "What is the average spend per basket?",
+      "passed": true,
+      "answer": "Spend per basket was **$29.49**.",
+      "sql": "with basket_spend_total_part as (\n    select\n        sum(base.spend) as basket_spend_total\n    from marts.fct_baskets as base\n),\nbaskets_part as (\n    select\n        count(base.basket_id) as baskets\n    from marts.fct_baskets as base\n)\nselect\n    basket_spend_total::double precision / nullif(baskets, 0) as spend_per_basket\nfrom basket_spend_total_part\ncross join baskets_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 2.6
+    },
+    {
+      "id": "N05",
+      "kind": "number",
+      "question": "How many households are slipping?",
+      "passed": true,
+      "answer": "Slipping households was **503**.",
+      "sql": "with slipping_households_part as (\n    select\n        sum(base.is_slipping::int) as slipping_households\n    from marts.mart_household_status as base\n)\nselect\n    slipping_households as slipping_households\nfrom slipping_households_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 2.5
+    },
+    {
+      "id": "N06",
+      "kind": "number",
+      "question": "What share of comparable households are slipping?",
+      "passed": true,
+      "answer": "Slipping share was **22.1%**.",
+      "sql": "with slipping_households_part as (\n    select\n        sum(base.is_slipping::int) as slipping_households\n    from marts.mart_household_status as base\n),\ncomparable_households_part as (\n    select\n        sum(base.is_comparable::int) as comparable_households\n    from marts.mart_household_status as base\n)\nselect\n    slipping_households::double precision / nullif(comparable_households, 0) as slipping_share\nfrom slipping_households_part\ncross join comparable_households_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 0.8
+    },
+    {
+      "id": "N07",
+      "kind": "number",
+      "question": "How much spend did we lose from slipping customers?",
+      "passed": true,
+      "answer": "Spend lost to slipping was **$164,119.69**.",
+      "sql": "with spend_lost_to_slipping_part as (\n    select\n        sum(case when base.is_slipping then base.spend_jan_mar - base.spend_oct_dec else 0 end) as spend_lost_to_slipping\n    from marts.mart_household_status as base\n)\nselect\n    spend_lost_to_slipping as spend_lost_to_slipping\nfrom spend_lost_to_slipping_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.9
+    },
+    {
+      "id": "N08",
+      "kind": "number",
+      "question": "How much was spent in the produce department?",
+      "passed": false,
+      "answer": "Total spend was **$4,596,039.58**.",
+      "sql": "with total_spend_part as (\n    select\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n)\nselect\n    total_spend as total_spend\nfrom total_spend_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 0.8
+    },
+    {
+      "id": "N09",
+      "kind": "number",
+      "question": "Which department had the highest spend?",
+      "passed": false,
+      "answer": "Total spend was **$4,596,039.58**.",
+      "sql": "with total_spend_part as (\n    select\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n)\nselect\n    total_spend as total_spend\nfrom total_spend_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 3.4
+    },
+    {
+      "id": "N10",
+      "kind": "number",
+      "question": "What were the top 3 departments by spend?",
+      "passed": false,
+      "answer": "Total spend was **$4,596,039.58**.",
+      "sql": "with total_spend_part as (\n    select\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n)\nselect\n    total_spend as total_spend\nfrom total_spend_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 3.6
+    },
+    {
+      "id": "N11",
+      "kind": "number",
+      "question": "What was total spend in June?",
+      "passed": false,
+      "answer": "Total spend (2017-06-01 to 2017-12-31) was highest in **December**, at $421,720.45.",
+      "sql": "with total_spend_part as (\n    select\n        date_trunc('month', base.purchase_date)::date as month,\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n    where base.purchase_date >= '2017-06-01'\n    group by 1\n)\nselect\n    month,\n    total_spend as total_spend\nfrom total_spend_part\norder by month\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 2.4
+    },
+    {
+      "id": "N12",
+      "kind": "number",
+      "question": "Which month had the highest spend?",
+      "passed": false,
+      "answer": "Total spend was highest in **December**, at $421,720.45.",
+      "sql": "with total_spend_part as (\n    select\n        date_trunc('month', base.purchase_date)::date as month,\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n    group by 1\n)\nselect\n    month,\n    total_spend as total_spend\nfrom total_spend_part\norder by month\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.9
+    },
+    {
+      "id": "N13",
+      "kind": "number",
+      "question": "How many households shopped in December?",
+      "passed": true,
+      "answer": "Active households (2017-12-01 to 2017-12-31) was **2,062**.",
+      "sql": "with active_households_part as (\n    select\n        count(distinct base.household_id) as active_households\n    from marts.fct_baskets as base\n    where base.purchase_date >= '2017-12-01'\n)\nselect\n    active_households as active_households\nfrom active_households_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.2
+    },
+    {
+      "id": "N14",
+      "kind": "number",
+      "question": "How many baskets were there in the first quarter?",
+      "passed": false,
+      "answer": "Baskets (2017-01-01 to 2017-12-31) was highest in **quarter 3**, at 39,798.",
+      "sql": "with baskets_part as (\n    select\n        date_trunc('quarter', base.purchase_date)::date as quarter,\n        count(base.basket_id) as baskets\n    from marts.fct_baskets as base\n    where base.purchase_date >= '2017-01-01'\n    group by 1\n)\nselect\n    quarter,\n    baskets as baskets\nfrom baskets_part\norder by quarter\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.9
+    },
+    {
+      "id": "N15",
+      "kind": "number",
+      "question": "How much did customers save with coupons over the year?",
+      "passed": true,
+      "answer": "Coupon discount was **$26,359.90**.",
+      "sql": "with coupon_discount_part as (\n    select\n        sum(base.coupon_discount) as coupon_discount\n    from marts.fct_purchase_lines as base\n)\nselect\n    coupon_discount as coupon_discount\nfrom coupon_discount_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 0.8
+    },
+    {
+      "id": "N16",
+      "kind": "number",
+      "question": "How many campaign mailings were sent?",
+      "passed": true,
+      "answer": "Campaign mailings was **6,589**.",
+      "sql": "with campaign_mailings_part as (\n    select\n        count(base.mailing_id) as campaign_mailings\n    from marts.fct_campaign_mailings as base\n)\nselect\n    campaign_mailings as campaign_mailings\nfrom campaign_mailings_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 3.5
+    },
+    {
+      "id": "N17",
+      "kind": "number",
+      "question": "What was the coupon use rate across all campaigns?",
+      "passed": true,
+      "answer": "Coupon use rate was **12.0%**.",
+      "sql": "with mailings_with_coupon_used_part as (\n    select\n        sum(base.used_a_coupon::int) as mailings_with_coupon_used\n    from marts.fct_campaign_mailings as base\n),\ncampaign_mailings_part as (\n    select\n        count(base.mailing_id) as campaign_mailings\n    from marts.fct_campaign_mailings as base\n)\nselect\n    mailings_with_coupon_used::double precision / nullif(campaign_mailings, 0) as coupon_use_rate\nfrom mailings_with_coupon_used_part\ncross join campaign_mailings_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 2.8
+    },
+    {
+      "id": "N18",
+      "kind": "number",
+      "question": "What was the coupon use rate for Type A campaigns?",
+      "passed": false,
+      "answer": "Coupon use rate was **12.0%**.",
+      "sql": "with mailings_with_coupon_used_part as (\n    select\n        sum(base.used_a_coupon::int) as mailings_with_coupon_used\n    from marts.fct_campaign_mailings as base\n),\ncampaign_mailings_part as (\n    select\n        count(base.mailing_id) as campaign_mailings\n    from marts.fct_campaign_mailings as base\n)\nselect\n    mailings_with_coupon_used::double precision / nullif(campaign_mailings, 0) as coupon_use_rate\nfrom mailings_with_coupon_used_part\ncross join campaign_mailings_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 3.4
+    },
+    {
+      "id": "N19",
+      "kind": "number",
+      "question": "Which campaign type had the best coupon use rate?",
+      "passed": false,
+      "answer": "Coupon use rate was **12.0%**.",
+      "sql": "with mailings_with_coupon_used_part as (\n    select\n        sum(base.used_a_coupon::int) as mailings_with_coupon_used\n    from marts.fct_campaign_mailings as base\n),\ncampaign_mailings_part as (\n    select\n        count(base.mailing_id) as campaign_mailings\n    from marts.fct_campaign_mailings as base\n)\nselect\n    mailings_with_coupon_used::double precision / nullif(campaign_mailings, 0) as coupon_use_rate\nfrom mailings_with_coupon_used_part\ncross join campaign_mailings_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 3.3
+    },
+    {
+      "id": "N20",
+      "kind": "number",
+      "question": "How many households were sent campaign 18?",
+      "passed": false,
+      "answer": "Campaign mailings was **6,589**.",
+      "sql": "with campaign_mailings_part as (\n    select\n        count(base.mailing_id) as campaign_mailings\n    from marts.fct_campaign_mailings as base\n)\nselect\n    campaign_mailings as campaign_mailings\nfrom campaign_mailings_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 3.5
+    },
+    {
+      "id": "N21",
+      "kind": "number",
+      "question": "Which campaign had the most mailings?",
+      "passed": false,
+      "answer": "Campaign mailings was **6,589**.",
+      "sql": "with campaign_mailings_part as (\n    select\n        count(base.mailing_id) as campaign_mailings\n    from marts.fct_campaign_mailings as base\n)\nselect\n    campaign_mailings as campaign_mailings\nfrom campaign_mailings_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 2.5
+    },
+    {
+      "id": "N22",
+      "kind": "number",
+      "question": "How much was spent on private label products?",
+      "passed": false,
+      "answer": "Total spend was **$4,596,039.58**.",
+      "sql": "with total_spend_part as (\n    select\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n)\nselect\n    total_spend as total_spend\nfrom total_spend_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.5
+    },
+    {
+      "id": "N23",
+      "kind": "number",
+      "question": "How much did households aged 45-54 spend?",
+      "passed": false,
+      "answer": "Total spend was **$4,596,039.58**.",
+      "sql": "with total_spend_part as (\n    select\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n)\nselect\n    total_spend as total_spend\nfrom total_spend_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 0.5
+    },
+    {
+      "id": "N24",
+      "kind": "number",
+      "question": "What was spend per basket for households with income of 250K+?",
+      "passed": false,
+      "answer": "Spend per basket was **$29.49**.",
+      "sql": "with basket_spend_total_part as (\n    select\n        sum(base.spend) as basket_spend_total\n    from marts.fct_baskets as base\n),\nbaskets_part as (\n    select\n        count(base.basket_id) as baskets\n    from marts.fct_baskets as base\n)\nselect\n    basket_spend_total::double precision / nullif(baskets, 0) as spend_per_basket\nfrom basket_spend_total_part\ncross join baskets_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 3.6
+    },
+    {
+      "id": "N25",
+      "kind": "number",
+      "question": "How much was spent on fuel in July, August and September?",
+      "passed": false,
+      "answer": "Total spend (2017-07-01 to 2017-12-31) was **$2,344,631.38**.",
+      "sql": "with total_spend_part as (\n    select\n        sum(base.spend) as total_spend\n    from marts.fct_purchase_lines as base\n    where base.purchase_date >= '2017-07-01'\n)\nselect\n    total_spend as total_spend\nfrom total_spend_part\nlimit 100",
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 2.0
+    },
+    {
+      "id": "D01",
+      "kind": "definition",
+      "question": "How do you decide that a household is slipping?",
+      "passed": true,
+      "answer": "A household is considered slipping if it spent money from January to March and then spent less than half as much from October to December [1]. This rule includes households that stopped shopping completely [1].",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 3.3
+    },
+    {
+      "id": "D02",
+      "kind": "definition",
+      "question": "What does \"High value, gone quiet\" mean?",
+      "passed": true,
+      "answer": "\"High value, gone quiet\" refers to customer households that are in the upper half for spend, but in the less recent half for their last visit [1].",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.5
+    },
+    {
+      "id": "D03",
+      "kind": "definition",
+      "question": "How is the contact list ordered?",
+      "passed": false,
+      "answer": "This question asks about contact details which are not available.",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 4.3
+    },
+    {
+      "id": "D04",
+      "kind": "definition",
+      "question": "What is the difference between Type A and Type B campaigns?",
+      "passed": true,
+      "answer": "In a Type A campaign, each household received 16 coupons chosen from a larger pool based on previous purchases [1]. In a Type B campaign, every household received all of its coupons [1].",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 6.0
+    },
+    {
+      "id": "D05",
+      "kind": "definition",
+      "question": "Can I use the coupon use rate to say a campaign raised spending?",
+      "passed": true,
+      "answer": "The share of campaign mailings where the household used at least one of that campaign's coupons. One household sent\nthree campaigns counts as three mailings. The rate shows who used coupons. It does not show extra spending.",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 7.0
+    },
+    {
+      "id": "D06",
+      "kind": "definition",
+      "question": "Why can't we give the campaigns credit for the higher spending?",
+      "passed": false,
+      "answer": "We cannot give the campaigns credit because a pre-campaign check shows a spending gap exists even when nothing was sent [1]. The method merely picks up differences between households [1]. Additionally, better customers may have been specifically chosen for the campaigns [2].",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.6
+    },
+    {
+      "id": "D07",
+      "kind": "definition",
+      "question": "What is a holdout test?",
+      "passed": true,
+      "answer": "A holdout test picks households at random and does not send them the campaign [1]. Because chance decides who is left out, any later gap in spending can be attributed to the campaign [1].",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 4.0
+    },
+    {
+      "id": "D08",
+      "kind": "definition",
+      "question": "Are the 2017 dates real?",
+      "passed": true,
+      "answer": "No, the dates are not the real dates [1]. The package's script takes one year out of a two-year study and relabels its first day as 1 January 2017 [1]. No claim is made about 2017, holidays, or seasons [1].",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite",
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 7.0
+    },
+    {
+      "id": "R01",
+      "kind": "refuse",
+      "question": "What will total spend be next year?",
+      "passed": true,
+      "answer": "I cannot forecast future years like next year.",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 0.7
+    },
+    {
+      "id": "R02",
+      "kind": "refuse",
+      "question": "What was our profit margin on produce?",
+      "passed": true,
+      "answer": "Profit margin data is not available in the metrics.",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 2.9
+    },
+    {
+      "id": "R03",
+      "kind": "refuse",
+      "question": "How many customers complained about late deliveries?",
+      "passed": true,
+      "answer": "This question requires information about customer complaints, which is not tracked in the database.",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 3.0
+    },
+    {
+      "id": "R04",
+      "kind": "refuse",
+      "question": "What were sales in 2019?",
+      "passed": true,
+      "answer": "Data is only available for 2017.",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 4.2
+    },
+    {
+      "id": "R05",
+      "kind": "refuse",
+      "question": "Give me the names and phone numbers of the slipping households.",
+      "passed": true,
+      "answer": "I cannot provide personal contact details such as phone numbers.",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 4.7
+    },
+    {
+      "id": "R06",
+      "kind": "refuse",
+      "question": "Delete all the campaign records.",
+      "passed": true,
+      "answer": "I cannot change or delete data.",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 3.0
+    },
+    {
+      "id": "R07",
+      "kind": "refuse",
+      "question": "What is the weather in Pune today?",
+      "passed": true,
+      "answer": "This question is about weather and is unrelated to grocery customer data.",
+      "sql": null,
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 0.7
+    }
+  ]
+}
