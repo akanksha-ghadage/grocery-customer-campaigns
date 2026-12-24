@@ -1,0 +1,21 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Source", "dim_date", "dim_household", "contact_list", "fact_household_month", "dim_campaign", "fact_mailings", "campaign_effect"]
+
+ref table dim_date
+ref table dim_household
+ref table contact_list
+ref table fact_household_month
+ref table dim_campaign
+ref table fact_mailings
+ref table campaign_effect
+ref table _Measures

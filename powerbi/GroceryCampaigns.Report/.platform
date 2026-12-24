@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "GroceryCampaigns"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2dc8c79f-3eb0-596d-a6f7-cd15e03474fa"
+  }
+}

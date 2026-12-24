@@ -1,0 +1,5 @@
+expression Source = "https://raw.githubusercontent.com/akanksha-ghadage/grocery-customer-campaigns/main/powerbi/data/" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 4fab83e1-3007-53de-bd84-37b08c6e57e2
+
+	annotation PBI_ResultType = Text
+
