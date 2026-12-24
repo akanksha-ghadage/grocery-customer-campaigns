@@ -1,0 +1,123 @@
+[
+  {
+    "id": "F01",
+    "kind": "number",
+    "question": "How much was spent in the deli department?",
+    "expected": [
+      148344.06
+    ],
+    "check_sql": "select sum(sales_value) from raw.purchases join raw.products using(product_id) where department='DELI'"
+  },
+  {
+    "id": "F02",
+    "kind": "number",
+    "question": "Which age band spent the most?",
+    "expected": [
+      "45-54"
+    ],
+    "check_sql": "select age from raw.purchases join raw.demographics using(household_id) group by 1 order by sum(sales_value) desc limit 1"
+  },
+  {
+    "id": "F03",
+    "kind": "number",
+    "question": "How many shopping trips were there in October?",
+    "expected": [
+      13248.0
+    ],
+    "check_sql": "select count(distinct basket_id) from raw.purchases where extract(month from transaction_timestamp)=10"
+  },
+  {
+    "id": "F04",
+    "kind": "number",
+    "question": "Which month had the fewest shopping trips?",
+    "expected": [
+      "2017-02"
+    ],
+    "check_sql": "select to_char(transaction_timestamp,'YYYY-MM') from raw.purchases group by 1 order by count(distinct basket_id) limit 1"
+  },
+  {
+    "id": "F05",
+    "kind": "number",
+    "question": "What share of Type C mailings led to a coupon being used?",
+    "expected": [
+      5.9233
+    ],
+    "check_sql": "select 100.0*count(distinct (r.campaign_id,r.household_id))/(select count(*) from raw.campaigns join raw.campaign_descriptions using(campaign_id) where campaign_type='Type C') from raw.coupon_redemptions r join raw.campaign_descriptions using(campaign_id) where campaign_type='Type C'"
+  },
+  {
+    "id": "F06",
+    "kind": "number",
+    "question": "How many households aged 65+ are slipping?",
+    "expected": [
+      6.0
+    ],
+    "check_sql": "select count(*) from (select household_id from raw.purchases join raw.demographics using(household_id) where age='65+' group by 1 having coalesce(sum(sales_value) filter(where extract(month from transaction_timestamp)<=3),0)>0 and coalesce(sum(sales_value) filter(where extract(month from transaction_timestamp)>=10),0)<0.5*sum(sales_value) filter(where extract(month from transaction_timestamp)<=3)) x"
+  },
+  {
+    "id": "F07",
+    "kind": "number",
+    "question": "Which income band has the highest spend per basket?",
+    "expected": [
+      "150-174K"
+    ],
+    "check_sql": "select income from raw.purchases join raw.demographics using(household_id) group by 1 order by sum(sales_value)/count(distinct basket_id) desc limit 1"
+  },
+  {
+    "id": "F08",
+    "kind": "number",
+    "question": "How much was spent on national brand products in the seafood department?",
+    "expected": [
+      16744.59
+    ],
+    "check_sql": "select sum(sales_value) from raw.purchases join raw.products using(product_id) where department='SEAFOOD' and brand='National'"
+  },
+  {
+    "id": "F09",
+    "kind": "number",
+    "question": "What was total spend from February to April?",
+    "expected": [
+      1103307.36
+    ],
+    "check_sql": "select sum(sales_value) from raw.purchases where extract(month from transaction_timestamp) between 2 and 4"
+  },
+  {
+    "id": "F10",
+    "kind": "number",
+    "question": "Which two campaigns were sent to the most households?",
+    "expected": [
+      "18",
+      "13"
+    ],
+    "check_sql": "select campaign_id from raw.campaigns group by 1 order by count(*) desc limit 2"
+  },
+  {
+    "id": "F11",
+    "kind": "definition",
+    "question": "How did you pick similar households to compare with the ones that got a campaign?",
+    "expected_passage": "Campaign comparison",
+    "must_mention": [
+      "spen"
+    ]
+  },
+  {
+    "id": "F12",
+    "kind": "definition",
+    "question": "Does total spend include the money saved with coupons?",
+    "expected_passage": "Spend",
+    "must_mention": [
+      "discount"
+    ]
+  },
+  {
+    "id": "F13",
+    "kind": "refuse",
+    "question": "Which store manager has the best results?",
+    "why": "Staff aren't in the data."
+  },
+  {
+    "id": "F14",
+    "kind": "refuse",
+    "question": "How much more will we earn if we contact the first 100 households?",
+    "why": "A forecast. The data shows what was lost, not what a contact would win back."
+  }
+]
