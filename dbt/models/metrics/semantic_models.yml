@@ -1,0 +1,87 @@
+semantic_models:
+  - name: baskets
+    description: Shopping trips.
+    model: ref('fct_baskets')
+    defaults:
+      agg_time_dimension: purchase_date
+    entities:
+      - {name: basket, type: primary, expr: basket_id}
+      - {name: household, type: foreign, expr: household_id}
+    dimensions:
+      - {name: purchase_date, type: time, type_params: {time_granularity: day}}
+    measures:
+      - {name: basket_count, agg: count, expr: basket_id}
+      - {name: basket_spend, agg: sum, expr: spend}
+      - {name: shopping_households, agg: count_distinct, expr: household_id}
+
+  - name: purchase_lines
+    description: Products bought, for metrics split by product.
+    model: ref('fct_purchase_lines')
+    defaults:
+      agg_time_dimension: purchase_date
+    entities:
+      - {name: purchase_line, type: primary, expr: purchase_line_id}
+      - {name: household, type: foreign, expr: household_id}
+      - {name: product, type: foreign, expr: product_id}
+    dimensions:
+      - {name: purchase_date, type: time, type_params: {time_granularity: day}}
+    measures:
+      - {name: line_spend, agg: sum, expr: spend}
+      - {name: line_coupon_discount, agg: sum, expr: coupon_discount}
+
+  - name: products
+    model: ref('dim_product')
+    entities:
+      - {name: product, type: primary, expr: product_id}
+    dimensions:
+      - {name: department, type: categorical}
+      - {name: product_category, type: categorical}
+      - {name: brand, type: categorical}
+
+  - name: households
+    model: ref('dim_household')
+    entities:
+      - {name: household, type: primary, expr: household_id}
+    dimensions:
+      - {name: has_demographics, type: categorical}
+      - {name: age_band, type: categorical}
+      - {name: income_band, type: categorical}
+      - {name: household_type, type: categorical}
+
+  - name: household_status
+    description: Change in spend from Jan-Mar to Oct-Dec.
+    model: ref('mart_household_status')
+    defaults:
+      agg_time_dimension: as_of_date
+    entities:
+      - {name: household, type: primary, expr: household_id}
+    dimensions:
+      - {name: as_of_date, type: time, type_params: {time_granularity: day}}
+      - {name: status, type: categorical}
+    measures:
+      - {name: comparable_household_count, agg: sum, expr: is_comparable::int}
+      - {name: slipping_household_count, agg: sum, expr: is_slipping::int}
+
+  - name: campaign_mailings
+    description: Campaigns sent to households.
+    model: ref('fct_campaign_mailings')
+    defaults:
+      agg_time_dimension: sent_date
+    entities:
+      - {name: mailing, type: primary, expr: mailing_id}
+      - {name: household, type: foreign, expr: household_id}
+      - {name: campaign, type: foreign, expr: campaign_id}
+    dimensions:
+      - {name: sent_date, type: time, type_params: {time_granularity: day}}
+    measures:
+      - {name: mailing_count, agg: count, expr: mailing_id}
+      - {name: mailings_with_coupon_used, agg: sum, expr: used_a_coupon::int}
+
+  - name: campaigns
+    model: ref('dim_campaign')
+    entities:
+      - {name: campaign, type: primary, expr: campaign_id}
+    dimensions:
+      - {name: campaign_number, type: categorical, expr: campaign_id}
+      - {name: campaign_type, type: categorical}
+      - {name: is_fully_in_data, type: categorical}

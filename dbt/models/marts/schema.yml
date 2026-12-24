@@ -1,0 +1,71 @@
+version: 2
+models:
+  - name: dim_date
+    columns:
+      - name: date_day
+        data_tests: [not_null, unique]
+  - name: dim_product
+    description: Every product bought or listed. 17 bought products are missing from the source table and are labelled "Unknown product".
+    columns:
+      - name: product_id
+        data_tests: [not_null, unique]
+  - name: dim_household
+    description: All 2,469 households. Only 801 have personal details; the rest say "Not known".
+    columns:
+      - name: household_id
+        data_tests: [not_null, unique]
+  - name: dim_campaign
+    columns:
+      - name: campaign_id
+        data_tests: [not_null, unique]
+  - name: fct_purchase_lines
+    description: One row per product in a basket.
+    columns:
+      - name: purchase_line_id
+        data_tests: [not_null, unique]
+      - name: product_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_product'), field: product_id}
+      - name: household_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_household'), field: household_id}
+  - name: fct_baskets
+    description: One row per shopping trip.
+    columns:
+      - name: basket_id
+        data_tests: [not_null, unique]
+  - name: fct_household_month
+    description: One row per household and month, with zeros for months without a purchase.
+    columns:
+      - name: household_month_id
+        data_tests: [not_null, unique]
+  - name: fct_campaign_mailings
+    description: One row per household and campaign it was sent, and whether it used a coupon.
+    columns:
+      - name: mailing_id
+        data_tests: [not_null, unique]
+      - name: household_id
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_household'), field: household_id}
+  - name: mart_household_status
+    description: Compares each household's Oct-Dec spend with its Jan-Mar spend.
+    columns:
+      - name: household_id
+        data_tests: [not_null, unique]
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [No Jan-Mar spend, Stopped, Slipping, Down a little, Steady or growing]
+      - name: is_slipping
+        description: True when Oct-Dec spend is under half of Jan-Mar spend. Includes households that stopped.
+  - name: time_spine
+    description: Calendar used by the metric definitions.
+    time_spine:
+      standard_granularity_column: date_day
+    columns:
+      - name: date_day
+        granularity: day

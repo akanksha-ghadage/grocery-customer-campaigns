@@ -1,0 +1,12 @@
+grocery:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('PGHOST', 'localhost') }}"
+      port: "{{ env_var('PGPORT', '5432') | int }}"
+      dbname: "{{ env_var('PGDATABASE', 'grocery') }}"
+      user: "{{ env_var('PGUSER', 'grocery') }}"
+      password: "{{ env_var('PGPASSWORD', 'grocery') }}"
+      schema: public
+      threads: 4
