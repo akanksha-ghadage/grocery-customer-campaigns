@@ -34,8 +34,15 @@ project's own notes, and the AI must cite the passage it used. Without a valid c
 The [40 test questions](ai/questions.json) and their answers were written before the AI. The number answers come from separate
 SQL on the raw tables. `python -m ai.evaluate` scores the AI and saves every answer, right or wrong.
 
-The first run scored 24 of 40, because the AI left out filters such as a department. The form now requires every field, and
-14 fresh questions written before that fix check that it works more widely. All results are in [reports](reports).
+| Test | Right |
+|---|---|
+| 40 questions, first run | 24 |
+| 40 questions, after the fix | 39 |
+| 14 fresh questions, written before the fix | 13 |
+
+In the first run the AI left out filters, so a question about produce got the total for the whole shop. The form now requires
+every field. Two answers are still wrong: it wouldn't say whether the 2017 dates are real, and it named "Not known" as the
+age band that spent the most. Every answer is in [reports](reports).
 
 | Table | One row per |
 | --- | --- |
