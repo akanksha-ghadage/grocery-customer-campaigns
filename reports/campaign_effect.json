@@ -1,0 +1,26 @@
+{
+  "during_campaign": {
+    "gap": 7.51,
+    "low": 5.86,
+    "high": 9.81
+  },
+  "before_campaign": {
+    "gap": 5.86,
+    "low": 3.34,
+    "high": 8.99
+  },
+  "difference": {
+    "gap": 1.65,
+    "low": -1.05,
+    "high": 4.38
+  },
+  "campaigns_compared": 12,
+  "test_size": {
+    "weekly_spend_spread": 24.84,
+    "households_per_group": {
+      "$3": 1077,
+      "$5": 388,
+      "$10": 97
+    }
+  }
+}

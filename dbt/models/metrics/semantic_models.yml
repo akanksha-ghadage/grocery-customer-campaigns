@@ -61,6 +61,7 @@ semantic_models:
     measures:
       - {name: comparable_household_count, agg: sum, expr: is_comparable::int}
       - {name: slipping_household_count, agg: sum, expr: is_slipping::int}
+      - {name: slipping_spend_lost, agg: sum, expr: case when is_slipping then spend_jan_mar - spend_oct_dec else 0 end}
 
   - name: campaign_mailings
     description: Campaigns sent to households.
@@ -85,3 +86,11 @@ semantic_models:
       - {name: campaign_number, type: categorical, expr: campaign_id}
       - {name: campaign_type, type: categorical}
       - {name: is_fully_in_data, type: categorical}
+
+  - name: household_segments
+    description: Customer groups by recency, frequency and spend.
+    model: ref('mart_household_segments')
+    entities:
+      - {name: household, type: primary, expr: household_id}
+    dimensions:
+      - {name: segment, type: categorical}

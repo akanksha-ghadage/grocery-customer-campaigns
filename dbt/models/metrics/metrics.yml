@@ -60,6 +60,12 @@ metrics:
     type: ratio
     type_params: {numerator: slipping_households, denominator: comparable_households}
 
+  - name: spend_lost_to_slipping
+    label: Spend lost to slipping
+    description: January to March spend minus October to December spend, added up over slipping households only.
+    type: simple
+    type_params: {measure: slipping_spend_lost}
+
   - name: campaign_mailings
     label: Campaign mailings
     description: Number of times a campaign was sent to a household.
