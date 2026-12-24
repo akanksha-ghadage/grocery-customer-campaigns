@@ -62,6 +62,18 @@ models:
                 values: [No Jan-Mar spend, Stopped, Slipping, Down a little, Steady or growing]
       - name: is_slipping
         description: True when Oct-Dec spend is under half of Jan-Mar spend. Includes households that stopped.
+  - name: mart_household_segments
+    description: Customer groups by recency, frequency and spend.
+    columns:
+      - name: household_id
+        data_tests: [not_null, unique]
+  - name: mart_contact_list
+    description: Slipping households, most spend lost first.
+    columns:
+      - name: household_id
+        data_tests: [not_null, unique]
+      - name: contact_rank
+        data_tests: [not_null, unique]
   - name: time_spine
     description: Calendar used by the metric definitions.
     time_spine:
