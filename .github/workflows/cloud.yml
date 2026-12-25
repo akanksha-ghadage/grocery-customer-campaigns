@@ -1,0 +1,41 @@
+name: Cloud refresh
+# S3 -> Snowflake -> dbt -> the same numbers as PostgreSQL, or it fails.
+# Runs only after docs/cloud_setup.md is done and the repository variable CLOUD_READY is set to true.
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write   # lets GitHub sign in to AWS for a few minutes, so no AWS key is stored
+
+jobs:
+  refresh:
+    if: vars.CLOUD_READY == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      S3_BUCKET: ${{ vars.S3_BUCKET }}
+      SNOWFLAKE_ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
+      SNOWFLAKE_PRIVATE_KEY_PATH: /tmp/snowflake_key.p8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_UPLOAD_ROLE }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - run: python -m pipeline.to_s3
+      - name: Write the Snowflake key to a private file
+        env:
+          KEY: ${{ secrets.SNOWFLAKE_PRIVATE_KEY }}
+        run: install -m 600 /dev/null "$SNOWFLAKE_PRIVATE_KEY_PATH" && printf '%s\n' "$KEY" > "$SNOWFLAKE_PRIVATE_KEY_PATH"
+      - run: python -m pipeline.load_snowflake
+      - run: dbt build --profiles-dir . --target cloud
+        working-directory: dbt
+      - run: python -m pipeline.compare_snowflake

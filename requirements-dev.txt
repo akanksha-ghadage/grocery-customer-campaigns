@@ -1,6 +1,10 @@
 -r requirements.txt
+-r requirements-cloud.txt
 -r app/requirements.txt
 openpyxl==3.1.5
 pytest==9.2.0
 scipy==1.18.1
 statsmodels==0.15.0
+moto[s3]==5.2.7
+sqlglot==30.41.0
+tableauhyperapi==0.0.27579

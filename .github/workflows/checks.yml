@@ -1,5 +1,7 @@
 name: Data checks
 on:
+  schedule:
+    - cron: "0 3 * * 1"   # every Monday, so a broken source or package is noticed early
   push:
   pull_request:
 

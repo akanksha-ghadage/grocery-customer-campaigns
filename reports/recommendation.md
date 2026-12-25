@@ -13,6 +13,14 @@ March, a loss of $164,120. 101 of them stopped shopping completely.
 3. **Hold back a random group from the next campaign.** Start with a Type A campaign. About 388 households sent it and 388
    held back would be enough to detect a gain of $5 a week per household.
 
+## What a campaign must earn
+
+A Type A campaign needs **$1.17 extra a week from each household** to pay for itself. This assumes a 25% margin, $1 to mail each
+household and $1,000 to set up, so check those three with finance first. The estimate below is $1.65, but it could be a loss.
+
+Contacting the first 100 slipping households costs about $500 at $5 each. It pays back within a quarter if 4.5% of them come back
+and return half of the spend that was lost. Try other numbers in the [campaign model](Campaign_Model.xlsx).
+
 ## Why
 
 **They come less often.** Slipping households made 16.6 trips each in January to March and 6.0 in October to December, a

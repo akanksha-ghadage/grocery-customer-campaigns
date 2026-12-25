@@ -3,8 +3,8 @@ with spend as (
     select
         household_id,
         sum(spend) as spend_year,
-        coalesce(sum(spend) filter (where month_start < '2017-04-01'), 0) as spend_jan_mar,
-        coalesce(sum(spend) filter (where month_start >= '2017-10-01'), 0) as spend_oct_dec
+        sum(case when month_start < '2017-04-01' then spend else 0 end) as spend_jan_mar,
+        sum(case when month_start >= '2017-10-01' then spend else 0 end) as spend_oct_dec
     from {{ ref('fct_household_month') }}
     group by 1
 )

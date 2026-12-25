@@ -1,0 +1,5 @@
+# Only needed for the AWS and Snowflake version. See docs/cloud_setup.md.
+boto3==1.45.8
+dbt-snowflake==1.12.6
+pyarrow==26.0.1
+snowflake-connector-python==5.4.0
