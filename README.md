@@ -9,6 +9,7 @@ the list, who account for 55% of it. Past campaigns can't be shown to have raise
 already spending more before anything was sent. Test the next campaign with a random holdout group.
 
 [Read the one-page recommendation](reports/recommendation.md) · [Summary workbook](reports/Grocery_Summary.xlsx) ·
+[Campaign money model](reports/Campaign_Model.xlsx) · [Tableau dashboard](tableau/Grocery_Customers.twbx) ·
 [Methods](docs/methods.md) · [Data notes](docs/data_notes.md)
 
 ## How it fits together
@@ -19,7 +20,22 @@ already spending more before anything was sent. Test the next campaign with a ra
 4. 48 data tests run on every build. One of them checks that every model adds up to the source, $4,596,039.58, to the cent.
 5. `analysis/campaign_effect.py` compares households sent each campaign with similar ones that weren't, then repeats the
    comparison for the weeks before the campaign as a check on the method.
-6. A Streamlit app, a Power BI report and an Excel workbook show the results.
+6. A Streamlit app, a Power BI report, a Tableau dashboard and an Excel workbook show the results.
+7. An Excel model works out what a campaign must earn to pay for itself.
+8. Every Monday, GitHub Actions rebuilds the database from the source and runs all the tests.
+
+![Tableau dashboard](tableau/dashboard.png)
+
+## Does a campaign pay for itself?
+
+With a 25% margin, $1 to mail each household and $1,000 to set up, a Type A campaign needs **$1.17 extra a week from each
+household** to break even. The data's estimate is $1.65, but the range runs from −$1.05 to $4.38, so a loss is possible.
+The three costs are assumptions. Change them in the [model](reports/Campaign_Model.xlsx) and every answer updates.
+
+## Run it on AWS and Snowflake
+
+The same dbt models are written to run on Snowflake too, loaded from S3. A final check compares every table's row count and total with
+PostgreSQL. So far this is tested with local stand-ins only and hasn't run on real accounts yet. See [cloud setup](docs/cloud_setup.md).
 
 ## The AI analyst
 
@@ -83,6 +99,9 @@ python analysis/campaign_effect.py
 python pipeline/export.py          # copies the finished tables into app/data for the app
 python scripts/build_powerbi.py
 python scripts/build_excel.py
+python scripts/build_campaign_model.py
+pwsh scripts/recalculate.ps1       # Windows with Excel: stores the answers in both workbooks
+python scripts/build_tableau.py
 python -m pytest
 streamlit run app/streamlit_app.py # the app alone needs only app/requirements.txt, no database
 ```

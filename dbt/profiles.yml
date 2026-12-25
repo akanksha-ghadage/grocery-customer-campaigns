@@ -10,3 +10,14 @@ grocery:
       password: "{{ env_var('PGPASSWORD', 'grocery') }}"
       schema: public
       threads: 4
+    # The same models on Snowflake: dbt build --target cloud. Setup steps are in docs/cloud_setup.md.
+    cloud:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT', '') }}"
+      user: "{{ env_var('SNOWFLAKE_USER', 'GROCERY_LOADER') }}"
+      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH', '') }}"
+      role: GROCERY_ROLE
+      warehouse: GROCERY_WH
+      database: GROCERY
+      schema: PUBLIC
+      threads: 4

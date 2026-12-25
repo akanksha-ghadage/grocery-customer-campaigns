@@ -8,3 +8,4 @@ dbt/dbt_packages/
 dbt/.user.yml
 logs/
 .streamlit/secrets.toml
+*.twbr

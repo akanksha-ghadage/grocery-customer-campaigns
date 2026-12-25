@@ -15,7 +15,7 @@ select
 from {{ ref('mart_household_status') }} as status
 inner join {{ ref('mart_household_segments') }} as segments using (household_id)
 left join (
-    select household_id, count(*) as campaigns_sent, bool_or(used_a_coupon) as used_a_coupon
+    select household_id, count(*) as campaigns_sent, max(case when used_a_coupon then 1 else 0 end) = 1 as used_a_coupon
     from {{ ref('fct_campaign_mailings') }}
     group by 1
 ) as mailings using (household_id)
