@@ -1,5 +1,7 @@
 # Grocery customers and campaigns
 
+**[Open the live app](https://grocery-customer-campaigns.streamlit.app)**
+
 **Question.** Which customers of a grocery chain are cutting their spending, and which coupon campaigns are worth repeating?
 
 **Answer.** 503 of 2,280 households (22%) cut their spending by more than half, a loss of $164,120. Contact the first 100 on
@@ -88,8 +90,7 @@ streamlit run app/streamlit_app.py # the app alone needs only app/requirements.t
 For the AI, copy `.streamlit/secrets.example.toml` to `.streamlit/secrets.toml` and add a Gemini key.
 
 For Power BI, open `powerbi/GroceryCampaigns.pbip` in Power BI Desktop and press Refresh. It reads its data from this
-repository's web address, so while the repository is private, first run `python scripts/build_powerbi.py --source` with the full path of
-`powerbi/data`.
+repository's web address.
 
 ## Read before quoting a number
 
