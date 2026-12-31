@@ -115,3 +115,7 @@ repository's web address.
 
 The dates are relabelled, the households are frequent shoppers, and campaigns weren't sent at random.
 See [docs/data_notes.md](docs/data_notes.md).
+
+## Licence
+
+Code is under the [MIT licence](LICENSE). The source data keeps its own licence.
